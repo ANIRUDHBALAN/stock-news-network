@@ -4,7 +4,7 @@
 
 DTU 02805 *Social Graphs and Interactions*, final project.
 
-Website: https://USERNAME.github.io/stock-news-network/
+Website: https://anirudhbalan.github.io/stock-news-network/
 
 ## What it does
 

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<section class="pagehead"><h1>Prediction</h1><p>We learn the links from 2021-2022 and test them on news in 2023. Do the companies we predict actually move in the predicted direction?</p></section>
+
+{% for m in modes %}{% set q4 = r.modes[m].q4 %}{% set b = q4.best_baseline %}
+{% set nb = cmp(m, "network", b, "hit_rate") %}{% set sr = cmp(m, "same_sub_industry", "random", "hit_rate") %}
+{% set ns = namespace(above=false) %}{% for k, v in q4.methods.items() if k != "random" %}{% if v.hit_rate_day1.lo is not none and v.hit_rate_day1.lo > 0.5 %}{% set ns.above = true %}{% endif %}{% endfor %}
+<ul class="points by-mode" data-mode="{{ m }}">
+  <li><b>Our network</b> predicts the direction correctly {{ pct(q4.methods.network.hit_rate.mean) }} of the time.
+    {% if nb %}{% if nb.a_better %}This is better than the best simple rule.{% elif nb.b_better %}This is worse than the best simple rule, which picks the {{ names[b] | lower }} ({{ pct(q4.methods[b].hit_rate.mean) }}).{% else %}This is not better than the best simple rule ({{ names[b] | lower }}).{% endif %}{% endif %}</li>
+  <li><b>Predicting that the whole sub-industry moves with the company</b> is correct {{ pct(q4.methods.same_sub_industry.hit_rate.mean) }} of the time{% if sr %}{% if sr.a_better %}, clearly better than random stocks ({{ pct(q4.methods.random.hit_rate.mean) }}){% else %}, which is no better than random stocks{% endif %}{% endif %}.</li>
+  <li><b>On the day after the news</b>, {% if not ns.above %}no method does better than chance (50%). The useful signal comes from stocks moving together on the news day itself, not from news spreading later.{% else %}some methods do better than chance; see the chart.{% endif %}</li>
+</ul>
+{% endfor %}
+
+<div class="card wide" data-explorable="prediction">
+  <div class="controls">{{ ui.seg("score", "score", [("hit_rate", "per company"), ("portfolio_hit_rate", "group average"), ("hit_rate_day1", "next day only")], "hit_rate") }}</div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Share of predictions in the right direction, 2023</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+  <div class="readout">{{ ui.tile("events", "News events tested") }}{{ ui.tile("best", "Best method") }}{{ ui.tile("netbest", "Network vs best simple rule", true) }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each row is one way of predicting which companies move. The dot is the share predicted correctly and the line is the 95% confidence interval.
+  The dotted line marks 50%, the result of a coin flip. Blue: our network. Green: the whole sub-industry. Grey: simple comparison rules.</dd>
+  <dt>The three scores</dt><dd><b>Per company</b>: each predicted company moved in the right direction. <b>Group average</b>: the predicted companies together moved in the right direction.
+  <b>Next day only</b>: as per company, but only counting the day after the news.</dd>
+  <dt>What it means</dt><dd>A method that scores well per company but drops to 50% on the next day is picking up stocks that move together on the same day, rather than news that spreads over time.</dd>
+</dl>
+{% endblock %}

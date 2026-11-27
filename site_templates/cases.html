@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% macro p1(v) %}{{ "%+.1f%%"|format(v * 100) }}{% endmacro %}
+{% macro pct0(v) %}{{ "%.0f%%"|format(v * 100) }}{% endmacro %}
+{% macro cip(c) %}[{{ p1(c.lo) }}, {{ p1(c.hi) }}]{% endmacro %}
+{% block content %}
+{% set T = nv.tldr %}{% set G = {} %}{% for g in nv.groups %}{% set _ = G.update({g.key: g}) %}{% endfor %}
+{% set D0 = nv.diffs.signed_day0 %}{% set FB = nv.finbert %}{% set O = nv.omicron %}
+<h1>Nvidia: a ripple story</h1>
+<p>When Nvidia makes news, who else moves? We follow Nvidia through its {{ T.n_events }} shock days (2021–2023), then zoom in on one day,
+25 May 2023, when Nvidia's abnormal return was {{ p1(T.nvda_ar_0525) }} after its earnings.</p>
+
+<div class="tldr">
+  <h2>TL;DR</h2>
+  <ul>
+    <li>Nvidia's news moves its chip ecosystem: on {{ T.n_majority_semis }} of {{ T.n_events }} shock days, most of the 14 semiconductor companies moved the same way as Nvidia.</li>
+    <li>On 25 May 2023, small supplier MPWR ({{ T.mpwr_name }}) rose {{ p1(T.mpwr_ar_0525) }}, and our network had predicted that link from 2021–22 data
+      (reaction link Nvidia → MPWR, z = {{ "%.1f"|format(T.mpwr_edge.z) }}).</li>
+    <li>{% if D0.lo > 0 %}Suppliers moved more than customers{% else %}Suppliers did not clearly move more than customers{% endif %}:
+      labelled suppliers {{ pp(T.suppliers.signed_day0.mean) }} on an average shock day, labelled customers {{ pp(T.customers.signed_day0.mean) }}
+      (difference {{ pp(D0.mean) }}, 95% CI {{ ppci(D0) }}).</li>
+    <li>FinBERT gets the direction right ({{ T.fb_right }}/{{ T.n_events }}) but not the size (rank correlation between score strength and move size: {{ "%.2f"|format(T.fb_spearman) }}).</li>
+  </ul>
+</div>
+
+<h2>1 · Over time</h2>
+<p>Each dot is one Nvidia shock day. Bigger dots mean more of the 14 semiconductor companies moved the same way as Nvidia that day.
+The bars show how often each group of related companies follows Nvidia, compared with random groups of the same size.</p>
+<div class="card wide" data-explorable="nvtimeline" data-src="nvidia_story">
+  <div class="panels one"><div class="panel"><h3 class="ph">Nvidia's 29 shock days</h3><div class="legend legend-a"></div><svg class="chart chart-a"></svg></div></div>
+  <div class="controls">{{ ui.seg("day", "window", [("d0", "day 0"), ("d01", "day 0 + 1")], "d0") }}</div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Follow rate by group</h3><div class="legend legend-b"></div><svg class="chart chart-b"></svg></div></div>
+  <div class="readout">{{ ui.tile("events", "Nvidia shock days") }}{{ ui.tile("majority", "Days most semis followed") }}{{ ui.tile("eqfollow", "Chip equipment follow rate", true) }}{{ ui.tile("cufollow", "Labelled customers follow rate", true) }}</div>
+</div>
+<p class="caption">Top: x = date, y = Nvidia's abnormal return that day; dot size = number of the 14 semiconductor companies moving the same way. A red ring means FinBERT scored the news in the wrong direction.
+Bottom: the share of a group's members moving in Nvidia's direction (whiskers: 95% CI, resampling the 29 events). The grey band and tick are {{ nv.n_random }} random groups of the same size: their 95% range and mean.
+Random groups follow less than half the time, likely because on Nvidia days the related stocks pull the market average (which abnormal returns subtract) in Nvidia's direction.</p>
+
+<h2>2 · The day: 24 to 26 May 2023</h2>
+<p>Nvidia's network around its earnings. The inner ring holds companies with a <b>reaction link</b> (they moved after Nvidia's 2021–22 shock days more than on random days);
+the middle ring holds companies linked to Nvidia only in the labelled news text; the outer ring holds companies only co-mentioned with Nvidia.</p>
+<div class="card wide" data-explorable="nvego" data-src="nvidia_story">
+  <div class="legend"></div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Nvidia's ego network, coloured by the move over 24–26 May</h3><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Biggest movers, by name</h3><ol class="names"></ol><p class="note">Cumulative abnormal log return, 24–26 May 2023, of {{ T.n_priced }} companies with prices.</p></div>
+  </div>
+</div>
+<p class="caption"><b>MPWR</b> ({{ T.mpwr_name }}): reaction link from Nvidia with z = {{ "%.1f"|format(T.mpwr_edge.z) }} (q = {{ "%.4f"|format(T.mpwr_edge.q) }}), {{ T.mpwr_comention }} shared articles,
+{% if not T.mpwr_has_relation %}and no labelled relation in the text{% endif %}; it ranked #{{ T.mpwr_rank_0524_0526 }} over 24–26 May.
+<b>VRT</b> ({{ T.vrt_name }}, {{ T.vrt_sector }}): reaction z = {{ "%.1f"|format(T.vrt_edge.z) }} ({{ "significant" if T.vrt_edge.significant else "not significant after FDR, q = %.2f"|format(T.vrt_edge.q) }}), {{ T.vrt_comention }} shared articles;
+it rose {{ p1(T.vrt_ar_0525) }} on 25 May and ranked #{{ T.vrt_rank_0524_0526 }} over 24–26 May. Hover a node for its links.</p>
+
+<h2>3 · Upstream vs downstream</h2>
+<p>{% set cu = G.customers %}{% if D0.lo > 0 %}Across all {{ T.n_events }} shock days, the upstream groups (suppliers, chip equipment, networking, power) moved with Nvidia; its customers hardly did.{% else %}Across all {{ T.n_events }} shock days, suppliers and customers did not clearly differ.{% endif %}
+Chip equipment makers moved {{ pp(G.equipment.stats.signed_day0.mean) }} on average in Nvidia's direction; labelled customers {{ pp(cu.stats.signed_day0.mean) }}{% if cu.random.signed_day0.lo <= cu.stats.signed_day0.mean <= cu.random.signed_day0.hi %}, inside the range of random groups{% endif %}.</p>
+<div class="card wide" data-explorable="nvgroups" data-src="nvidia_story">
+  <div class="controls">{{ ui.seg("day", "window", [("d0", "day 0"), ("d01", "day 0 + 1")], "d0") }}</div>
+  <div class="legend"></div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Mean move in Nvidia's direction, by group</h3><svg class="chart"></svg></div></div>
+  <div class="readout">{{ ui.tile("sup", "Labelled suppliers (CDNS, MU)", true) }}{{ ui.tile("cus", "Labelled customers", true) }}{{ ui.tile("diff", "Suppliers minus customers", true) }}</div>
+</div>
+<p class="caption">Dot: mean abnormal return in the direction of Nvidia's move, over the {{ T.n_events }} events (whisker: 95% CI, resampling events). Grey ring and band: {{ nv.n_random }} random groups of the same size.
+Groups: {% for g in nv.groups %}{{ g.label | lower }} = {{ g.members | join(", ") }}{{ "; " if not loop.last else "." }}{% endfor %}</p>
+<div class="table-wrap"><table>
+<tr><th>Group</th><th>n</th><th>Follow, day 0</th><th>Follow, day 0+1</th><th>Move, day 0</th><th>Move, day 0+1</th><th>Random group, day 0</th></tr>
+{% for g in nv.groups %}{% set s = g.stats %}<tr><td>{{ g.label }}</td><td>{{ g.n }}</td>
+<td>{{ pct0(s.follow_day0.mean) }} [{{ pct0(s.follow_day0.lo) }}, {{ pct0(s.follow_day0.hi) }}]</td>
+<td>{{ pct0(s.follow_day01.mean) }} [{{ pct0(s.follow_day01.lo) }}, {{ pct0(s.follow_day01.hi) }}]</td>
+<td>{{ pp(s.signed_day0.mean) }} {{ ppci(s.signed_day0) }}</td><td>{{ pp(s.signed_day01.mean) }} {{ ppci(s.signed_day01) }}</td>
+<td>{{ pct0(g.random.follow_day0.mean) }}, {{ pp(g.random.signed_day0.mean) }}</td></tr>{% endfor %}
+</table></div>
+
+<h2>What did the text say?</h2>
+<div class="card">
+  <ul>
+    <li>FinBERT scored the news in the right direction on {{ FB.n_right_direction }} of {{ FB.n_events }} Nvidia shock days.</li>
+    <li>It does not see the size: the rank correlation between how strong the score is and how big the move is, is {{ "%.2f"|format(FB.spearman_abs_score_vs_abs_ar) }}.</li>
+    <li>On the biggest day ({{ FB.biggest_move.date }}, {{ p1(FB.biggest_move.ar) }}) the event's score was only {{ "%+.2f"|format(FB.biggest_move.finbert) }};
+      over all {{ FB.n_headlines_0525 }} headlines tagged to Nvidia that day it averaged {{ "%+.2f"|format(FB.mean_score_0525) }}.</li>
+    <li>The strongest score of all ({{ "%+.2f"|format(FB.strongest_score.finbert) }}, {{ FB.strongest_score.date }}) came with a {{ p1(FB.strongest_score.ar) }} move.</li>
+  </ul>
+  <h3 class="ph" style="margin-top:14px">Five headlines from 25 May 2023, with FinBERT scores</h3>
+  <ol class="heads">{% for h in FB.examples_0525 %}<li><span class="sc {{ 'pos' if h.score > 0 else 'neg' }}">{{ "%+.2f"|format(h.score) }}</span><span>{{ h.title }}</span></li>{% endfor %}</ol>
+  <p class="note">Score: positive minus negative probability, −1 to +1. Market wrap-ups that mention Nvidia only in passing pull the day's average down.</p>
+</div>
+
+<h2>Omicron: a story only the text tells</h2>
+{% set dal = O.nodes | selectattr("id", "equalto", "DAL") | first %}
+<p>On {{ O.day }} the Omicron variant hit travel stocks. Delta's abnormal return was {{ p1(dal.ar) }}, rank {{ dal.rank }} of {{ O.n_priced }}.
+The news text links these companies ({{ O.n_labelled_pairs }} labelled relation pairs plus co-mentions), but the price network has {{ O.n_reaction_edges }} reaction links among them.</p>
+<div class="card wide" data-explorable="nvomicron" data-src="nvidia_story">
+  <div class="legend"></div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Airlines and aerospace in the news text</h3><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Top gainers that day</h3><ol class="names"></ol><p class="note">Abnormal log return, {{ O.day }}.</p></div>
+  </div>
+</div>
+<p class="caption">Illustration from the news text; no reaction edges exist for this group. UAL and RTX are greyed out: no prices in the data.</p>
+
+<div class="boxnote">
+  <h3>Notes</h3>
+  <ul>
+    <li>Marvell's 26 May move ({{ p1(T.mrvl_ar_0526) }}) follows its own earnings, reported after the close on 25 May. It is not only a ripple from Nvidia.</li>
+    {% if not T.mpwr_has_relation %}<li>MPWR has no labelled supplier relation in our news text; its link to Nvidia comes from prices only.</li>{% endif %}
+    <li>This is one event. The pooled tests are on the <a href="text-sectors.html" data-page="text-sectors.html">Text &amp; Sectors</a> and <a href="prediction.html" data-page="prediction.html">Prediction</a> pages.</li>
+    <li>Correlation, not causation: the network shows who tended to move after Nvidia news, not why.</li>
+    <li>Returns are abnormal log returns: each stock's log return minus the equal-weighted mean of the companies with prices that day. This page uses shock days only.</li>
+  </ul>
+</div>
+
+<h2 id="spread">Also: which news spreads furthest?</h2>
+<p>On an average day, {{ pct(r.modes[primary].spread.baseline_share_all_days) }} of companies make an abnormal move (more than 2 standard deviations over 2 days).
+After an event, how many other companies move, and which words set apart the news that rippled widely?</p>
+<div class="card wide" data-explorable="spread">
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Companies moving after an event, by news type</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Words: news that rippled vs did not</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("avgday", "Average day") }}{{ ui.tile("toptype", "Widest-spreading type") }}{{ ui.tile("heads", "Headlines compared") }}
+  </div>
+</div>
+<p class="caption">Left: bars past the green line mean the news type is followed by more abnormal movers than an average day (whiskers: 95% CI).
+Right: words in headlines of events in the top quarter of spread (blue, right) vs the bottom quarter (grey, left); dotted lines mark |z| = 1.96.
+{% if has_fig("scattertext") %}<a href="fig/scattertext.html">Open the full Scattertext explorer</a>.{% endif %}</p>
+{% endblock %}

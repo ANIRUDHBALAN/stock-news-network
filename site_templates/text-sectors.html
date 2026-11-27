@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>Text &amp; Sectors</h1>
+
+<h2 id="q2" style="margin-top:20px">Q2 · Does the news text reveal the links?</h2>
+<div class="table-wrap"><table><tr><th></th>{% for m in modes %}<th class="num">{{ ui.modelabel(m, r) }}</th>{% endfor %}</tr>
+<tr><td>Pairs linked in text and in reactions</td>{% for m in modes %}{% set t = r.modes[m].q2[r.modes[m].q2.used] %}<td class="num">{{ t.overlap }}</td>{% endfor %}</tr>
+<tr><td>Same, shuffled text network (mean)</td>{% for m in modes %}{% set t = r.modes[m].q2[r.modes[m].q2.used] %}<td class="num">{{ "%.1f"|format(t.null_mean) if t.null_mean is not none else "n/a" }}</td>{% endfor %}</tr>
+<tr><td>z-score</td>{% for m in modes %}{% set t = r.modes[m].q2[r.modes[m].q2.used] %}<td class="num">{{ "%.1f"|format(t.z) if t.z is not none else "n/a" }}</td>{% endfor %}</tr>
+{% for key, lab in [("text minus not text", "Text-linked minus unlinked pairs (pooled)"), ("text minus not text, within same sub-industry", "… within the same sub-industry"), ("text minus not text, within different sectors", "… within different sectors")] %}
+<tr><td>{{ lab }}</td>{% for m in modes %}{% set c = r.modes[m].pooled.real[key] %}<td class="num">{{ pp(c.mean) }} {{ ppci(c) }} <span class="how">placebo {{ pp(r.modes[m].pooled.placebo[key].mean) }}</span></td>{% endfor %}</tr>
+{% endfor %}
+</table></div>
+{% for m in modes %}{% set t = r.modes[m].q2[r.modes[m].q2.used] %}{% set w = r.modes[m].pooled.real["text minus not text, within same sub-industry"] %}{% set x = r.modes[m].pooled.real["text minus not text, within different sectors"] %}
+<p class="takeaway by-mode" data-mode="{{ m }}">{{ ui.modelabel(m, r) }}:
+{% if t.z is not none and t.z >= 2 %}text links overlap reaction links more than chance (z = {{ "%.1f"|format(t.z) }}).{% elif t.z is not none %}text links overlap reaction links no more than chance (z = {{ "%.1f"|format(t.z) }}).{% endif %}
+{% if w.lo > 0 %}Within the same sub-industry, text-linked companies react {{ pp(w.mean) }} more, so the text adds something beyond the sector label.{% else %}Within the same sub-industry, text links add nothing detectable.{% endif %}
+{% if x.lo > 0 %}Across sectors, text-linked companies react more too: these are the hidden links we looked for.{% else %}Across sectors, text links do not pick out stronger reactions, so we find no hidden cross-sector links.{% endif %}</p>
+{% endfor %}
+<p class="how"><b>How we checked it:</b> shuffles keep each company's number of text links but rewire who links to whom ({{ r.config.n_shuffles }} times).
+The pooled rows average the reaction over all pairs of a type; their CIs resample source companies, and the placebo network gives the null.
+The "within" rows compare text-linked and unlinked pairs that share the same sector relation, so the sector label cannot explain the difference.</p>
+
+<div class="card" data-explorable="overlap">
+  <div class="panels one">
+    <div class="panel"><h3 class="ph">Text links that are also reaction links</h3><div class="legend"></div><svg class="chart"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("obs", "Observed overlap") }}{{ ui.tile("nullmean", "Null mean") }}{{ ui.tile("z", "z-score") }}{{ ui.tile("textpairs", "Text links") }}
+  </div>
+</div>
+<p class="caption">Each grey bar counts shuffled text networks (same number of links per company, rewired) with that overlap. If the blue line sits far to the right, news text and price reactions agree more than chance would allow. Switch the events definition and watch the line move.</p>
+
+<div class="card wide" data-explorable="pooled">
+  <div class="panels one">
+    <div class="panel"><h3 class="ph">Average reaction by type of pair</h3><div class="legend"></div><svg class="chart"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("subvsother", "Same sub-industry − other sectors", true) }}{{ ui.tile("textwithin", "Text − no text, same sub-industry", true) }}{{ ui.tile("textacross", "Text − no text, other sectors", true) }}
+  </div>
+</div>
+<p class="caption">Blue dots with 95% CIs: how much a company moves, on average, in the direction of another company's event, beyond the random-day null.
+Grey rings: the same groups on the placebo network (fake event days); they should sit near zero. Hover a dot for the number of pairs.</p>
+
+{% if r.modes[primary].q2_relations is defined %}{% set RM = r.modes[primary].q2_relations %}
+<h3 id="q2-types">Which kind of text link matters?</h3>
+{% for m in modes %}{% set R = r.modes[m].q2_relations.main %}
+<p class="takeaway by-mode" data-mode="{{ m }}">{{ ui.modelabel(m, r) }}, against unlinked pairs:
+<b>within the same sub-industry</b>, {{ relsum(m, "same sub-industry") }}
+<b>Across sectors</b>, {{ relsum(m, "different sector") }}
+Supplier pairs by direction of the news (same sub-industry): {{ reldir(m, "same sub-industry") }}; across sectors: {{ reldir(m, "different sector") }}.</p>
+{% endfor %}
+<p class="how"><b>How we checked it:</b> {{ RM.main.n_links["supplier/customer"] }} supplier, {{ RM.main.n_links.competitor }} competitor and
+{{ RM.main.n_links.partner }} partner links come from hand-labelled news sentences (confidence ≥ {{ RM.min_conf }}; switch to "all" for every label).
+"Co-mentioned only" pairs share at least {{ RM.min_comention_urls }} articles but have no labelled relation; "unlinked" pairs have neither and are the reference.
+CIs resample source companies; groups with fewer than {{ RM.min_pairs }} pairs are greyed out as too small to interpret.</p>
+<div class="card wide" data-explorable="relations">
+  <div class="controls">{{ ui.seg("conf", "relations", [("main", "confidence ≥ " ~ RM.min_conf), ("all_confidence", "all")], "main") }}</div>
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Same sub-industry</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Different sectors</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("links", "Labelled links") }}{{ ui.tile("supwithin", "Supplier − unlinked, same sub-industry", true) }}{{ ui.tile("compwithin", "Competitor − unlinked, same sub-industry", true) }}{{ ui.tile("supacross", "Supplier − unlinked, other sectors", true) }}
+  </div>
+</div>
+<p class="caption">Each row is a type of pair (number of pairs in brackets). Dots with 95% CIs: average move in the direction of the other company's event, beyond the random-day null.
+The dashed line marks unlinked pairs; a row whose CI sits clear of it differs from unlinked pairs. Grey rings: placebo (fake event days).</p>
+{% endif %}
+
+<h2 id="q3">Q3 · Hidden or obvious links?</h2>
+<div class="table-wrap"><table><tr><th></th>{% for m in modes %}<th class="num">{{ ui.modelabel(m, r) }}</th>{% endfor %}</tr>
+<tr><td>Share of links that cross sectors</td>{% for m in modes %}<td class="num">{{ pct(r.modes[m].q3.cross_sector_share) }}</td>{% endfor %}</tr>
+<tr><td>… if links were random pairs</td>{% for m in modes %}<td class="num">{{ pct(r.modes[m].q3.cross_sector_share_all_pairs) }}</td>{% endfor %}</tr>
+<tr><td>… among negative links only</td>{% for m in modes %}<td class="num">{{ pct(r.modes[m].q3.cross_sector_share_negative) }}</td>{% endfor %}</tr>
+<tr><td>Communities vs sectors (NMI)</td>{% for m in modes %}<td class="num">{{ "%.2f"|format(r.modes[m].q3.nmi_sector) if r.modes[m].q3.nmi_sector is defined else "n/a" }}</td>{% endfor %}</tr>
+<tr><td>… with shuffled labels (95th pct)</td>{% for m in modes %}<td class="num">{{ "%.2f"|format(r.modes[m].q3.nmi_null_p95) if r.modes[m].q3.nmi_null_p95 is defined else "n/a" }}</td>{% endfor %}</tr>
+<tr><td>Same sub-industry minus other sectors (pooled)</td>{% for m in modes %}{% set c = r.modes[m].pooled.real["same sub-industry minus different sector"] %}<td class="num">{{ pp(c.mean) }} {{ ppci(c) }} <span class="how">placebo {{ pp(r.modes[m].pooled.placebo["same sub-industry minus different sector"].mean) }}</span></td>{% endfor %}</tr>
+</table></div>
+{% for m in modes %}{% set q = r.modes[m].q3 %}{% set c = r.modes[m].pooled.real["same sub-industry minus different sector"] %}
+<p class="takeaway by-mode" data-mode="{{ m }}">{{ ui.modelabel(m, r) }}:
+{% if q.cross_sector_share is not none %}{% if q.cross_sector_share < q.cross_sector_share_all_pairs %}links stay within sectors more than random pairs would ({{ pct(q.cross_sector_share) }} cross sectors vs {{ pct(q.cross_sector_share_all_pairs) }}){% else %}links cross sectors about as often as random pairs ({{ pct(q.cross_sector_share) }} vs {{ pct(q.cross_sector_share_all_pairs) }}){% endif %}{% if r.modes[m].q1.n_edges < 50 %}, but with only {{ r.modes[m].q1.n_edges }} links this is very uncertain{% endif %}.{% endif %}
+{% if q.nmi_sector is defined %}{% if q.nmi_sector > q.nmi_null_p95 %}Communities match the official sectors better than chance.{% else %}Communities match the official sectors no better than chance.{% endif %}{% endif %}
+{% if c.lo > 0 %}On average, close peers (same sub-industry) react {{ pp(c.mean) }} more than companies in other sectors: the ripple mostly follows the official labels.{% else %}Close peers do not clearly react more than other sectors.{% endif %}</p>
+{% endfor %}
+<p class="how">Negative links (Y moves against X) cross sectors more often. Part of this is mechanical: abnormal returns subtract the average of our own companies,
+so when one sector jumps, the others look as if they fall.</p>
+
+<div class="card wide" data-explorable="hidden">
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Links that cross sectors</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Communities vs sectors (NMI)</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="panels one">
+    <div class="panel"><h3 class="ph">Companies per Louvain community and sector</h3><svg class="chart chart-c"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("links", "Links") }}{{ ui.tile("cross", "Cross-sector share") }}{{ ui.tile("nmi", "NMI") }}{{ ui.tile("comms", "Communities") }}
+  </div>
+</div>
+<p class="caption">If links were hidden supply-chain ties, the blue bar would match or beat the grey random-pairs bar. NMI measures how well the network's communities line up with official sectors; it only means something above the green line, the 95th percentile of shuffled sector labels.</p>
+{% endblock %}

@@ -1,0 +1,140 @@
+{
+  "1_prepare_data": [
+    {
+      "check": "companies with >=20 news days",
+      "status": "PASS",
+      "value": "136 of 183",
+      "note": ""
+    },
+    {
+      "check": "companies missing price files",
+      "status": "WARN",
+      "value": "P, FDXF, FERG, GEV, HONA, PLTR, Q, SNDK, STX, SW, STLD, TDY, TXT, TDG, VLTO, WM, SIVB",
+      "note": ""
+    },
+    {
+      "check": "daily mean abnormal return ~ 0",
+      "status": "PASS",
+      "value": "2.61e-17",
+      "note": ""
+    },
+    {
+      "check": "abnormal-return sd within 0.5%-5% per day",
+      "status": "PASS",
+      "value": "median 1.56%, range 0.73% to 5.40%",
+      "note": ""
+    }
+  ],
+  "2_nlp": [
+    {
+      "check": "sentiment class shares within 5%-90%",
+      "status": "PASS",
+      "value": "positive 22%, negative 16%, neutral 62%",
+      "note": ""
+    },
+    {
+      "check": "[shock] events found",
+      "status": "PASS",
+      "value": "2,089",
+      "note": ""
+    },
+    {
+      "check": "[sentiment] events found",
+      "status": "PASS",
+      "value": "5,542",
+      "note": ""
+    },
+    {
+      "check": "relations file valid (known tickers and relation names, pair named in its sentence)",
+      "status": "PASS",
+      "value": "0 invalid rows dropped, 0 pairs not in their sentence",
+      "note": ""
+    },
+    {
+      "check": "relations found",
+      "status": "PASS",
+      "value": 1307,
+      "note": ""
+    }
+  ],
+  "3_networks": [
+    {
+      "check": "[shock] companies move with their own news",
+      "status": "PASS",
+      "value": "+5.85%",
+      "note": ""
+    },
+    {
+      "check": "[shock] placebo (fake event days) edges",
+      "status": "PASS",
+      "value": "0 fake vs 353 real edges",
+      "note": "fake days give (almost) no edges"
+    },
+    {
+      "check": "[shock] known pairs positive with p<0.05",
+      "status": "WARN",
+      "value": "3 of 7 tested",
+      "note": ""
+    },
+    {
+      "check": "[shock] same-sector share of edges above random",
+      "status": "PASS",
+      "value": "54% of edges vs 35% of all tested pairs",
+      "note": ""
+    },
+    {
+      "check": "[sentiment] companies move with their own news",
+      "status": "PASS",
+      "value": "+0.46%",
+      "note": ""
+    },
+    {
+      "check": "[sentiment] placebo (fake event days) edges",
+      "status": "PASS",
+      "value": "0 fake vs 18 real edges",
+      "note": "fake days give (almost) no edges"
+    },
+    {
+      "check": "[sentiment] known pairs positive with p<0.05",
+      "status": "WARN",
+      "value": "1 of 3 tested",
+      "note": ""
+    },
+    {
+      "check": "[sentiment] same-sector share of edges above random",
+      "status": "WARN",
+      "value": "33% of edges vs 34% of all tested pairs",
+      "note": ""
+    }
+  ],
+  "4_analysis": [
+    {
+      "check": "[shock] random baseline hit rate ~50%",
+      "status": "PASS",
+      "value": "49.8% [47.7%, 51.9%]",
+      "note": ""
+    },
+    {
+      "check": "[sentiment] random baseline hit rate ~50%",
+      "status": "PASS",
+      "value": "49.5% [48.1%, 50.8%]",
+      "note": ""
+    }
+  ],
+  "5_figures": [
+    {
+      "check": "chart data has no missing values",
+      "status": "PASS",
+      "value": "none missing",
+      "note": ""
+    }
+  ],
+  "6_build_site": [
+    {
+      "check": "chart data used by the site exists",
+      "status": "PASS",
+      "value": "all present",
+      "note": ""
+    }
+  ]
+}

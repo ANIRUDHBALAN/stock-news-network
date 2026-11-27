@@ -1,0 +1,118 @@
+{
+  "mode": "sentiment",
+  "n_companies": 183,
+  "train_days": 503,
+  "train_events": 3653,
+  "n_pairs_tested": 19067,
+  "n_p05_raw": 1444,
+  "n_edges": 18,
+  "n_positive_edges": 11,
+  "n_negative_edges": 7,
+  "placebo_edges": 0,
+  "placebo_pairs_tested": 19092,
+  "placebo_p05_raw": 1072,
+  "own_signed_car": 0.004579351569642719,
+  "random_day_car": 8.105366009529553e-05,
+  "known_pairs": [
+    {
+      "source": "NVDA",
+      "target": "AMD",
+      "tested": true,
+      "effect": 0.018937484664700598,
+      "z": 3.2143723220532623,
+      "p": 0.0013073003953722742,
+      "q": 0.2112371283223187,
+      "significant": false
+    },
+    {
+      "source": "AMD",
+      "target": "NVDA",
+      "tested": true,
+      "effect": -0.005072045108721394,
+      "z": -1.0517243614548277,
+      "p": 0.2929260306196335,
+      "q": 0.9076609164112817,
+      "significant": false
+    },
+    {
+      "source": "JPM",
+      "target": "BAC",
+      "tested": false
+    },
+    {
+      "source": "BAC",
+      "target": "JPM",
+      "tested": false
+    },
+    {
+      "source": "AAPL",
+      "target": "QCOM",
+      "tested": false
+    },
+    {
+      "source": "AAPL",
+      "target": "AVGO",
+      "tested": true,
+      "effect": 0.0016421658014571829,
+      "z": 0.3131921690354987,
+      "p": 0.7541346675775721,
+      "q": 0.9843408030534085,
+      "significant": false
+    },
+    {
+      "source": "AAPL",
+      "target": "SWKS",
+      "tested": false
+    },
+    {
+      "source": "AAPL",
+      "target": "TXN",
+      "tested": false
+    },
+    {
+      "source": "AAPL",
+      "target": "GLW",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "FRC",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "SBNY",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "PACW",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "CMA",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "ZION",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "KEY",
+      "tested": false
+    },
+    {
+      "source": "FRC",
+      "target": "SIVB",
+      "tested": false
+    }
+  ],
+  "same_sector_share_edges": 0.3333333333333333,
+  "same_sector_share_pairs": 0.3431583363927204,
+  "n_relation_edges": 219,
+  "n_comention_edges": 1758,
+  "text_network": "comention"
+}

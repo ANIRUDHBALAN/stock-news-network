@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>Data &amp; Method</h1>
+
+<h2 id="data">Data</h2>
+<p>News and prices come from <b>FNSPID</b> (Dong et al., 2024), which collects Nasdaq.com news articles tagged with stock tickers.
+We keep 2021 to 2023 and today's S&amp;P 500 members in <i>Information Technology</i>, <i>Industrials</i> and <i>Materials</i>,
+plus the <i>Diversified</i> and <i>Regional Banks</i>: companies {{ r.data.companies_label }};
+{{ "{:,}".format(r.data.n_news_rows) }} headlines.</p>
+
+<div class="card wide" data-explorable="coverage">
+  <div class="controls">
+    {{ ui.seg("view", "show", [("all", "all"), ("sector", "by sector")], "all") }}
+  </div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Headlines per month</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Most covered, by name</h3><ol class="names"></ol><p class="note">bold: headlines, 2021-2023</p></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("headlines", "Headlines") }}{{ ui.tile("companies", "Companies: selected / with 2021–23 prices") }}{{ ui.tile("events", "Events (current definition)") }}{{ ui.tile("text", "With article text") }}
+  </div>
+</div>
+<p class="caption">Switch to <b>by sector</b> to see which sectors the news is about, and hover a bar for the exact count.
+Headlines per year: {% for y, n in r.data.news_per_year.items() %}{{ y }}: {{ "{:,}".format(n) }}{{ "; " if not loop.last else "." }}{% endfor %}
+{% set yv = r.data.news_per_year.values() | list %}{% if yv | length > 1 and yv[-1] > yv[0] %}Later years carry more news, so they carry more weight.{% endif %}</p>
+
+<p>{% if r.data.missing_price_files %}Missing from the price files: {{ r.data.missing_price_files | join(", ") }}.{% endif %}
+{% if r.data.companies_without_news %} <b>Coverage gaps:</b> FNSPID has no 2021-2023 headlines at all for {{ r.data.companies_without_news | length }}
+of our companies ({{ r.data.companies_without_news | join(", ") }}). They still appear as possible followers, through their prices, but never as news sources.{% endif %}
+{% if r.data.companies_thin_in_training %} {{ r.data.companies_thin_in_training | length }} companies have fewer than 20 headlines in 2021-2022, the period the network is learned on.{% endif %}
+{% if r.data.share_date_only_timestamps is defined %}{{ pct(r.data.share_date_only_timestamps) }} of the timestamps are dates without a time, so we cannot tell
+whether news came before or after the close; the 2-day window (day 0 + day 1) covers both cases.{% endif %}
+From the article text we keep only the {{ "{:,}".format(r.data.n_sentences_two_companies) }} sentences that name two or more of our companies.</p>
+
+<h2 id="returns">Abnormal returns</h2>
+<p>For each stock and day: log return minus the average return of all our companies that day.
+This removes market-wide moves, so only company-specific moves remain.</p>
+
+<h2 id="events">Two ways to define a news event</h2>
+<p>We only count headlines that name the company itself (FNSPID sometimes files an article under the wrong ticker).
+On top of that we compare two definitions. The <b>events</b> switch at the top chooses which one every chart shows.</p>
+<div class="table-wrap"><table>
+<tr><th></th><th>{{ ui.modelabel("shock", r) }}</th><th>{{ ui.modelabel("sentiment", r) }}</th></tr>
+<tr><td>A company-day is an event if…</td><td>its own abnormal return is more than {{ r.config.shock_sd }} standard deviations (its own 2021-2022 sd) and a headline names it</td>
+<td>the average FinBERT score of its headlines is at least {{ r.config.event_threshold }} in size</td></tr>
+<tr><td>Direction (sign) from</td><td>the abnormal return</td><td>FinBERT: p(positive) − p(negative)</td></tr>
+{% for k, lab in [("n_events", "Events"), ("n_pos_events", "positive"), ("n_neg_events", "negative")] %}
+<tr><td>{{ lab }}</td>{% for m in modes %}<td class="num">{{ "{:,}".format(r.nlp.events[m][k]) }}</td>{% endfor %}</tr>{% endfor %}
+<tr><td>Events per company (median)</td>{% for m in modes %}<td class="num">{{ "%.0f"|format(r.nlp.events[m].events_per_company_median) }}</td>{% endfor %}</tr>
+</table></div>
+{% set ag = r.nlp.events.agreement %}
+{% if ag %}<p>The two definitions catch different days: only {{ "{:,}".format(ag.events_in_both_modes) }} company-days are events in both.
+As a check on FinBERT, on the {{ "{:,}".format(ag.shock_days_with_finbert_opinion) }} shock days where FinBERT has an opinion,
+its sign matches the direction of the price move {{ pct(ag.finbert_sign_matches_return) }} of the time (a coin flip would give 50%).</p>{% endif %}
+<p class="warn"><b>Read shock results with care.</b> A shock event is a day on which the company itself moved a lot.
+Its sector peers often move on the same day for a shared reason (an industry-wide shock), and the network counts that as a reaction.
+So shock links mix genuine ripples with same-day co-movement. To separate the two, the Prediction tab also scores the <i>next day</i> alone.
+Compare methods within one definition, not one definition against the other.</p>
+
+<h2 id="null">The reaction network, its null and the placebo</h2>
+<p>For each pair (X, Y), using 2021-2022 only, we average sign(event) × (Y's abnormal return on day 0 + day 1)
+over X's events, skipping days when Y has its own event. To judge whether the average is large,
+we move X's events to random days without events, {{ r.config.n_null }} times, which gives a z-score.
+We keep links with a Benjamini-Hochberg false discovery rate below {{ r.config.fdr_q }}.
+<b>Placebo:</b> we rerun everything with the real event days shifted by 3 to 9 months, where no real reaction should exist.</p>
+<div class="table-wrap"><table>
+<tr><th></th>{% for m in modes %}<th class="num">{{ ui.modelabel(m, r) }}</th>{% endfor %}</tr>
+<tr><td>Events in 2021-2022 (training)</td>{% for m in modes %}<td class="num">{{ "{:,}".format(r.modes[m].network.train_events) }}</td>{% endfor %}</tr>
+<tr><td>Pairs tested</td>{% for m in modes %}<td class="num">{{ "{:,}".format(r.modes[m].network.n_pairs_tested) }}</td>{% endfor %}</tr>
+<tr><td>Pairs with p &lt; 0.05, real days</td>{% for m in modes %}{% set n = r.modes[m].network %}<td class="num">{{ pct(n.n_p05_raw / n.n_pairs_tested) }}</td>{% endfor %}</tr>
+<tr><td>Pairs with p &lt; 0.05, placebo days</td>{% for m in modes %}{% set n = r.modes[m].network %}<td class="num">{{ pct(n.placebo_p05_raw / n.placebo_pairs_tested) }}</td>{% endfor %}</tr>
+<tr><td>Links after false-discovery correction, real days</td>{% for m in modes %}<td class="num"><b>{{ r.modes[m].network.n_edges }}</b></td>{% endfor %}</tr>
+<tr><td>Links after false-discovery correction, placebo days</td>{% for m in modes %}<td class="num">{{ r.modes[m].network.placebo_edges }}</td>{% endfor %}</tr>
+<tr><td>Own move in the event direction (day 0+1)</td>{% for m in modes %}<td class="num">{{ pp(r.modes[m].network.own_signed_car) }}</td>{% endfor %}</tr>
+</table></div>
+<p class="how">About 5% of pairs reach p &lt; 0.05 by chance. The placebo rows show what the method finds when there is nothing to find.</p>
+
+<h2 id="text">Links from text</h2>
+<p>{% if r.nlp.llm.calls and r.nlp.llm.calls > 0 %}A language model ({{ r.nlp.llm_model }}) read {{ r.nlp.llm.candidates_used }} sentences that name two of our
+companies next to a supply word and labelled each link. It found {{ r.nlp.n_relations }} links.{% else %}We prepared {{ "{:,}".format(r.nlp.n_candidates) }}
+candidate sentences for language-model link extraction, but the model has not been run yet (no API key).{% endif %}
+{% if r.modes[primary].network.text_network == "comention" %} The text network used is the <b>co-mention network</b>: two companies are linked
+if at least 3 articles are tagged with both ({{ "{:,}".format(r.modes[primary].network.n_comention_edges) }} links).{% endif %}</p>
+
+<h2 id="validation">Validation</h2>
+{% if r.validation.sentiment_accuracy is defined %}
+<p>On {{ r.validation.sentiment_n_labelled }} hand-labelled headlines, FinBERT is right {{ pct(r.validation.sentiment_accuracy) }} of the time
+(always guessing the most common class: {{ pct(r.validation.sentiment_majority_baseline) }}; lexicon: {{ pct(r.validation.lexicon_accuracy) }}).
+{% if r.validation.relation_precision is defined %}Of {{ r.validation.relations_n_labelled }} hand-checked model links, {{ pct(r.validation.relation_precision) }} are correct.{% endif %}</p>
+{% else %}
+<p>Hand labels are not filled in yet. FinBERT and the Loughran-McDonald lexicon agree on {{ pct(r.validation.model_vs_lexicon_agreement) }}
+of a 100-headline sample (chance: {{ pct(r.validation.chance_agreement) }}).</p>
+{% endif %}
+<div class="card" data-explorable="sentcheck">
+  <div class="panels one">
+    <div class="panel"><h3 class="ph">Sentiment checks</h3><div class="legend"></div><svg class="chart"></svg></div>
+  </div>
+</div>
+<p class="caption">Blue bars are checks of FinBERT, grey bars what you would get by chance. The price check needs no labels: on big-move days, does FinBERT's sign match the direction of the move?</p>
+{% endblock %}

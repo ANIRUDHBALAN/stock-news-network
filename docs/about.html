@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-default-mode="shock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>About · News Ripples</title>
+<meta name="description" content="When one company has news, which other stocks move too? S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" data-page="index.html">Overview</a>
+      <a href="method.html" data-page="method.html">Data &amp; Method</a>
+      <a href="network.html" data-page="network.html">Network</a>
+      <a href="text-sectors.html" data-page="text-sectors.html">Text &amp; Sectors</a>
+      <a href="prediction.html" data-page="prediction.html">Prediction</a>
+      <a href="cases.html" data-page="cases.html">Nvidia: a ripple story</a>
+      <a href="about.html" data-page="about.html" aria-current="page">About</a>
+      
+    </nav>
+    <div class="modeswitch">Events
+      <span class="seg" id="mode-seg" role="group" aria-label="Which news events to use">
+        <button type="button" data-v="shock" aria-pressed="false" title="The stock itself jumped or fell sharply on a news day">Shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="The headlines were clearly positive or negative">Sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+
+
+<section class="pagehead"><h1>About</h1><p>What this project can and cannot tell you, and how to reproduce it.</p></section>
+
+<h2>Limitations</h2>
+<ul class="points">
+  <li><b>Foreign suppliers are missing.</b> Companies such as TSMC, Samsung and ASML are not in the S&amp;P 500, so many real supply links cannot appear.</li>
+  <li><b>News coverage is uneven.</b> Some companies have no headlines in the dataset, and large companies get much more news than small ones.</li>
+  <li><b>Moving together is not proof of cause.</b> A link shows that Y tends to move when X has news, not why.</li>
+  <li><b>Shock events include industry-wide moves</b>, and on busy news days many neutral headlines can hide a clear positive or negative tone.</li>
+  <li>This is a course project, <b>not investment advice</b>.</li>
+</ul>
+
+<h2>How to reproduce</h2>
+<pre>pip install -r requirements.txt
+python run_all.py                              # run the full analysis
+python -m http.server 8000 --directory docs2   # view this site at http://localhost:8000</pre>
+<p class="small">A longer version of this site, with all tables and details, is in the <code>docs/</code> folder.</p>
+
+<h2>Sources</h2>
+<ul class="points small">
+  <li>Cohen, L. &amp; Frazzini, A. (2008). Economic Links and Predictable Returns. <i>Journal of Finance</i>.</li>
+  <li>Dong, Z., Fan, X. &amp; Peng, Z. (2024). FNSPID: A Comprehensive Financial News Dataset in Time Series. arXiv:2402.06698.</li>
+  <li>Araci, D. (2019). FinBERT: Financial Sentiment Analysis with Pre-trained Language Models. arXiv:1908.10063.</li>
+  <li>Blondel, V. et al. (2008). Fast unfolding of communities in large networks. Benjamini, Y. &amp; Hochberg, Y. (1995). Controlling the false discovery rate.</li>
+  <li>DTU 02805 Social Graphs and Interactions, course material.</li>
+</ul>
+
+<nav class="pager" aria-label="Previous and next page">
+  <span><a href="cases.html" data-page="cases.html">← Nvidia: a ripple story</a></span>
+  <span></span>
+</nav>
+<footer>DTU 02805 Social Graphs final project · every number comes from results/results.json · not investment advice</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

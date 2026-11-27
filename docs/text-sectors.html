@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-default-mode="shock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Text &amp; Sectors · News Ripples</title>
+<meta name="description" content="When one company has news, which other stocks move too? S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" data-page="index.html">Overview</a>
+      <a href="method.html" data-page="method.html">Data &amp; Method</a>
+      <a href="network.html" data-page="network.html">Network</a>
+      <a href="text-sectors.html" data-page="text-sectors.html" aria-current="page">Text &amp; Sectors</a>
+      <a href="prediction.html" data-page="prediction.html">Prediction</a>
+      <a href="cases.html" data-page="cases.html">Nvidia: a ripple story</a>
+      <a href="about.html" data-page="about.html">About</a>
+      
+    </nav>
+    <div class="modeswitch">Events
+      <span class="seg" id="mode-seg" role="group" aria-label="Which news events to use">
+        <button type="button" data-v="shock" aria-pressed="false" title="The stock itself jumped or fell sharply on a news day">Shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="The headlines were clearly positive or negative">Sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+
+
+<section class="pagehead"><h1>Text and sectors</h1><p>Does the news text point to the companies that react? And do the links cross sectors, or stay within the same industry?</p></section>
+
+<h2>Do text links match price links?</h2>
+<p class="small">Two companies are <b>linked in the text</b> when at least 3 articles are about both of them.</p>
+
+<p class="answer by-mode" data-mode="shock">Yes. 134 pairs are linked both in the text and in the prices, while about 79 would be expected by chance.
+<span class="tag">shock events</span></p>
+
+<p class="answer by-mode" data-mode="sentiment">No. 0 pairs are linked both in the text and in the prices, close to the 2 expected by chance.
+<span class="tag">sentiment events</span></p>
+
+<div class="card" data-explorable="overlap">
+  <div class="panels one"><div class="panel"><h3 class="ph">Pairs linked in both the text and the prices</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+  <div class="readout"><div class="tile"><div class="label">Observed</div><div class="value" data-r="obs">–</div></div><div class="tile"><div class="label">Expected by chance</div><div class="value" data-r="nullmean">–</div></div><div class="tile"><div class="label">z-score</div><div class="value" data-r="z">–</div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>The grey bars show the overlap when the text links are shuffled at random, 500 times. The blue line shows the real overlap.</dd>
+  <dt>What it means</dt><dd>The further the blue line is to the right of the grey bars, the more the news text and the price reactions agree.</dd>
+</dl>
+
+<h2>Which pairs react most?</h2>
+
+<p class="answer by-mode" data-mode="shock">Companies in the same sub-industry react the most.
+Within a sub-industry, pairs that are also linked in the text react a little more.
+Between different sectors, a text link makes no difference.
+<span class="tag">shock events</span></p>
+
+<p class="answer by-mode" data-mode="sentiment">Companies in the same sub-industry react the most.
+Within a sub-industry, pairs that are also linked in the text react a little more.
+Between different sectors, a text link makes no difference.
+<span class="tag">sentiment events</span></p>
+
+<div class="card wide" data-explorable="pooled">
+  <div class="panels one"><div class="panel"><h3 class="ph">Average extra move, by type of pair</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+  <div class="readout"><div class="tile"><div class="label">Same sub-industry vs other sectors</div><div class="value" data-r="subvsother">–</div><div class="ci" data-ci="subvsother"></div></div><div class="tile"><div class="label">Text link, same sub-industry</div><div class="value" data-r="textwithin">–</div><div class="ci" data-ci="textwithin"></div></div><div class="tile"><div class="label">Text link, other sectors</div><div class="value" data-r="textacross">–</div><div class="ci" data-ci="textacross"></div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each row is a type of company pair. The blue dot is the average move in the direction of the news, and the line around it is the 95% confidence interval.
+  The grey ring shows the same measure on fake news days and should be close to zero.</dd>
+  <dt>What it means</dt><dd>When a row's line lies entirely to the right of the dotted zero line, that type of pair reacts to the news.</dd>
+</dl>
+
+
+<h2>Which kind of text link matters?</h2>
+<p class="small">We hand-labelled the news sentences that name two companies: supplier, competitor, partner, or no relation.
+Each group is compared with unlinked pairs.</p>
+
+<p class="answer by-mode" data-mode="shock">Same sub-industry: competitors react +0.47% more [+0.06%, +0.84%]; pairs only co-mentioned in the news react +0.52% more [+0.28%, +0.74%]. Too few pairs to interpret: supplier/customer pairs (19), partners (17).
+Across sectors: supplier/customer pairs are no different [-0.51%, +0.50%]; pairs only co-mentioned in the news are no different [-0.11%, +0.03%]. Too few pairs to interpret: competitors (0), partners (13).
+<span class="tag">shock events</span></p>
+
+<p class="answer by-mode" data-mode="sentiment">Same sub-industry: competitors react +0.20% more [+0.01%, +0.38%]; pairs only co-mentioned in the news react +0.16% more [+0.05%, +0.29%]. Too few pairs to interpret: supplier/customer pairs (19), partners (18).
+Across sectors: pairs only co-mentioned in the news are no different [-0.06%, +0.03%]. Too few pairs to interpret: supplier/customer pairs (19), competitors (0), partners (14).
+<span class="tag">sentiment events</span></p>
+
+<div class="card wide" data-explorable="relations">
+  <div class="controls"><span class="ctl">relations
+  <span class="seg" data-key="conf" role="group" aria-label="relations"><button type="button" data-v="main" class="on" aria-pressed="true">confidence ≥ 0.7</button><button type="button" data-v="all_confidence" aria-pressed="false">all</button></span>
+</span></div>
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Same sub-industry</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Different sectors</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="readout"><div class="tile"><div class="label">Labelled links</div><div class="value" data-r="links">–</div></div><div class="tile"><div class="label">Supplier vs unlinked, same sub-industry</div><div class="value" data-r="supwithin">–</div><div class="ci" data-ci="supwithin"></div></div><div class="tile"><div class="label">Competitor vs unlinked, same sub-industry</div><div class="value" data-r="compwithin">–</div><div class="ci" data-ci="compwithin"></div></div><div class="tile"><div class="label">Supplier vs unlinked, other sectors</div><div class="value" data-r="supacross">–</div><div class="ci" data-ci="supacross"></div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each row is a kind of pair, with the number of pairs in brackets. The dashed line is unlinked pairs. Grey rows have fewer than 20 pairs: too few to trust.</dd>
+  <dt>By direction</dt><dd><span class="by-mode" data-mode="shock">Supplier pairs vs unlinked, same sub-industry: customer news → supplier: too few pairs (8); supplier news → customer: too few pairs (11).</span><span class="by-mode" data-mode="sentiment">Supplier pairs vs unlinked, same sub-industry: customer news → supplier: too few pairs (8); supplier news → customer: too few pairs (11).</span></dd>
+</dl>
+
+
+<h2>Hidden or obvious links?</h2>
+
+<p class="answer by-mode" data-mode="shock">Mostly obvious. Links stay within the same sector more often than random pairs would.
+<span class="tag">shock events</span></p>
+
+<p class="answer by-mode" data-mode="sentiment">Unclear. Links cross sectors about as often as random pairs, but there are only 18 links.
+<span class="tag">sentiment events</span></p>
+
+<div class="card wide" data-explorable="hidden">
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Share of links between sectors</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Do communities match sectors?</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Companies per community and sector</h3><svg class="chart chart-c"></svg></div></div>
+  <div class="readout"><div class="tile"><div class="label">Links</div><div class="value" data-r="links">–</div></div><div class="tile"><div class="label">Between sectors</div><div class="value" data-r="cross">–</div></div><div class="tile"><div class="label">Match score (NMI)</div><div class="value" data-r="nmi">–</div></div><div class="tile"><div class="label">Communities</div><div class="value" data-r="comms">–</div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Left: the share of links between different sectors, compared with random pairs. Right: how well the network's communities match the official sectors,
+  from 0 (no match) to 1 (perfect match); values above the green line are better than chance. Bottom: each column is one community.</dd>
+  <dt>What it means</dt><dd>Hidden supply-chain links would often cross sectors.
+  <span class="by-mode" data-mode="shock">Links in the opposite direction (red) cross sectors more often. This is partly a side effect of subtracting the market average.</span><span class="by-mode" data-mode="sentiment">Links in the opposite direction (red) cross sectors more often. This is partly a side effect of subtracting the market average.</span></dd>
+</dl>
+
+<nav class="pager" aria-label="Previous and next page">
+  <span><a href="network.html" data-page="network.html">← Network</a></span>
+  <span><a href="prediction.html" data-page="prediction.html">Prediction →</a></span>
+</nav>
+<footer>DTU 02805 Social Graphs final project · every number comes from results/results.json · not investment advice</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

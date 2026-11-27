@@ -1,0 +1,7170 @@
+{
+ "timeline_monthly": [
+  {
+   "month": "2021-01",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": -0.004998192464674589,
+   "abnormal_return_sum": 0.00666037494060151
+  },
+  {
+   "month": "2021-02",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": 0.0557941015696235,
+   "abnormal_return_sum": -0.0013876250750466251
+  },
+  {
+   "month": "2021-03",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": -0.026369567127623172,
+   "abnormal_return_sum": -0.07636180500567058
+  },
+  {
+   "month": "2021-04",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": 0.12445470287240679,
+   "abnormal_return_sum": 0.08133595051977466
+  },
+  {
+   "month": "2021-05",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": 0.08228118983561994,
+   "abnormal_return_sum": 0.05647698522879352
+  },
+  {
+   "month": "2021-06",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": 0.23162190766895696,
+   "abnormal_return_sum": 0.20473829926781456
+  },
+  {
+   "month": "2021-07",
+   "n_headlines": 0,
+   "n_naming_nvidia": 0,
+   "mean_finbert": null,
+   "return": -0.025171637653367274,
+   "abnormal_return_sum": -0.03822499075541788
+  },
+  {
+   "month": "2021-08",
+   "n_headlines": 107,
+   "n_naming_nvidia": 49,
+   "mean_finbert": 0.0016234682994746717,
+   "return": 0.14820997982826345,
+   "abnormal_return_sum": 0.11226925022347597
+  },
+  {
+   "month": "2021-09",
+   "n_headlines": 94,
+   "n_naming_nvidia": 37,
+   "mean_finbert": 0.08142177464361204,
+   "return": -0.074558943479611,
+   "abnormal_return_sum": -0.02869130770323261
+  },
+  {
+   "month": "2021-10",
+   "n_headlines": 100,
+   "n_naming_nvidia": 34,
+   "mean_finbert": 0.12183625662699342,
+   "return": 0.23416682655803323,
+   "abnormal_return_sum": 0.14209154731162607
+  },
+  {
+   "month": "2021-11",
+   "n_headlines": 213,
+   "n_naming_nvidia": 86,
+   "mean_finbert": 0.09550622977237676,
+   "return": 0.2780536916402132,
+   "abnormal_return_sum": 0.24991454991049858
+  },
+  {
+   "month": "2021-12",
+   "n_headlines": 197,
+   "n_naming_nvidia": 49,
+   "mean_finbert": -0.05356509601791876,
+   "return": -0.0998102647828143,
+   "abnormal_return_sum": -0.14995271222959408
+  },
+  {
+   "month": "2022-01",
+   "n_headlines": 236,
+   "n_naming_nvidia": 79,
+   "mean_finbert": 0.02161547692169009,
+   "return": -0.1674542363448841,
+   "abnormal_return_sum": -0.1071183257911297
+  },
+  {
+   "month": "2022-02",
+   "n_headlines": 272,
+   "n_naming_nvidia": 102,
+   "mean_finbert": 0.023963642481248826,
+   "return": -0.0041247936667137,
+   "abnormal_return_sum": 0.014489677601088258
+  },
+  {
+   "month": "2022-03",
+   "n_headlines": 229,
+   "n_naming_nvidia": 80,
+   "mean_finbert": 0.0835199363582552,
+   "return": 0.11915700687965303,
+   "abnormal_return_sum": 0.09223503932232706
+  },
+  {
+   "month": "2022-04",
+   "n_headlines": 222,
+   "n_naming_nvidia": 79,
+   "mean_finbert": -0.06436125254929737,
+   "return": -0.32027398462892875,
+   "abnormal_return_sum": -0.28533751327428364
+  },
+  {
+   "month": "2022-05",
+   "n_headlines": 245,
+   "n_naming_nvidia": 96,
+   "mean_finbert": -0.07704367297226374,
+   "return": 0.00673962483598034,
+   "abnormal_return_sum": 0.006469898456426079
+  },
+  {
+   "month": "2022-06",
+   "n_headlines": 149,
+   "n_naming_nvidia": 61,
+   "mean_finbert": -0.016970853305628034,
+   "return": -0.1879711287190894,
+   "abnormal_return_sum": -0.09987585175770206
+  },
+  {
+   "month": "2022-07",
+   "n_headlines": 131,
+   "n_naming_nvidia": 51,
+   "mean_finbert": 0.09709720746507398,
+   "return": 0.19816605165270884,
+   "abnormal_return_sum": 0.06909407210778748
+  },
+  {
+   "month": "2022-08",
+   "n_headlines": 220,
+   "n_naming_nvidia": 91,
+   "mean_finbert": -0.12539529398041355,
+   "return": -0.16896984866517928,
+   "abnormal_return_sum": -0.14372813326076023
+  },
+  {
+   "month": "2022-09",
+   "n_headlines": 200,
+   "n_naming_nvidia": 79,
+   "mean_finbert": -0.11220298213884235,
+   "return": -0.19553415040915745,
+   "abnormal_return_sum": -0.10639771384951413
+  },
+  {
+   "month": "2022-10",
+   "n_headlines": 162,
+   "n_naming_nvidia": 53,
+   "mean_finbert": -0.07786424819345551,
+   "return": 0.11187074779873352,
+   "abnormal_return_sum": 0.016157934627064812
+  },
+  {
+   "month": "2022-11",
+   "n_headlines": 147,
+   "n_naming_nvidia": 62,
+   "mean_finbert": 0.005144404827103931,
+   "return": 0.2541550946470441,
+   "abnormal_return_sum": 0.1595889995327765
+  },
+  {
+   "month": "2022-12",
+   "n_headlines": 151,
+   "n_naming_nvidia": 43,
+   "mean_finbert": -0.08048670095027677,
+   "return": -0.13644160303611708,
+   "abnormal_return_sum": -0.08157102360795761
+  },
+  {
+   "month": "2023-01",
+   "n_headlines": 157,
+   "n_naming_nvidia": 55,
+   "mean_finbert": 0.07709166021115936,
+   "return": 0.3368689389934354,
+   "abnormal_return_sum": 0.2020045398801323
+  },
+  {
+   "month": "2023-02",
+   "n_headlines": 240,
+   "n_naming_nvidia": 107,
+   "mean_finbert": 0.123018700904989,
+   "return": 0.1883092564351978,
+   "abnormal_return_sum": 0.17968601517775726
+  },
+  {
+   "month": "2023-03",
+   "n_headlines": 271,
+   "n_naming_nvidia": 121,
+   "mean_finbert": 0.12212698194078028,
+   "return": 0.19666243427018149,
+   "abnormal_return_sum": 0.18457113811133843
+  },
+  {
+   "month": "2023-04",
+   "n_headlines": 290,
+   "n_naming_nvidia": 112,
+   "mean_finbert": 0.09428287989877421,
+   "return": -0.0010079702400412893,
+   "abnormal_return_sum": 0.025994296738813788
+  },
+  {
+   "month": "2023-05",
+   "n_headlines": 565,
+   "n_naming_nvidia": 254,
+   "mean_finbert": 0.07261246031529345,
+   "return": 0.3634365103121424,
+   "abnormal_return_sum": 0.2981149130569749
+  },
+  {
+   "month": "2023-06",
+   "n_headlines": 613,
+   "n_naming_nvidia": 189,
+   "mean_finbert": 0.11359823308277384,
+   "return": 0.11821050276459277,
+   "abnormal_return_sum": 0.020418616902974727
+  },
+  {
+   "month": "2023-07",
+   "n_headlines": 500,
+   "n_naming_nvidia": 146,
+   "mean_finbert": 0.08566682015359402,
+   "return": 0.10465238941644195,
+   "abnormal_return_sum": 0.05378781813494943
+  },
+  {
+   "month": "2023-08",
+   "n_headlines": 860,
+   "n_naming_nvidia": 303,
+   "mean_finbert": 0.06780582961929572,
+   "return": 0.056196288434827935,
+   "abnormal_return_sum": 0.077023215951958
+  },
+  {
+   "month": "2023-09",
+   "n_headlines": 595,
+   "n_naming_nvidia": 145,
+   "mean_finbert": 0.07057024713668253,
+   "return": -0.11857797194934827,
+   "abnormal_return_sum": -0.07393861611346073
+  },
+  {
+   "month": "2023-10",
+   "n_headlines": 630,
+   "n_naming_nvidia": 168,
+   "mean_finbert": 0.06494886117159493,
+   "return": -0.062507213647235,
+   "abnormal_return_sum": -0.014336773909150606
+  },
+  {
+   "month": "2023-11",
+   "n_headlines": 626,
+   "n_naming_nvidia": 192,
+   "mean_finbert": 0.14937340743250596,
+   "return": 0.14688583677946077,
+   "abnormal_return_sum": 0.022014122352814726
+  },
+  {
+   "month": "2023-12",
+   "n_headlines": 294,
+   "n_naming_nvidia": 99,
+   "mean_finbert": 0.123396778110174,
+   "return": 0.058934184498592446,
+   "abnormal_return_sum": -0.022784514173704168
+  }
+ ],
+ "nvda_shock_events": [
+  {
+   "date": "2021-10-26",
+   "ar": 0.07012987868551787,
+   "ar_in_sd": 2.775533022741091,
+   "sign": 1,
+   "top_headline": "Why AMD's and Nvidia's Stock Prices Were Up Last Week",
+   "finbert": 0.11806091330945492,
+   "news_type": "other",
+   "semis_same_direction": 9,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 1,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-11-04",
+   "ar": 0.10696589997925172,
+   "ar_in_sd": 4.233393715551119,
+   "sign": 1,
+   "top_headline": "Why Nvidia Stock Rocketed Higher Today",
+   "finbert": 0.3638205863535404,
+   "news_type": "other",
+   "semis_same_direction": 8,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-11-18",
+   "ar": 0.08098844021326017,
+   "ar_in_sd": 3.205282748030982,
+   "sign": 1,
+   "top_headline": "US STOCKS-S&P, Nasdaq rise on strong results from Nvidia, retailers",
+   "finbert": 0.15505085308104755,
+   "news_type": "earnings",
+   "semis_same_direction": 9,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 3,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-12-07",
+   "ar": 0.05389177314654579,
+   "ar_in_sd": 2.1328768682612593,
+   "sign": 1,
+   "top_headline": "New Troubles Hit Nvidia, No Need to Worry",
+   "finbert": -0.12558049522340298,
+   "news_type": "other",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-12-13",
+   "ar": -0.05868782128407711,
+   "ar_in_sd": -2.322690257844706,
+   "sign": -1,
+   "top_headline": "Why Nvidia Stock Keeps Dropping",
+   "finbert": -0.15099361538887024,
+   "news_type": "other",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-12-15",
+   "ar": 0.05698747265611112,
+   "ar_in_sd": 2.255395491968166,
+   "sign": 1,
+   "top_headline": "Nvidia Stock Was Hot Before, But the Metaverse Should Light Things Up",
+   "finbert": 0.023240355774760246,
+   "news_type": "other",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2021-12-16",
+   "ar": -0.061455926205148025,
+   "ar_in_sd": -2.432243657377836,
+   "sign": -1,
+   "top_headline": "Why Nvidia Stock Dropped Again Today",
+   "finbert": -0.3697272138670087,
+   "news_type": "merger",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-02-11",
+   "ar": -0.05394325028795072,
+   "ar_in_sd": -2.134914181152194,
+   "sign": -1,
+   "top_headline": "Why Nvidia Stock Slipped Early Today",
+   "finbert": -0.19971012960498533,
+   "news_type": "earnings",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-02-15",
+   "ar": 0.06242098993741781,
+   "ar_in_sd": 2.4704380234336507,
+   "sign": 1,
+   "top_headline": "Buy Nvidia Stock: It’s America’s 7th-Largest Company ",
+   "finbert": 0.018286891863681376,
+   "news_type": "earnings",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-02-17",
+   "ar": -0.051461861153421676,
+   "ar_in_sd": -2.0367081438076786,
+   "sign": -1,
+   "top_headline": "Why Nvidia Stock Dropped Today After Record Earnings",
+   "finbert": -0.21540635842829942,
+   "news_type": "earnings",
+   "semis_same_direction": 8,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 2,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-03-15",
+   "ar": 0.05311046967655789,
+   "ar_in_sd": 2.1019551894792676,
+   "sign": 1,
+   "top_headline": "Should Investors Worry About Nvidia's Latest Hack?",
+   "finbert": 0.03324632439762354,
+   "news_type": "merger",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-03-18",
+   "ar": 0.0521362427332676,
+   "ar_in_sd": 2.063398170653215,
+   "sign": 1,
+   "top_headline": "Why Nvidia Stock Rocketed 18% Higher This Week",
+   "finbert": 0.40381218905427624,
+   "news_type": "earnings",
+   "semis_same_direction": 6,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-03-24",
+   "ar": 0.0770728779165126,
+   "ar_in_sd": 3.0503163818982673,
+   "sign": 1,
+   "top_headline": "Up 15% Over The Last Month, NVIDIA Stock Could Continue Rallying",
+   "finbert": 0.14702880413581929,
+   "news_type": "product_launch",
+   "semis_same_direction": 12,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-05-09",
+   "ar": -0.062284925693981724,
+   "ar_in_sd": -2.4650530034115197,
+   "sign": -1,
+   "top_headline": "Why Nvidia Stock Fell Nearly 7% Today",
+   "finbert": -0.22346278124799332,
+   "news_type": "merger",
+   "semis_same_direction": 7,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-05-13",
+   "ar": 0.06245815808853439,
+   "ar_in_sd": 2.4719090288417864,
+   "sign": 1,
+   "top_headline": "1 Reason Why Nvidia Stock Is Rising Today",
+   "finbert": 0.46678056629995507,
+   "news_type": "other",
+   "semis_same_direction": 9,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-08-08",
+   "ar": -0.06530490508932191,
+   "ar_in_sd": -2.5845748491194214,
+   "sign": -1,
+   "top_headline": "Nvidia expects second-quarter revenue to drop on gaming weakness",
+   "finbert": -0.3942687671764621,
+   "news_type": "earnings",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-08-26",
+   "ar": -0.057129236940044285,
+   "ar_in_sd": -2.2610061027217676,
+   "sign": -1,
+   "top_headline": "Why Nvidia, AMD, and Applied Materials Stocks Dropped Today",
+   "finbert": -0.6206998561974615,
+   "news_type": "earnings",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-09-01",
+   "ar": -0.0710145613687105,
+   "ar_in_sd": -2.8105461447922404,
+   "sign": -1,
+   "top_headline": "NVIDIA (NVDA) Falls 7% as US Halts Top AI Chip Sales to China",
+   "finbert": -0.5266783537420755,
+   "news_type": "merger",
+   "semis_same_direction": 5,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-09-13",
+   "ar": -0.05637453096229844,
+   "ar_in_sd": -2.2311370739574805,
+   "sign": -1,
+   "top_headline": "Why Nvidia, Amazon, and Apple Stocks All Slumped Tuesday Morning",
+   "finbert": -0.4638785251881927,
+   "news_type": "merger",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-11-10",
+   "ar": 0.06854595842253804,
+   "ar_in_sd": 2.712846146937367,
+   "sign": 1,
+   "top_headline": "Why Nvidia, Shopify, and Snowflake Stocks All Surged Early Thursday",
+   "finbert": 0.12703660130500793,
+   "news_type": "other",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-12-08",
+   "ar": 0.051253578764466345,
+   "ar_in_sd": 2.0284649433425352,
+   "sign": 1,
+   "top_headline": "Why Amazon, Nvidia, and Snowflake All Gained Ground Today",
+   "finbert": 0.21078012371435761,
+   "news_type": "other",
+   "semis_same_direction": 9,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-12-22",
+   "ar": -0.056295810900288665,
+   "ar_in_sd": -2.2280215669046286,
+   "sign": -1,
+   "top_headline": "Better Stock to Buy for 2023: Nvidia Stock vs. AMD Stock",
+   "finbert": 0.1430537374690175,
+   "news_type": "merger",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2022-12-27",
+   "ar": -0.07192613617094043,
+   "ar_in_sd": -2.8466235773175916,
+   "sign": -1,
+   "top_headline": "Better Buy: Apple vs. Nvidia",
+   "finbert": 0.18023401033133268,
+   "news_type": "merger",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-01-23",
+   "ar": 0.052209362717637764,
+   "ar_in_sd": 2.066292043208617,
+   "sign": 1,
+   "top_headline": "Why Qualcomm, Skyworks, and Nvidia Stocks Popped Today",
+   "finbert": -0.07685303284476201,
+   "news_type": "other",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-02-23",
+   "ar": 0.12128250395697465,
+   "ar_in_sd": 4.800002525639965,
+   "sign": 1,
+   "top_headline": "Nvidia's Revenue Is Down 21% -- So Why Are Investors Buying It Up?",
+   "finbert": 0.2612093478674069,
+   "news_type": "earnings",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-05-25",
+   "ar": 0.20481211451598744,
+   "ar_in_sd": 8.105857274410816,
+   "sign": 1,
+   "top_headline": "Raymond James Maintains NVIDIA (NVDA) Strong Buy Recommendation",
+   "finbert": 0.12745599648042116,
+   "news_type": "merger",
+   "semis_same_direction": 7,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-08-14",
+   "ar": 0.06335628218597342,
+   "ar_in_sd": 2.5074541222839106,
+   "sign": 1,
+   "top_headline": "Why Artificial Intelligence (AI) Poster Child Nvidia Stock Rallied on Monday",
+   "finbert": 0.3934882945780243,
+   "news_type": "merger",
+   "semis_same_direction": 11,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-08-21",
+   "ar": 0.07417708172286085,
+   "ar_in_sd": 2.9357093397465155,
+   "sign": 1,
+   "top_headline": "PREVIEW-Nvidia earnings will be major test for AI demand, market rally",
+   "finbert": 0.07923619695007801,
+   "news_type": "earnings",
+   "semis_same_direction": 9,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 4,
+   "semi_equipment_total": 4
+  },
+  {
+   "date": "2023-10-17",
+   "ar": -0.0522735598938762,
+   "ar_in_sd": -2.0688327774285566,
+   "sign": -1,
+   "top_headline": "Nvidia may be forced to shift out of some countries after new US export curbs",
+   "finbert": -0.07918407001039561,
+   "news_type": "merger",
+   "semis_same_direction": 10,
+   "semis_total": 14,
+   "semi_equipment_same_direction": 3,
+   "semi_equipment_total": 4
+  }
+ ],
+ "window_nvda_daily": [
+  {
+   "date": "2023-05-22",
+   "return": -0.0028146466294005634,
+   "ar": -0.01067744219022793,
+   "market_mean": 0.007858826994512683
+  },
+  {
+   "date": "2023-05-23",
+   "return": -0.015653058722665314,
+   "ar": -0.00560875757885641,
+   "market_mean": -0.010168103894747833
+  },
+  {
+   "date": "2023-05-24",
+   "return": -0.004887948901691419,
+   "ar": 0.006799992052055153,
+   "market_mean": -0.01169992604694457
+  },
+  {
+   "date": "2023-05-25",
+   "return": 0.2436962668657081,
+   "ar": 0.20481211451598744,
+   "market_mean": 0.013275691521388662
+  },
+  {
+   "date": "2023-05-26",
+   "return": 0.025434502296638017,
+   "ar": 0.004208019028083706,
+   "market_mean": 0.020908408419729133
+  },
+  {
+   "date": "2023-05-30",
+   "return": 0.02991307954676259,
+   "ar": 0.028904552260187115,
+   "market_mean": 0.0005698576308722012
+  },
+  {
+   "date": "2023-05-31",
+   "return": -0.056767392139999595,
+   "ar": -0.041770841534593886,
+   "market_mean": -0.016671517299486224
+  }
+ ],
+ "window_nvda_headlines": [
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "TipRanks ‘Perfect 10’ List: 2 Stocks That Will Benefit Most From ChatGPT’s Meteoric Growth (Besides Microsoft)",
+   "score": 0.3433661572635174,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "Better Buy: Apple vs. Nvidia",
+   "score": 0.3815237209200859,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "Is It Too Late to Buy AMD Stock?",
+   "score": -0.20399979315698147,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "3 Companies That Could Be Worth $1 Trillion by 2027",
+   "score": 0.0588810620829463,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "3 Breakout Growth Stocks You Can Buy and Hold for the Next Decade",
+   "score": 0.08397060446441174,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "Wall St Week Ahead-Artificial intelligence gives real boost to U.S. stock market",
+   "score": 0.9143029134720564,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-21 00:00:00 UTC",
+   "title": "Weekly Preview: Earnings to Watch This Week 5-21-23 (NVDA, PANW)",
+   "score": -0.015410758554935455,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Will The Breakout in VanEck Semiconductor ETF Continue?",
+   "score": -0.1900678277015686,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Wall St set to open flat amid debt limit talks; Micron slides",
+   "score": -0.6325758397579193,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Small-Cap Russell 2000 Leads Monday Trading; ZM Beats",
+   "score": 0.7353624515235424,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Is It Time to Sell Nvidia Stock? NVDA Stock Analysis and Earnings Preview",
+   "score": 0.018988849595189095,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Trillion Is the New Billion: 3 Stocks Poised to Join the Trillion Dollar Company Club",
+   "score": 0.07058216817677021,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Intel gives details on future AI chips as it shifts strategy",
+   "score": 0.021565167233347893,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Digital Turbine (APPS) to Post Q4 Earnings: What's in Store?",
+   "score": 0.01353243924677372,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Keybanc Maintains NVIDIA (NVDA) Overweight Recommendation",
+   "score": -0.0458233542740345,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Wedbush Maintains NVIDIA (NVDA) Neutral Recommendation",
+   "score": 0.031216250732541084,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Factors to Note Ahead of Intuit's (INTU) Q3 Earnings Release",
+   "score": 0.03365013748407364,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "The 3 Best Momentum Stocks to Buy in May 2023",
+   "score": 0.05494692362844944,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "US STOCKS-Futures inch lower as Micron slides, debt ceiling talks linger",
+   "score": -0.9371824897825718,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "7 High-Reward Stocks Riding the Crypto Boom",
+   "score": -0.025250501930713654,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Everyone Is Talking About This Stock. Is It a Good Long-Term Option?",
+   "score": 0.07593247015029192,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "The Zacks Analyst Blog Highlights NVIDIA, Cisco, Philip Morris, BCE and Ameriprise Financial",
+   "score": 0.01927112601697445,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Should You Invest in the SPDR S&P Semiconductor ETF (XSD)?",
+   "score": 0.06229586340487003,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Are AI Stocks in a Bubble That's About to Burst?",
+   "score": -0.5744597353041172,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "US STOCKS-Futures flat as debt limit talks to continue, Micron slides",
+   "score": -0.9336847178637981,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Nvidia chips away at Intel, AMD turf in supercomputers",
+   "score": 0.11122938618063927,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Why NVIDIA (NVDA) Might Surprise This Earnings Season",
+   "score": 0.05706646665930748,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-22",
+   "published": "2023-05-22 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Bulls vs. Bears - Who Will Emerge Victorious?",
+   "score": 0.06663275882601738,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Introducing CHAT, the World’s First Generative AI ETF",
+   "score": 0.2229312788695097,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Video Game ETFs in Focus on Upbeat Earnings",
+   "score": 0.03902266174554825,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "GitLab (GTLB) Boosts AI-Powered Capabilities With GitLab 16",
+   "score": 0.9383686846122146,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "7 Stocks That Could Be the Next $2 Trillion-Dollar Companies",
+   "score": -0.0008615013211965561,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Time to Buy Snowflake or Nvidia Stock as Earnings Approach?",
+   "score": 0.037839602679014206,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Stifel Maintains NVIDIA (NVDA) Hold Recommendation",
+   "score": 0.00799083337187767,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Should You Invest in the iShares Semiconductor ETF (SOXX)?",
+   "score": 0.05641004629433155,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Why Nvidia Stock Is THE Only Way to Play AI Right Now",
+   "score": -0.02812463976442814,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "3 AI Stocks You Should Be Buying Hand Over Fist",
+   "score": 0.040842583402991295,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "6 Stocks With Heavy Call Flow: ENPH, META, MRNA, MSFT, NVDA, QCOM",
+   "score": 0.03314625471830368,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Lions Gate (LGF.A) to Report Q4 Earnings: What's in the Cards?",
+   "score": 0.005722567439079285,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "Tech group AOM's video licensing policy no longer in EU antitrust crosshairs",
+   "score": -0.019017552956938744,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-23",
+   "published": "2023-05-23 00:00:00 UTC",
+   "title": "1 Monster Opportunity in the Global Chip Shortage",
+   "score": 0.4732641726732254,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Compared to Estimates, Nvidia (NVDA) Q1 Earnings: A Look at Key Metrics",
+   "score": 0.11181866563856602,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Record-Setting AI Demand Drives Nvidia's Stock to a New All-Time High. Is it a Buy?",
+   "score": 0.30164944007992744,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia (NVDA) Q1 2024 Earnings Call Transcript",
+   "score": 0.010044382885098457,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia Stock Soars 25% as AI-Powered Guidance Demolishes Estimates",
+   "score": -0.8898826874792576,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia Stock Rockets 25% After Earnings -- NVDA Stock Earnings Update",
+   "score": -0.1219230592250824,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "AMD Stock (NASDAQ:AMD): Waiting for Its Valuation to Cool Down",
+   "score": -0.11074785888195038,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "NVDA EPS Takeaway: Valuation is Not a Timing Tool",
+   "score": -0.003275163471698761,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "US STOCKS-Wall St slides as debt ceiling talks drag on; Fed minutes in focus",
+   "score": -0.9343446725979447,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "NVIDIA Corporation Q1 Profit Increases, beats estimates",
+   "score": 0.8783241175115108,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Why AI Hype Lifted Nvidia but Not Snowflake Stock",
+   "score": 0.08887827396392822,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia (NVDA) Beats Q1 Earnings and Revenue Estimates",
+   "score": 0.8920942731201649,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia Earnings: This Is the Reason Why the Stock Is Soaring",
+   "score": -0.0070665143430233,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "3 AI Stocks to Buy Before They Soar to New Heights in 2023",
+   "score": 0.1990899881348014,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "After Hours Most Active for May 24, 2023 : NVDA, BAC, QQQ, AMZN, GOOGL, T, AAPL, SNOW, SQQQ, M, DM, NU",
+   "score": 0.003068694844841957,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia forecasts second-quarter revenue above estimates",
+   "score": 0.1528720259666443,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "After-Hours Earnings Report for May 24, 2023 : NVDA, SNOW, SPLK, PATH, NTNX, ELF, ENS, AEO, RAMP, APPS, STEP, PLUS",
+   "score": 0.003396410495042801,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "11 Billion Reasons Why Nvidia Is the Top AI Stock to Own",
+   "score": 0.12337180133908987,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Market Eagerly Awaits Fed Minutes",
+   "score": 0.07681703567504883,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia (NVDA) Q1 2024 Earnings: What to Expect",
+   "score": -0.00694761797785759,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Down Market Awaits Fed Minutes, NVIDIA Earnings",
+   "score": -0.05744999647140503,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia - The One Stop AI Shop",
+   "score": 0.045030780136585236,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "NVIDIA Q1 24 Earnings Conference Call At 5:00 PM ET",
+   "score": -0.026569584384560585,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "This ETF Is a Good Buy If You Believe in the Future of Artificial Intelligence",
+   "score": 0.18724762368947268,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Stock Market News for May 24, 2023",
+   "score": -0.03430386632680893,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "US STOCKS-Wall St set to open lower as debt ceiling impasse keeps investors on edge",
+   "score": -0.9321606904268265,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "US STOCKS-Wall St slides on default worries as debt ceiling talks drag on",
+   "score": -0.9446024745702744,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "3 Momentum Stocks to Make You the Millionaire Next Door",
+   "score": 0.06545102223753929,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "If You Invested $1000 in Nvidia a Decade Ago, This is How Much It'd Be Worth Now",
+   "score": 0.05780920758843422,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "Nvidia Has Had Numerous Updates Before Earnings -- Here Is What Investors Should Know",
+   "score": 0.0069274939596652985,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "1 Unlikely Reason Why Nvidia's Magnificent Rally Could Become Unstoppable",
+   "score": 0.10208862274885178,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "US STOCKS-Futures dip as debt ceiling impasse keeps investors on edge",
+   "score": -0.9451145268976688,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "AI Industry Outlook: 3 Things to Expect for the Second Half of 2023",
+   "score": 0.00963711366057396,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "US STOCKS-Futures dip as debt ceiling talks drag on",
+   "score": -0.9510956266894937,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "China was reducing Micron chip purchases years before ban",
+   "score": -0.6223569884896278,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-24",
+   "published": "2023-05-24 00:00:00 UTC",
+   "title": "ANALYSIS-China was reducing Micron chip purchases years before ban",
+   "score": -0.4985632747411728,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nasdaq Gains, Major Indices Still Negative for the Week",
+   "score": -0.9383653774857521,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Thursday Sector Leaders: Technology & Communications, Industrial",
+   "score": 0.022655798122286797,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Nvidia fuels Wall Street gains; gold falls to two-month low",
+   "score": -0.27860549092292786,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "MORNING BID ASIA-Happy Friday, it's AI boom time",
+   "score": 0.16935977339744568,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Unusual Call Option Trade in NVIDIA (NVDA) Worth $5,705.48K",
+   "score": 0.03373079001903534,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Why Twilio Stock Popped This Week",
+   "score": -0.0700870156288147,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Unusual Call Option Trade in NVIDIA (NVDA) Worth $2,248.73K",
+   "score": 0.0487873088568449,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Unusual Call Option Trade in NVIDIA (NVDA) Worth $3,903.44K",
+   "score": 0.04022825323045254,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Stocks limp toward U.S. debt denouement; Japan sparkles",
+   "score": -0.884927973151207,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "3 Tech Stocks to Buy Before They Soar to New Heights in 2023",
+   "score": 0.2647205349057913,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Investors Are Diving Into These 3 Tech Stocks",
+   "score": 0.08864530175924301,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Deutsche Bank Maintains NVIDIA (NVDA) Hold Recommendation",
+   "score": 0.007682105526328087,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Why Nvidia Outshines AMD and Other Semiconductor Stocks in AI",
+   "score": 0.08216747082769871,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "7 Meme Stocks to Buy Before They Soar to New Heights in 2023",
+   "score": 0.20095564238727093,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Best Stocks to Buy Now: Is Snowflake Stock a Buy After Earnings?",
+   "score": -0.003962181508541107,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/25/2023: BKNG, NVDA, MSFT, BABA",
+   "score": 0.0041371844708919525,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Missed Out on Nvidia? Here are 3 Lesser-Loved Tech Stocks to Watch",
+   "score": -0.031092509627342224,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "3 Cloud Computing Stocks to Buy for Sky-High Returns",
+   "score": 0.13727176282554865,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "3 Stocks That AI Predicts Can Be the Next Trillion-Dollar Company",
+   "score": 0.06751250196248293,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "AMD Expands Portfolio With New Processors and Graphics Card",
+   "score": 0.8842846965417266,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "After Hours Most Active for May 25, 2023 : UPWK, XYL, AAPL, T, MRVL, AMZN, NVDA, MSFT, TAL, GPS, DVN, BAC",
+   "score": 0.018555140122771263,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "INDIA STOCKS-Indian shares set to open lower despite improved global cues",
+   "score": -0.957921945489943,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Wells Fargo Maintains NVIDIA (NVDA) Overweight Recommendation",
+   "score": -0.013157546520233154,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Baird Upgrades NVIDIA (NVDA)",
+   "score": 0.034616719000041485,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/25/2023: NVDA, MSFT, BABA",
+   "score": 0.0022388361394405365,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Why Medtronic Stock Is Sinking Today",
+   "score": -0.82679682970047,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Thursday Sector Leaders: Semiconductors, Computers",
+   "score": 0.010354503989219666,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Thursday's ETF Movers: SMH, OIH",
+   "score": 0.01833788864314556,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Thursday's ETF with Unusual Volume: WTAI",
+   "score": -0.011118702590465546,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Why AMD, Alphabet, and C3.ai Stocks Initially Rallied Thursday Morning",
+   "score": 0.8506220765411854,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS-Nasdaq jumps over 1% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.7432588487863541,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "3 Semiconductor Stocks to Buy Before They Soar to New Heights in 2023",
+   "score": 0.3164183394983411,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Bernstein Maintains NVIDIA (NVDA) Outperform Recommendation",
+   "score": -0.5428862422704697,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "7 Top Stock Tips for June 2023",
+   "score": -0.018383648246526718,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Goldman Sachs Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.03368302807211876,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Susquehanna Maintains NVIDIA (NVDA) Positive Recommendation",
+   "score": 0.2819537157192826,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Keybanc Maintains NVIDIA (NVDA) Overweight Recommendation",
+   "score": -0.0458233542740345,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Raymond James Maintains NVIDIA (NVDA) Strong Buy Recommendation",
+   "score": 0.9337402619421482,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Citigroup Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.034654284827411175,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "TD Cowen Maintains NVIDIA (NVDA) Outperform Recommendation",
+   "score": -0.4160131812095642,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Needham Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.04062508884817362,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Mizuho Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.06129956245422363,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Morgan Stanley Maintains NVIDIA (NVDA) Overweight Recommendation",
+   "score": -0.036664318293333054,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Truist Securities Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.0561787961050868,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "NVDA Is Breaking Records, and It’s All Thanks to AI?",
+   "score": 0.5687306998297572,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Oppenheimer Maintains NVIDIA (NVDA) Outperform Recommendation",
+   "score": 0.2223469316959381,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Rosenblatt Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.031181475147604942,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "AI Revolution: 1999 Deja Vu?",
+   "score": -0.04748288542032242,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Wedbush Upgrades NVIDIA (NVDA)",
+   "score": 0.017522159963846207,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Evercore ISI Group Maintains NVIDIA (NVDA) Outperform Recommendation",
+   "score": -0.8345293253660202,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Jefferies Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.03363080881536007,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Meet the Nasdaq's 3 Biggest Dividend Payers",
+   "score": 0.13800177723169327,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Piper Sandler Maintains NVIDIA (NVDA) Overweight Recommendation",
+   "score": -0.1677577830851078,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "UBS Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.04564884305000305,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "B of A Securities Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.03942250460386276,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "BMO Capital Maintains NVIDIA (NVDA) Cautious Recommendation",
+   "score": 0.008574094623327255,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "NVIDIA Spikes After After Announcing Beamr Integrated Video Codec SDK 12.1",
+   "score": 0.821652963757515,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Why Nvidia Stock Skyrocketed Higher on Thursday",
+   "score": 0.8392106778919697,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Jobless Claims Number Comes in Below Expectations",
+   "score": -0.9468019334599376,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Notable ETF Inflow Detected - SPY, NVDA, GOOGL, GOOG",
+   "score": 0.12521500792354345,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "CANADA STOCKS-TSX falls as mixed earnings from banks overshadow tech rally",
+   "score": -0.9537200396880507,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Think Nvidia Stock's Too Expensive Now? These 2 AI Stocks Might Be More to Your Liking.",
+   "score": 6.818771362304688e-05,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Bifurcated Markets See Q1 GDP +1.3%, Jobless Claims Lower",
+   "score": -0.8254337348043919,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/25/2023: NVDA, NTNX, SPLK, XLK, SOXX",
+   "score": 0.015753021463751793,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS-Nasdaq futures jump over 2% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.6379605084657669,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS SNAPSHOT-Nasdaq jumps at open as Nvidia forecast sparks AI-driven rally",
+   "score": -0.09300395846366882,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "If You Can Only Pick One Stock For The Rest Of 2023, Pick Nvidia",
+   "score": -0.0011470112949609756,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "ETFs to Buy on Nvidia's Blowout Q1 Earnings",
+   "score": 0.19930437952280045,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nasdaq leads Wall Street rally after Nvidia's bumper forecast",
+   "score": 0.4780723601579666,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nasdaq 100 Movers: DLTR, NVDA",
+   "score": 0.06162821967154741,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "What's More Important for Investors, Nvidia's Earnings or Fitch's US Credit Downgrade?",
+   "score": -0.1096251979470253,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Craig-Hallum Upgrades NVIDIA (NVDA)",
+   "score": 0.028822170570492744,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nvidia's AI-Led $600B Surge: How Long Will the ETF Rally Last?",
+   "score": 0.05773122236132622,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-AAArrggh! Stocks in debt ceiling danger zone after U.S. rating warning",
+   "score": -0.9309305176138878,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Chipmakers help European shares buck macro gloom",
+   "score": 0.7006071582436562,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "US STOCKS-Nasdaq futures jump as Nvidia leads AI-driven rally on upbeat forecast",
+   "score": 0.28132832050323486,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Intel Has a Golden Opportunity in the Graphics Card Market",
+   "score": 0.8293149909004569,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Daily Markets: Nvidia Spikes After Earnings; Debt Ceiling Uncertainty Rolls On",
+   "score": -0.29402491450309753,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "AMD Goes Mainstream With RX 7600 Graphics Card",
+   "score": 0.5619859974831343,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "NVIDIA (NVDA) Soars 25% on Q1 Earnings Beat, Strong Guidance",
+   "score": 0.9193225018680096,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Here's Why I Just Sold My Nvidia Position",
+   "score": 0.03575572185218334,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "The 1 Reason I Sold Nvidia Stock -- and Maybe You Should Sell Too",
+   "score": 0.039052823558449745,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nvidia and Microsoft Partner on Generative AI Solutions for Enterprise and Consumers",
+   "score": 0.710883067920804,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Flush With Nvidia Tech, Is ServiceNow a Buy?",
+   "score": 0.10965113807469606,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Cloudflare Stock Rockets Higher on AI \"News.\" But Is It Really a Buy Now?",
+   "score": 0.47557949647307396,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Asian stocks slide to two-month low on debt ceiling jitters",
+   "score": -0.9588781427592039,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Nasdaq futures jump as Nvidia leads AI-driven rally",
+   "score": -0.5442782193422318,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "MORNING BID EUROPE-Fitch puts US on watch; will it matter in Washington?",
+   "score": 0.026629094034433365,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Asian stocks slide to two-month low on debt ceiling jitters",
+   "score": -0.9588781427592039,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "This Tech ETF Dwarfed QQQ",
+   "score": 0.03701910376548767,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "Japan's Nikkei recoups losses on chipmakers boost, foreign inflows",
+   "score": -0.7850587442517281,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "European chip stocks rally on Nvidia boost",
+   "score": -0.5406582057476044,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-25",
+   "published": "2023-05-25 00:00:00 UTC",
+   "title": "European chip stocks rally on Nvidia boost",
+   "score": -0.5406582057476044,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Noteworthy Friday Option Activity: NFLX, RILY, NVDA",
+   "score": 0.011821892112493515,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Wall Street rallies, European shares see biggest gain in 2 months",
+   "score": 0.8868143819272518,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Looking for the Next Nvidia (NVDA)",
+   "score": 0.03593518305569887,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Time to Buy These Artificial Intelligence-Focused Stocks Before Earnings?",
+   "score": 0.014638666063547134,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Q1 Earnings: Can Artificial Intelligence (AI) Sustain Momentum?",
+   "score": 0.8891778737306595,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Nvidia's AI Opportunity Is Shocking Wall Street",
+   "score": -0.9193434901535511,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street indexes end sharply higher on optimism about debt ceiling",
+   "score": 0.24536585807800293,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "3 Long-Term Stock Opportunities With 100% Upside Potential",
+   "score": 0.7709818603470922,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street indexes end sharply higher on optimism about debt ceiling",
+   "score": 0.24536585807800293,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Electrifying Opportunities in EV ETFs as Tesla & Ford Join Forces",
+   "score": 0.8088558567687869,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Why Amazon Stock Jumped Friday",
+   "score": 0.13859829306602478,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Top Analyst Reports for Apple, Chevron & Accenture",
+   "score": 0.02542937733232975,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Why Marvell Technology Stock Soared 29% Friday",
+   "score": 0.9311212245374918,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street jumps on hopes of debt deal breakthrough",
+   "score": 0.36183077096939087,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Tech ETFs Burning Hot on AI-Fueled Nvidia Surge",
+   "score": -0.29742859303951263,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "SPYI Captures Massive Single Day Nvidia Pop, Enhances Income",
+   "score": 0.6396204326301813,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Snowflake Is Still Priced for Perfection",
+   "score": 0.08832355495542288,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Goldman Sachs Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.03368302807211876,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Investors Wait for Debt Ceiling Deal",
+   "score": -0.13422207161784172,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall Street surges on optimism about debt ceiling talks",
+   "score": 0.7609855011105537,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Semiconductor Strength: Bullish Move Just Getting Started?",
+   "score": 0.17788582108914852,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Investors hold their breath as U.S. debt talks edge towards deal",
+   "score": -0.4341292530298233,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall St rises on hopes of debt deal breakthrough",
+   "score": 0.751214437186718,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Ignore the Hype: 3 No-Brainer Stocks to Buy Now to Benefit From the AI Revolution",
+   "score": 0.14868486393243074,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "MORNING BID EUROPE-Counting down the $70 bln to a debt deal",
+   "score": -0.8448240514844656,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "INDIA STOCKS-IT stocks, Reliance boost Indian shares to five-month high",
+   "score": 0.8571056872606277,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US STOCKS-Wall St to open higher on debt ceiling deal hopes; inflation data limits gains",
+   "score": 0.8884207084774971,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Why Nvidia Stock Broke Out This Week",
+   "score": -0.30749569088220596,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "GLOBAL MARKETS-Rates rethink, U.S. debt talks send stocks down for the week",
+   "score": -0.9378383997827768,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "This Chip Stock Could Redefine the AI Revolution",
+   "score": 0.17237190157175064,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "3 Electrical Gear Makers: Hidden Gems Amid Growing Digitization",
+   "score": 0.19288845732808113,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "The Melt-Up In Marvell Is On; But Don't Chase It Higher",
+   "score": -0.17662262171506882,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Should You Invest in the SPDR NYSE Technology ETF (XNTK)?",
+   "score": 0.06620830297470093,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "US stock futures flat as debt ceiling talks drag on, inflation data in focus",
+   "score": -0.904937382787466,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "3 Stocks to Buy if They Take a Dip",
+   "score": -0.015185710042715073,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Japan's chip stocks lift Nikkei to seventh straight weekly gain",
+   "score": 0.3553720712661743,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "NVIDIA (NVDA) Declares $0.04 Dividend",
+   "score": -0.04639209620654583,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "Could Nvidia (NASDAQ:NVDA) Stock Hit $1 Trillion in Market Cap in 2023?",
+   "score": 0.11822772026062012,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "INDIA STOCKS-IT stocks power Indian shares amid improved global cues",
+   "score": 0.8820609375834465,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "ANALYSIS-Investing in AI: how to avoid the hype",
+   "score": 0.03475218266248703,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-26",
+   "published": "2023-05-26 00:00:00 UTC",
+   "title": "2 AI Stocks Billionaires Are Buying Hand Over Fist",
+   "score": 0.09424636326730251,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "Is It Too Late to Buy Nvidia Stock?",
+   "score": -0.23222675174474716,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "Take a Look Into How Apple-Broadcom Deal Puts ETFs in Focus",
+   "score": 0.04553889390081167,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "3 Growth Stocks to Buy to Recession-Proof Your Portfolio",
+   "score": 0.1375680360943079,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "3 High-Growth Stocks to Buy Before They Join the Trillion-Dollar Club",
+   "score": 0.05453976709395647,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "Could These 3 Stocks Be Worth $1 Trillion by 2030?",
+   "score": 0.037182568572461605,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "2023 Server Shipment Forecast: Challenges and Opportunities for AMD, Intel, and Nvidia",
+   "score": 0.10213817656040192,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "The Chip War's Next Chapter",
+   "score": -0.03433257341384888,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "Nvidia CEO Says This Is the Company's \"iPhone Moment\" -- and Wall Street Agrees",
+   "score": 0.350919540040195,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "How Meta Platforms and Big Tech Are Redefining Nvidia's AI Dominance",
+   "score": 0.08413051255047321,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-27 00:00:00 UTC",
+   "title": "3 AI Stocks That Could Beat Out Google and Microsoft",
+   "score": 0.7546100709587336,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "Rally Alert: Nvidia’s Stock Defies Gravity, But Can It Keep Rising?",
+   "score": 0.13813702017068863,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "Japan's Nikkei hits highest since July 1990 on weak yen, US optimism",
+   "score": -0.6634410172700882,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "From Gaming Guru to AI Game-Changer: How Nvidia Reinvented Itself",
+   "score": 0.0705121960490942,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "1 Semiconductor Stock Set to Join Apple, Microsoft, Amazon, and Alphabet in the $1 Trillion Club",
+   "score": 0.1636641127988696,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "2 Top Growth Stocks to Buy Right Now and Hold for the Long-Term",
+   "score": 0.10567141603678465,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "How Long Can the AI Growth Last for Nvidia?",
+   "score": 0.004713013768196106,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "3 Soaring Stocks That Show No Signs of Slowing Down",
+   "score": -0.4985196739435196,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "Tech Giant Nvidia Skyrockets Off a Strong Earnings Report",
+   "score": 0.711038239300251,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-28 00:00:00 UTC",
+   "title": "Is Nvidia the Only AI Stock Worth Owning?",
+   "score": 0.005714893341064453,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "3 Tech Stocks That Will Reign Supreme in the New World",
+   "score": 0.1403435878455639,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Nvidia to build Israeli supercomputer as AI demand soars",
+   "score": 0.8665993418544531,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "SOXQ ETF: Front-Row Exposure to Semiconductor Stocks and AI",
+   "score": -0.02485298365354538,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Japan's Nikkei slips from 3-decade high on lingering US debt ceiling concerns",
+   "score": -0.9372761063277721,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "3 Safe Stocks to Buy (and Never Sell)",
+   "score": 0.017506832256913185,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Best ETF Areas of Last Week",
+   "score": 0.6009370870888233,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "2 Less-Obvious Tech Stocks That Can Use AI to Disrupt",
+   "score": 0.036349931731820107,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "AI means everyone can now be a programmer, Nvidia chief says",
+   "score": 0.06094274017959833,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Nvidia Unveils More Gen AI Products",
+   "score": 0.06321518868207932,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Tech-Focused QQQ ETF Crafts New High; Analysts See Further Upside",
+   "score": 0.8863281160593033,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Nvidia, MediaTek partner on connected car technology",
+   "score": 0.1573056634515524,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Should SPDR Portfolio S&P 500 Growth ETF (SPYG) Be on Your Investing Radar?",
+   "score": 0.07989138923585415,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "NVIDIA: GH200 Grace Hopper Superchips For Accelerated Generative AI Now In Full Production",
+   "score": 0.20799048151820898,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "Nvidia, MediaTek partner on connected car technology",
+   "score": 0.1573056634515524,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-29 00:00:00 UTC",
+   "title": "2 Ultra-Popular AI Stocks Billionaire Investors Are Buying Hand Over Fist and 1 They're Selling",
+   "score": 0.05776548199355602,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "MORNING BID ASIA-All eyes on China's PMIs",
+   "score": 0.0003870055079460144,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Quant Ratings Updated on 107 Stocks",
+   "score": -0.005157731473445892,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Best Stocks to Buy Now: Is UiPath Stock a Buy After Earnings?",
+   "score": 0.013069653883576393,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Shares close mixed, Nvidia's 3% rise offsets debt ceiling jitters",
+   "score": 0.28577086329460144,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia, AI boom & Chip ETFs",
+   "score": 0.022190213203430176,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "C3.ai Q4 Preview: Can AI Momentum Sustain?",
+   "score": 0.20238957554101944,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "C3.ai Stock (NYSE:AI): Beware of Vertical Price Moves",
+   "score": -0.06225920096039772,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "For the First Time Ever, Single-Stock ETFs Soon Will Close",
+   "score": 0.20298924203962088,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Why Palantir Technologies Stock Rallied on Tuesday",
+   "score": 0.9151991028338671,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "NEWSMAKER-Nvidia CEO Jensen Huang: Leather-jacketed boss of trillion-dollar chip firm",
+   "score": -0.0638299472630024,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nasdaq 100 Movers: MRVL, AVGO",
+   "score": 0.11090183164924383,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/30/2023: WEJO, NVDA, DM, ESTC",
+   "score": 0.003746168687939644,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Shares mixed, Nvidia surge offsets jitters over debt ceiling vote",
+   "score": 0.2024979293346405,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "After Hours Most Active for May 30, 2023 : OPEN, NVDA, YMM, DXCM, BRMK, PLTR, AMZN, AAPL, MU, SCHW, KO, ZTO",
+   "score": 0.0016326438635587692,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/30/2023: NVDA, DM, SSYS, ESTC, AMZN",
+   "score": 0.014581123366951942,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "NEWSMAKER-Nvidia CEO Jensen Huang: Boss of trillion-dollar chip firm powering the AI boom",
+   "score": 0.02364351414144039,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Did Cathie Wood’s ARK Innovation ETF (ARKK) Miss the Most Disruptive Innovation of All?",
+   "score": -0.6091939732432365,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia Shares Soar Alongside Strong AI Chip Demand",
+   "score": 0.879066301509738,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "AI Chip Stock Showdown: The Biggest Winners and Losers",
+   "score": 0.002217411994934082,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Are You Looking for a Top Momentum Pick? Why Nvidia (NVDA) is a Great Choice",
+   "score": 0.39531476330012083,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Palantir: The \"Sleeper\" Play on the AI Revolution",
+   "score": 0.005364112555980682,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Lifted by Nvidia, SOXQ and PSI Among Best-Performing ETFs",
+   "score": 0.9232188584282994,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Shares mixed, Nvdia surge offset by jitters over debt ceiling vote",
+   "score": 0.0726354718208313,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Is It Time to Sell Nvidia Stock?",
+   "score": -0.032625291496515274,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia Just Announced More AI News Over the Weekend -- Here Is What Investors Should Know",
+   "score": 0.01122606173157692,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Best Inverse/Leveraged ETF Areas of Last Week",
+   "score": 0.7574475463479757,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Top Performing ETFs: Semiconductor ETFs Dominate",
+   "score": 0.14203895535320044,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Beyond Nvidia Stock: Check Out These 6 Semiconductor Stocks",
+   "score": 0.0398047287017107,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Japan's Nikkei up for 4th day amid chip sector optimism; airlines down on higher oil",
+   "score": -0.79075538367033,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "S&P 500 Movers: CMA, AVGO",
+   "score": -0.003858722746372223,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "3 AI Sleeper Stocks to Buy Before Investors Wake Up ",
+   "score": 0.05886569246649742,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "AI-Led Pre-Market Puts Indices in the Green",
+   "score": 0.1441391445696354,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Microsoft's (MSFT) $75B Activision Bid Depends on Call of Duty",
+   "score": -0.048109425231814384,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Home Prices Rose Slightly in March",
+   "score": 0.9153575450181961,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/30/2023: NVDA, APP, MX, XLK, SOXX",
+   "score": 0.01362573355436325,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Guru Fundamental Report for NVDA",
+   "score": -0.006106128916144371,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Better Buy: Nvidia vs. ASML",
+   "score": 0.4205946959555149,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Wall St set to open higher on tentative debt ceiling deal; Nvidia jumps",
+   "score": 0.8860208913683891,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Microsoft-Activision Deal (MSFT): Ongoing Opposition from Both Sides of the Pond",
+   "score": -0.8432788699865341,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "NVIDIA Corporation (NVDA) is Attracting Investor Attention: Here is What You Should Know",
+   "score": 0.05915826000273228,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "3 Semiconductor Stocks to Buy (and Never Sell)",
+   "score": 0.02072121575474739,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Analyst Shifts Outlook as Large-Cap Tech Sees Winning Week",
+   "score": 0.5713408887386322,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Why Nvidia and Tesla Keep Sending the Nasdaq Higher",
+   "score": -0.012167170643806458,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Wall Street Analysts Look Bullish on Nvidia (NVDA): Should You Buy?",
+   "score": 0.02535293996334076,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS SNAPSHOT-Wall St opens higher on tentative debt ceiling deal; Nvidia jumps",
+   "score": 0.8285013362765312,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "QQQ Proving Its AI Merit",
+   "score": 0.049383461475372314,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Nasdaq boosted by Nvidia, tentative debt deal cheer",
+   "score": 0.8490294627845287,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "For the First Time in 23 Years, the S&P 500 Is Displaying an Ominous Warning to Wall Street",
+   "score": -0.9028629660606384,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Prediction: These 6 AI Stocks Will Be Worth a Combined $20 Trillion by 2030",
+   "score": 0.20984557457268238,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia, Alphabet, Apple, Meta and Microsoft are part of Zacks Earnings Preview",
+   "score": 0.03451811894774437,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Zacks Investment Ideas feature highlights: The Invesco QQQ Trust ETF, VanEck Vectors Semiconductor ETF and NVIDIA",
+   "score": 0.10060437303036451,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Is Nvidia Stock a Buy Now?",
+   "score": 0.020689506083726883,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "US STOCKS-Futures rise on tentative debt ceiling deal",
+   "score": 0.4088680148124695,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "This Big Tech Company Is the Latest to Double Down in the AI Race",
+   "score": -0.0201646089553833,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia set to become first US chipmaker valued at over $1 trillion",
+   "score": 0.7035539792850614,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia sets eye on $1 trillion market value",
+   "score": 0.0605414230376482,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Should You Invest in the VanEck Semiconductor ETF (SMH)?",
+   "score": 0.05645518284291029,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Unleashing the Power of AI: How These Companies Are Leading the Charge",
+   "score": 0.027983903884887695,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Workday: Another AI Winner Melting-Up",
+   "score": 0.0010297074913978577,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Taiwan Semiconductor Well Positioned for the AI Rush",
+   "score": 0.829330644570291,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-30",
+   "published": "2023-05-30 00:00:00 UTC",
+   "title": "Nvidia Stock (NVDA): What's Next After Blowout Quarter?",
+   "score": -0.14445902593433857,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St falls as labor data spurs rate hike jitters before debt ceiling vote",
+   "score": -0.9420607881620526,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/31/2023: NVDA",
+   "score": -0.0005402062088251114,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St falls as labor data spurs rate hike jitters before debt ceiling vote",
+   "score": -0.9420607881620526,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Technology Sector Update for 05/31/2023: AMZN, NVDA, HPE",
+   "score": 0.0016762558370828629,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Top Stock Reports for FEMSA, NextEra Energy & Sanofi",
+   "score": 0.0007157810032367706,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "A.I. ETF Sold Out Of Monster Energy, Three Ways To Look At It",
+   "score": 0.03264398127794266,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "MORNING BID ASIA-June starts on a nervous note",
+   "score": -0.7571282833814621,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Why Nvidia Stock Fell by Nearly 6% Today",
+   "score": -0.962040769867599,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Best Momentum Stocks to Buy for May 31st",
+   "score": 0.04009443335235119,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Demand for Nvidia's AI Chips Boosts TSMC and Sparks Hope for Intel",
+   "score": 0.9185045287013054,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Why C3.ai Stock Was Sliding Today",
+   "score": -0.9228809978812933,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "B of A Securities Maintains NVIDIA (NVDA) Buy Recommendation",
+   "score": 0.03942250460386276,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St falls as labor data spurs rate hike jitters before debt ceiling vote",
+   "score": -0.9420607881620526,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St falls on Fed hike jitters ahead of debt ceiling vote",
+   "score": -0.9446851275861263,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Intel shares jump as chipmaker sees second-quarter revenue at upper end of outlook",
+   "score": -0.49957674741744995,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Nvidia Hits Trillion-Dollar Market Cap: 5 ETFs to Track",
+   "score": 0.6094205230474472,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Pre-Markets in Red Ahead of Final Trading Day of May",
+   "score": -0.007438816130161285,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Nvidia Is Coming for Intel's and AMD's Lunch, Too, With New Chip Designs",
+   "score": 0.18379993177950382,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St falls ahead of debt ceiling vote; Fed hike worries persist",
+   "score": -0.9355350732803345,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Chinese PMI Keeping Pre-Markets Muted",
+   "score": -0.06933628767728806,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Don’t Discount The AI Potential Of Ambarella; Buy On The Dip",
+   "score": 0.13306475430727005,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Nvidia rally: Retail investors stay out on growing slowdown worries",
+   "score": -0.9190491195768118,
+   "label": "negative",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "The Most Upgraded Stocks From The Q1 Earnings Season",
+   "score": 0.3028370514512062,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Is Cerence (CRNC) Outperforming Other Computer and Technology Stocks This Year?",
+   "score": -0.773719385266304,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Why Advanced Micro Devices, Taiwan Semiconductor Manufacturing, and Dell Technologies Plunged Today",
+   "score": -0.6817878521978855,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Stock Market News for May 31, 2023",
+   "score": -0.03528282605111599,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Better Bear Market Buy: Nvidia vs. AMD Stock",
+   "score": 0.6897645778954029,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "What's Ahead for the 10 Stocks That Have Driven Over 80% of U.S. Market Returns So Far in 2023",
+   "score": 0.0388603825122118,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Pre-Market Most Active for May 31, 2023 : AI, SQQQ, TQQQ, PLTR, SOFI, TSLA, NVDA, AAL, NIO, TAL, BBAI, AAP",
+   "score": 0.017693066969513893,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Best & Worst ETFs of May",
+   "score": -0.13731830567121506,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "3 Metaverse Stocks to Buy for a Virtual Reality Future",
+   "score": 0.05803361162543297,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Cadence Design Gains 12% As AI Excitement Boosts Chip Stocks",
+   "score": 0.9183975774794817,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Can Earnings Narrow The Value Gap In Hewlett Packard?",
+   "score": 0.6991256587207317,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Wall St set to open lower ahead of debt ceiling deal vote",
+   "score": -0.9090189337730408,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "3 Innovative Growth Stocks to Buy for Next-Gen Profits",
+   "score": 0.1751999920234084,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "3 Nasdaq Stocks to Buy and Hold for the Long Haul",
+   "score": 0.10235268995165825,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "SPY ETF Up 11% YTD; Further Upside Ahead, Say Technical Indicators",
+   "score": 0.9210340734571218,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "ETFs to Buy on Nvidia's Brief Spurt to $1T: More Rally Likely",
+   "score": 0.8174821343272924,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "1 Artificial Intelligence Growth Stock That Wall Street Billionaires Ken Griffin and Jim Simons Are Buying",
+   "score": 0.09684703033417463,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Futures dip ahead of debt ceiling deal vote",
+   "score": -0.933551849797368,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Is NVDA Stock Destined to Be the Next Trillion-Dollar Company?",
+   "score": 0.05452370643615723,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Nvidia Crossed a $1 Trillion Valuation -- How Overvalued Is This AI Stock?",
+   "score": 0.04446171596646309,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "1 Green Flag for Nvidia Stock Investors",
+   "score": 0.15683403052389622,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Cloud computing firm CoreWeave raises another $200 mln amid AI boom",
+   "score": 0.8306465595960617,
+   "label": "positive",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "US STOCKS-Futures dip ahead of debt ceiling deal vote",
+   "score": -0.933551849797368,
+   "label": "negative",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "1 Reason to Sell Nvidia Right Now, but 1 Reason It Might Actually Be a Buy",
+   "score": 0.06453265435993671,
+   "label": "neutral",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Which Semiconductor Stocks Can Benefit From the AI Race?",
+   "score": 0.10909976996481419,
+   "label": "neutral",
+   "names_company": false
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "Despite Nvidia's rally, some say the stock is actually cheaper",
+   "score": 0.7132128700613976,
+   "label": "positive",
+   "names_company": true
+  },
+  {
+   "date": "2023-05-31",
+   "published": "2023-05-31 00:00:00 UTC",
+   "title": "This AI Stock Has Dwarfed Nvidia (NASDAQ:NVDA) with its Returns",
+   "score": -0.8446557521820068,
+   "label": "negative",
+   "names_company": true
+  }
+ ],
+ "top25_movers_0524_0526": [
+  {
+   "ticker": "MRVL",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.3183328139691435
+  },
+  {
+   "ticker": "MPWR",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.18408664084214
+  },
+  {
+   "ticker": "ANET",
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "car": 0.17037705450911655
+  },
+  {
+   "ticker": "VRT",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "car": 0.16961134544923517
+  },
+  {
+   "ticker": "AVGO",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.14630856604597575
+  },
+  {
+   "ticker": "AMD",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.13869734872029404
+  },
+  {
+   "ticker": "COHR",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "car": 0.12362062772559491
+  },
+  {
+   "ticker": "LITE",
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "car": 0.10820104653611563
+  },
+  {
+   "ticker": "ADBE",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "car": 0.0920961660952191
+  },
+  {
+   "ticker": "WDAY",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "car": 0.09110192775573367
+  },
+  {
+   "ticker": "MU",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.09082839695260604
+  },
+  {
+   "ticker": "PANW",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "car": 0.08703124691542465
+  },
+  {
+   "ticker": "KLAC",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "car": 0.08379457888048326
+  },
+  {
+   "ticker": "CDNS",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "car": 0.08159737072026464
+  },
+  {
+   "ticker": "AMAT",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "car": 0.06896020556502248
+  },
+  {
+   "ticker": "LRCX",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "car": 0.06871339839764358
+  },
+  {
+   "ticker": "TER",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "car": 0.05946474647093149
+  },
+  {
+   "ticker": "NOW",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "car": 0.04948211709801244
+  },
+  {
+   "ticker": "JBL",
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services",
+   "car": 0.0491486654763902
+  },
+  {
+   "ticker": "CRWD",
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "car": 0.046128742703554174
+  },
+  {
+   "ticker": "HPE",
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "car": 0.04214128805088003
+  },
+  {
+   "ticker": "QCOM",
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.041021844177408624
+  },
+  {
+   "ticker": "ETN",
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "car": 0.04028025823874871
+  },
+  {
+   "ticker": "ORCL",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "car": 0.03221316004620435
+  },
+  {
+   "ticker": "OKTA",
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "car": 0.03210027490913881
+  }
+ ],
+ "ripple_headlines_0525_0526": [
+  {
+   "date": "2023-05-25",
+   "ticker": "AAPL",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "Why Nvidia Outshines AMD and Other Semiconductor Stocks in AI",
+   "score": 0.08216747082769871,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "US STOCKS-Nasdaq jumps over 1% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.7432588487863541,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "US STOCKS-Nasdaq futures jump as Nvidia leads AI-driven rally on upbeat forecast",
+   "score": 0.28132832050323486,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "European chip stocks rally on Nvidia boost",
+   "score": -0.5406582057476044,
+   "label": "negative"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "Nasdaq leads Wall Street rally after Nvidia's bumper forecast",
+   "score": 0.4780723601579666,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "AMD",
+   "title": "US STOCKS-Nasdaq futures jump over 2% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.6379605084657669,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "CRWD",
+   "title": "NVIDIA (NVDA) Soars 25% on Q1 Earnings Beat, Strong Guidance",
+   "score": 0.9193225018680096,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "US STOCKS-Wall Street surges as Nvidia sparks rush for AI stocks",
+   "score": 0.6930247768759727,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "Why Nvidia Outshines AMD and Other Semiconductor Stocks in AI",
+   "score": 0.08216747082769871,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "US STOCKS-Nasdaq jumps over 1% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.7432588487863541,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "US STOCKS-Nasdaq futures jump over 2% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.6379605084657669,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "US STOCKS-Nasdaq futures jump as Nvidia leads AI-driven rally on upbeat forecast",
+   "score": 0.28132832050323486,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "Nasdaq futures jump as Nvidia leads AI-driven rally",
+   "score": -0.5442782193422318,
+   "label": "negative"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "INTC",
+   "title": "Nasdaq leads Wall Street rally after Nvidia's bumper forecast",
+   "score": 0.4780723601579666,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "Nasdaq leads Wall Street rally after Nvidia's bumper forecast",
+   "score": 0.4780723601579666,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "US STOCKS-Wall Street surges as Nvidia sparks rush for AI stocks",
+   "score": 0.6930247768759727,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "US STOCKS-Nasdaq jumps over 1% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.7432588487863541,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "US STOCKS-Nasdaq futures jump as Nvidia leads AI-driven rally on upbeat forecast",
+   "score": 0.28132832050323486,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "US STOCKS-Nasdaq futures jump over 2% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.6379605084657669,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "Nvidia close to becoming first trillion-dollar chip firm after stellar forecast",
+   "score": 0.7169808726757765,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "Nvidia and Microsoft Partner on Generative AI Solutions for Enterprise and Consumers",
+   "score": 0.710883067920804,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "Nasdaq futures jump as Nvidia leads AI-driven rally",
+   "score": -0.5442782193422318,
+   "label": "negative"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MSFT",
+   "title": "European chip stocks rally on Nvidia boost",
+   "score": -0.5406582057476044,
+   "label": "negative"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "Nasdaq leads Wall Street rally after Nvidia's bumper forecast",
+   "score": 0.4780723601579666,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "US STOCKS-Wall Street ends higher as Nvidia sparks rush for AI stocks",
+   "score": 0.8581327721476555,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "US STOCKS-Wall Street surges as Nvidia sparks rush for AI stocks",
+   "score": 0.6930247768759727,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "US STOCKS-Nasdaq jumps over 1% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.7432588487863541,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "US STOCKS-Nasdaq futures jump as Nvidia leads AI-driven rally on upbeat forecast",
+   "score": 0.28132832050323486,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "Nasdaq futures jump as Nvidia leads AI-driven rally",
+   "score": -0.5442782193422318,
+   "label": "negative"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "MU",
+   "title": "US STOCKS-Nasdaq futures jump over 2% as Nvidia forecast sparks AI-driven rally",
+   "score": 0.6379605084657669,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-25",
+   "ticker": "NOW",
+   "title": "Flush With Nvidia Tech, Is ServiceNow a Buy?",
+   "score": 0.10965113807469606,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "AMD",
+   "title": "Tech ETFs Burning Hot on AI-Fueled Nvidia Surge",
+   "score": -0.29742859303951263,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "ANET",
+   "title": "Tech ETFs Burning Hot on AI-Fueled Nvidia Surge",
+   "score": -0.29742859303951263,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "MRVL",
+   "title": "Marvell's shares get AI boost a day after Nvidia's surge",
+   "score": 0.8781771436333656,
+   "label": "positive"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "MRVL",
+   "title": "Looking for the Next Nvidia (NVDA)",
+   "score": 0.03593518305569887,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "MSFT",
+   "title": "Looking for the Next Nvidia (NVDA)",
+   "score": 0.03593518305569887,
+   "label": "neutral"
+  },
+  {
+   "date": "2023-05-26",
+   "ticker": "MSFT",
+   "title": "Marvell's shares get AI boost a day after Nvidia's surge",
+   "score": 0.8781771436333656,
+   "label": "positive"
+  }
+ ],
+ "watch_list": [
+  {
+   "ticker": "MPWR",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": 0.1476592587119213,
+   "ar_0526": 0.04371708423189741,
+   "car_0525_0526": 0.1913763429438187,
+   "rank_0525_0526": 3,
+   "car_0524_0526": 0.18408664084214,
+   "rank_0524_0526": 3,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.6359266622370675,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.03147942103731547,
+     "z": 5.318199352972281,
+     "q": 0.00010124417686866648,
+     "significant": true,
+     "n_events": 20
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.007649701182082061,
+     "z": 1.598943370841641,
+     "q": 0.7666853922426258,
+     "significant": false,
+     "n_events": 41
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 15,
+   "follow_rate_day0": 0.8620689655172413,
+   "follow_rate_day01": 0.8275862068965517,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "VRT",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "ar_0525": 0.11755814686575414,
+   "ar_0526": 0.04342749163581944,
+   "car_0525_0526": 0.16098563850157357,
+   "rank_0525_0526": 4,
+   "car_0524_0526": 0.16961134544923517,
+   "rank_0524_0526": 5,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.16705766058732888,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.020280626475055394,
+     "z": 2.9211872456686034,
+     "q": 0.0997917638102939,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.011176887120489719,
+     "z": 2.1239216651039152,
+     "q": 0.5890225361958932,
+     "significant": false,
+     "n_events": 42
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 12,
+   "follow_rate_day0": 0.7241379310344828,
+   "follow_rate_day01": 0.7931034482758621,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "MRVL",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": 0.05988420623209931,
+   "ar_0526": 0.259928036593064,
+   "car_0525_0526": 0.3198122428251633,
+   "rank_0525_0526": 1,
+   "car_0524_0526": 0.3183328139691435,
+   "rank_0524_0526": 1,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.5923123245282593,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.028685971511293134,
+     "z": 4.845128598468929,
+     "q": 0.0005743393800356493,
+     "significant": true,
+     "n_events": 20
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.004901125255929775,
+     "z": 0.9743046011449612,
+     "q": 0.9199658639305562,
+     "significant": false,
+     "n_events": 37
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "Three top TSMC customers that look like buys ahead of earnings are Marvell Technology Group (NASDAQ: MRVL), Advanced Micro Devices (NASDAQ: AMD), and Nvidia (NASDAQ: NVDA)."
+    }
+   ],
+   "comention_urls_with_nvda": 142,
+   "follow_rate_day0": 1.0,
+   "follow_rate_day01": 0.9310344827586207,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "AVGO",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": 0.05672218823529737,
+   "ar_0526": 0.08809121270278769,
+   "car_0525_0526": 0.14481340093808506,
+   "rank_0525_0526": 7,
+   "car_0524_0526": 0.14630856604597575,
+   "rank_0524_0526": 6,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.4177413676801991,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.005715731900713116,
+     "z": 1.582814668492042,
+     "q": 0.5110558225303835,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.0019949909418126997,
+     "z": 0.7897648375288522,
+     "q": 0.9467254153613738,
+     "significant": false,
+     "n_events": 45
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "competitor",
+     "direction": "competitor",
+     "n_sentences": 2,
+     "n_conf_ge_0_7": 2,
+     "example": "One of the main competitors to NVIDIA in the GPU space is Broadcom (AVGO), a major supplier of chips for Ethernet switches in data centers."
+    },
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 12,
+     "n_conf_ge_0_7": 12,
+     "example": "Cadence’s customers include top chipmakers, such as Intel Corporation (NASDAQ: INTC), NVIDIA Corporation (NASDAQ: NVDA) and Broadcom Inc."
+    }
+   ],
+   "comention_urls_with_nvda": 0,
+   "follow_rate_day0": 0.8275862068965517,
+   "follow_rate_day01": 0.6896551724137931,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "AMD",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": 0.0925003837114132,
+   "ar_0526": 0.03311070945567124,
+   "car_0525_0526": 0.12561109316708444,
+   "rank_0525_0526": 9,
+   "car_0524_0526": 0.13869734872029404,
+   "rank_0524_0526": 7,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.6864449102835944,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.025321765642360754,
+     "z": 4.114303636329955,
+     "q": 0.006101949052293088,
+     "significant": true,
+     "n_events": 17
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.018937484664700598,
+     "z": 3.2143723220532623,
+     "q": 0.2112371283223187,
+     "significant": false,
+     "n_events": 34
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "competitor",
+     "direction": "competitor",
+     "n_sentences": 59,
+     "n_conf_ge_0_7": 59,
+     "example": "A shortage of components is also hurting supply, but NVIDIA is reportedly in a better position on that front as compared to rival Advanced Micro Devices (AMD)."
+    },
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 115,
+     "n_conf_ge_0_7": 115,
+     "example": "Both NVIDIA and AMD produced such healthy gains in 2020 because they played vital roles in supplying the tech industry with the innovative chips they needed in order to meet unprecedented demand."
+    }
+   ],
+   "comention_urls_with_nvda": 1407,
+   "follow_rate_day0": 0.9655172413793104,
+   "follow_rate_day01": 0.896551724137931,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "INTC",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": -0.07002855983647241,
+   "ar_0526": 0.03584445989535462,
+   "car_0525_0526": -0.03418409994111779,
+   "rank_0525_0526": 113,
+   "car_0524_0526": -0.0399175217316574,
+   "rank_0524_0526": 159,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.19964406927114028,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.00024152656097556048,
+     "z": 0.11945559026859928,
+     "q": 0.9776457684045888,
+     "significant": false,
+     "n_events": 21
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0014581003309075973,
+     "z": -0.36462436225486655,
+     "q": 0.9835723271388352,
+     "significant": false,
+     "n_events": 37
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "competitor",
+     "direction": "competitor",
+     "n_sentences": 25,
+     "n_conf_ge_0_7": 25,
+     "example": "Intel has a good chance of undermining Nvidia and AMD by becoming a major supplier of graphics cards."
+    },
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 44,
+     "n_conf_ge_0_7": 44,
+     "example": "Cadence’s customers include top chipmakers, such as Intel Corporation (NASDAQ: INTC), NVIDIA Corporation (NASDAQ: NVDA) and Broadcom Inc."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 1,
+     "example": "However, recent comments by Nvidia Chief Executive Officer (CEO) Jensen Huang suggest that Intel may become a key Nvidia partner and benefit greatly from Nvidia’s prowess in AI."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "INTC supplies NVDA",
+     "n_sentences": 11,
+     "n_conf_ge_0_7": 2,
+     "example": "Intel already supplies Nvidia chips for a likely narrow-in-scope government contract."
+    }
+   ],
+   "comention_urls_with_nvda": 872,
+   "follow_rate_day0": 0.5172413793103449,
+   "follow_rate_day01": 0.5517241379310345,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "MU",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductors",
+   "ar_0525": 0.03197963109255761,
+   "ar_0526": 0.039302126474490995,
+   "car_0525_0526": 0.0712817575670486,
+   "rank_0525_0526": 14,
+   "car_0524_0526": 0.09082839695260604,
+   "rank_0524_0526": 12,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.38028943160246853,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.009322711871188657,
+     "z": 1.9384650610864536,
+     "q": 0.37286935925362125,
+     "significant": false,
+     "n_events": 20
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0015464882922313781,
+     "z": -0.35484302098057674,
+     "q": 0.9835723271388352,
+     "significant": false,
+     "n_events": 36
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "Chip companies Qualcomm Inc QCOM., Nvidia Corp NVDA.O and Micron Technology MU.O fell 1% each following major Apple supplier TSMC's 2330.TWweak sales forecast."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "MU supplies NVDA",
+     "n_sentences": 10,
+     "n_conf_ge_0_7": 10,
+     "example": "In other words, if PC sales falter, Micron loses a lot of content revenue from the PC manufacturer as well as from its supply arrangement with Nvidia and other GPU designers."
+    }
+   ],
+   "comention_urls_with_nvda": 254,
+   "follow_rate_day0": 0.8275862068965517,
+   "follow_rate_day01": 0.7586206896551724,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "ANET",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "ar_0525": 0.08754255961451216,
+   "ar_0526": 0.0658095536484295,
+   "car_0525_0526": 0.15335211326294165,
+   "rank_0525_0526": 5,
+   "car_0524_0526": 0.17037705450911655,
+   "rank_0524_0526": 4,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.30224896829106696,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.0098681672123229,
+     "z": 2.41290577593404,
+     "q": 0.21990748261470253,
+     "significant": false,
+     "n_events": 22
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.003224656227901796,
+     "z": 0.9475997306528315,
+     "q": 0.9213924803770488,
+     "significant": false,
+     "n_events": 39
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 108,
+   "follow_rate_day0": 0.7931034482758621,
+   "follow_rate_day01": 0.7241379310344828,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "AMAT",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "ar_0525": 0.05606214222908887,
+   "ar_0526": 0.021044175144018625,
+   "car_0525_0526": 0.0771063173731075,
+   "rank_0525_0526": 13,
+   "car_0524_0526": 0.06896020556502248,
+   "rank_0524_0526": 16,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.5166025390768112,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.02362419967327559,
+     "z": 4.602241956209601,
+     "q": 0.0011982460868182447,
+     "significant": true,
+     "n_events": 20
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.009085660351099822,
+     "z": 2.1722241925143133,
+     "q": 0.5616343287312525,
+     "significant": false,
+     "n_events": 36
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 2,
+     "n_conf_ge_0_7": 2,
+     "example": "On the other hand, semiconductor equipment manufacturer Applied Materials (NASDAQ: AMAT) -- which sells TSMC the equipment it uses to contract-manufacture computer chips for Nvidia and AMD -- just missed earnings on Thursday and blamed \"on-going supply chain issues\" for its miss."
+    }
+   ],
+   "comention_urls_with_nvda": 106,
+   "follow_rate_day0": 0.9310344827586207,
+   "follow_rate_day01": 0.8620689655172413,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "LRCX",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "ar_0525": 0.04878347384087353,
+   "ar_0526": 0.021606213021213735,
+   "car_0525_0526": 0.07038968686208727,
+   "rank_0525_0526": 15,
+   "car_0524_0526": 0.06871339839764358,
+   "rank_0524_0526": 17,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.5211253874886949,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.02654399129969016,
+     "z": 4.308999921776152,
+     "q": 0.0030322967002722485,
+     "significant": true,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.00811625584901606,
+     "z": 1.8482518939322916,
+     "q": 0.6963112175658288,
+     "significant": false,
+     "n_events": 45
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 0,
+   "follow_rate_day0": 0.9310344827586207,
+   "follow_rate_day01": 0.9310344827586207,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "KLAC",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "ar_0525": 0.04687413433934848,
+   "ar_0526": 0.03928126234460322,
+   "car_0525_0526": 0.0861553966839517,
+   "rank_0525_0526": 11,
+   "car_0524_0526": 0.08379457888048326,
+   "rank_0524_0526": 14,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.5314440435598015,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.022040815156209786,
+     "z": 3.99520991619847,
+     "q": 0.00943064736143325,
+     "significant": true,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.009957223193964082,
+     "z": 2.5730789927283504,
+     "q": 0.42520337518252016,
+     "significant": false,
+     "n_events": 45
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 1,
+   "follow_rate_day0": 1.0,
+   "follow_rate_day01": 0.8620689655172413,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "TER",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Semiconductor Materials & Equipment",
+   "ar_0525": 0.016673686904333435,
+   "ar_0526": 0.04319963462695092,
+   "car_0525_0526": 0.05987332153128436,
+   "rank_0525_0526": 17,
+   "car_0524_0526": 0.05946474647093149,
+   "rank_0524_0526": 18,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.4500998061857144,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.018886384475054776,
+     "z": 3.6844972217667515,
+     "q": 0.02091963181299139,
+     "significant": true,
+     "n_events": 22
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.006959170795554216,
+     "z": 1.6614344376682706,
+     "q": 0.7545987169782844,
+     "significant": false,
+     "n_events": 42
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 11,
+   "follow_rate_day0": 0.896551724137931,
+   "follow_rate_day01": 0.8620689655172413,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "CDNS",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "ar_0525": 0.08405446771715139,
+   "ar_0526": -0.0039476366828883926,
+   "car_0525_0526": 0.080106831034263,
+   "rank_0525_0526": 12,
+   "car_0524_0526": 0.08159737072026464,
+   "rank_0524_0526": 15,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.41133228323536686,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.012517241901112407,
+     "z": 2.928936507889001,
+     "q": 0.09767951656915991,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0001231461948621356,
+     "z": -0.0034192168894783682,
+     "q": 0.9999592689278866,
+     "significant": false,
+     "n_events": 42
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "My NVDA investors already know that I am heavily invested in Cadence Design Systems (CDNS), which is the \"other half\" and a Zacks #1 Rank, because it is a key R&D partner for NVIDIA simulation and design."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "CDNS supplies NVDA",
+     "n_sentences": 8,
+     "n_conf_ge_0_7": 8,
+     "example": "Cadence’s customers include top chipmakers, such as Intel Corporation (NASDAQ: INTC), NVIDIA Corporation (NASDAQ: NVDA) and Broadcom Inc."
+    }
+   ],
+   "comention_urls_with_nvda": 44,
+   "follow_rate_day0": 0.896551724137931,
+   "follow_rate_day01": 0.8275862068965517,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "SNPS",
+   "in_data": true,
+   "has_prices": false,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 0,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": false
+    },
+    "sentiment": {
+     "tested": false
+    }
+   }
+  },
+  {
+   "ticker": "SMCI",
+   "in_data": true,
+   "has_prices": false,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "To be clear, it's unlikely that Supermicro will grow at the same rate as Nvidia going forward, but it doesn't have to in order to be successful, as evidenced by its soaring profits."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 4,
+     "n_conf_ge_0_7": 4,
+     "example": "Supermicro is a long-term Nvidia partner that recently received priority access to new AI chips."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies SMCI",
+     "n_sentences": 4,
+     "n_conf_ge_0_7": 4,
+     "example": "Potential supply constraints from Nvidia and other component suppliers are a risk to Supermicro's growth."
+    }
+   ],
+   "comention_urls_with_nvda": 60,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": false
+    },
+    "sentiment": {
+     "tested": false
+    }
+   }
+  },
+  {
+   "ticker": "DELL",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "ar_0525": 0.03290776803861703,
+   "ar_0526": -0.012004880530973209,
+   "car_0525_0526": 0.02090288750764382,
+   "rank_0525_0526": 35,
+   "car_0524_0526": 0.023064439140187975,
+   "rank_0524_0526": 38,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.02157653078147002,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": -0.0016845314273271571,
+     "z": -0.3700473938784987,
+     "q": 0.9230679251441188,
+     "significant": false,
+     "n_events": 22
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0037792835826415184,
+     "z": -0.9666584030804432,
+     "q": 0.9206623891656803,
+     "significant": false,
+     "n_events": 39
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "Snowflake is also benefiting from a strong partner base that includes the likes of NVIDIA NVDA, Microsoft MSFT, Amazon, ServiceNow, Cognizant and Dell Technologies."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 12,
+     "n_conf_ge_0_7": 12,
+     "example": "And the way that we're going to serve that marketplace is with the entire stacks of systems, which includes our compute, our networking and our switches running our software stack called NVIDIA AI enterprise taking it through our market partners, HP, Dell, and Lenovo, so on and so forth."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies DELL",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "AMD’s OEM partner Dell previously launched a gaming laptop Dell G16, which is designed for PC gamers and is powered by NVIDIA RTX graphics card and NVIDIA GeForce RTX 3070 Ti Laptop GPU."
+    }
+   ],
+   "comention_urls_with_nvda": 96,
+   "follow_rate_day0": 0.4482758620689655,
+   "follow_rate_day01": 0.4827586206896552,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "HPE",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Technology Hardware, Storage & Peripherals",
+   "ar_0525": 0.022107854892739448,
+   "ar_0526": 0.023750805806140137,
+   "car_0525_0526": 0.04585866069887959,
+   "rank_0525_0526": 20,
+   "car_0524_0526": 0.04214128805088003,
+   "rank_0524_0526": 22,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": -0.19434104139417732,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.00037197701118146196,
+     "z": 0.026098134183779518,
+     "q": 0.9960121967406345,
+     "significant": false,
+     "n_events": 22
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0057113169187708625,
+     "z": -1.7031447360246723,
+     "q": 0.7439904827094819,
+     "significant": false,
+     "n_events": 41
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "NVIDIA's extensive network of partner server manufacturers, including ASUS, Dell Technologies, GIGABYTE, Hewlett Packard Enterprise, Lenovo, Supermicro and Wistron, will have the opportunity to upgrade their current systems with the H200."
+    }
+   ],
+   "comention_urls_with_nvda": 62,
+   "follow_rate_day0": 0.3448275862068966,
+   "follow_rate_day01": 0.5172413793103449,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "MSFT",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Systems Software",
+   "ar_0525": 0.024461121421382875,
+   "ar_0526": 0.0002517631019495724,
+   "car_0525_0526": 0.024712884523332448,
+   "rank_0525_0526": 28,
+   "car_0524_0526": 0.03193026831061464,
+   "rank_0524_0526": 27,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.2885319124411948,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.005483466907655714,
+     "z": 1.6709274304009312,
+     "q": 0.48017406426224185,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0018727336629861574,
+     "z": -0.7202297504294699,
+     "q": 0.9566652618707017,
+     "significant": false,
+     "n_events": 42
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "competitor",
+     "direction": "competitor",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "It's also a pretty big opportunity for Nvidia, which now has a whole new slew of games (and more on the way) with which to attract new customers -- and keep its 12 million existing subscribers from getting bored and wandering off to play games on Alphabet's Stadia service, for example, or Microsoft's xCloud."
+    },
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 25,
+     "n_conf_ge_0_7": 25,
+     "example": "Nvidia has, since 2020, been a leader in the supply of GPU chips to OpenAI, the Microsoft-supported firm behind ChatGPT."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 10,
+     "n_conf_ge_0_7": 10,
+     "example": "Microsoft is making Nvidia's DGX Cloud AI supercomputer available to customers on its Azure cloud platform."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "MSFT supplies NVDA",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "Buck said Nvidia would also be a customer of Microsoft’s AI cloud computer and develop AI applications on it to offer services to customers."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies MSFT",
+     "n_sentences": 29,
+     "n_conf_ge_0_7": 29,
+     "example": "Now, every large provider of cloud computing services -- from Microsoft to Google -- is demanding Nvidia's GPUs in its data centers to give their millions of business customers access to AI."
+    }
+   ],
+   "comention_urls_with_nvda": 1349,
+   "follow_rate_day0": 0.7586206896551724,
+   "follow_rate_day01": 0.6206896551724138,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "ORCL",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "ar_0525": 0.04567229467444198,
+   "ar_0526": -0.02292406489669802,
+   "car_0525_0526": 0.022748229777743958,
+   "rank_0525_0526": 30,
+   "car_0524_0526": 0.03221316004620435,
+   "rank_0524_0526": 25,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": -0.18719549991336654,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": -0.007513927086954075,
+     "z": -2.0351877489043604,
+     "q": 0.3397497373633641,
+     "significant": false,
+     "n_events": 19
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.006363322361595665,
+     "z": -1.7907408527453543,
+     "q": 0.7157601426605334,
+     "significant": false,
+     "n_events": 40
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "As to Nvidia not being able to get enough GPUs to Tesla, those \"many other customers\" Musk refers to include all the public cloud computing infrastructure giants (each of which operate many data centers around the world): Amazon AWS, Microsoft Azure, Alphabet Google Cloud, and Oracle Cloud, to name just the biggest publicly traded four."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 12,
+     "n_conf_ge_0_7": 12,
+     "example": "In the second quarter of fiscal 2023, Oracle and NVIDIA NVDA announced a multi-year partnership to help customers solve business challenges with accelerated computing and artificial intelligence."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies ORCL",
+     "n_sentences": 8,
+     "n_conf_ge_0_7": 8,
+     "example": "Cloud providers like Oracle effectively serve as distributors for Nvidia's technology, enabling the chipmaker to access millions of businesses around the world without having to build its own customer base of end users from scratch."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "ORCL supplies NVDA",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "Ellison noted on the conference call with analysts that even AI chip leader Nvidia (NASDAQ: NVDA) uses Oracle's cloud clusters, as do AI start-ups Mosaic ML, Adept AI, Cohere, and other start-ups that have collectively committed $2 billion to Oracle cloud via new contracts."
+    }
+   ],
+   "comention_urls_with_nvda": 105,
+   "follow_rate_day0": 0.41379310344827586,
+   "follow_rate_day01": 0.41379310344827586,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "COHR",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "ar_0525": 0.03835887073968677,
+   "ar_0526": 0.11026611436895978,
+   "car_0525_0526": 0.14862498510864655,
+   "rank_0525_0526": 6,
+   "car_0524_0526": 0.12362062772559491,
+   "rank_0524_0526": 8,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.2739342403109533,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.016060864954682008,
+     "z": 2.7417861635803478,
+     "q": 0.13735005598695624,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.002667841481001983,
+     "z": 0.5230115889069685,
+     "q": 0.9693161392820316,
+     "significant": false,
+     "n_events": 43
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 1,
+   "follow_rate_day0": 0.6206896551724138,
+   "follow_rate_day01": 0.7241379310344828,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "LITE",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Communications Equipment",
+   "ar_0525": 0.03934557678838155,
+   "ar_0526": 0.09020753364598194,
+   "car_0525_0526": 0.1295531104343635,
+   "rank_0525_0526": 8,
+   "car_0524_0526": 0.10820104653611563,
+   "rank_0524_0526": 9,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.12755068842911574,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.006334593062891528,
+     "z": 0.9632395338244751,
+     "q": 0.7541576767706574,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0031044801982929382,
+     "z": -0.7277880114517999,
+     "q": 0.9549732512984465,
+     "significant": false,
+     "n_events": 45
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 0,
+   "follow_rate_day0": 0.6551724137931034,
+   "follow_rate_day01": 0.5517241379310345,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "APH",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Components",
+   "ar_0525": -7.010691927692055e-05,
+   "ar_0526": 0.014565273417312449,
+   "car_0525_0526": 0.014495166498035528,
+   "rank_0525_0526": 40,
+   "car_0524_0526": 0.00329899779305976,
+   "rank_0524_0526": 47,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.021939798151727117,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": -0.0038431589165749376,
+     "z": -1.9748485141443026,
+     "q": 0.3601830826790932,
+     "significant": false,
+     "n_events": 21
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.0005453344407245989,
+     "z": -0.3499980499438724,
+     "q": 0.9835723271388352,
+     "significant": false,
+     "n_events": 39
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 0,
+   "follow_rate_day0": 0.3103448275862069,
+   "follow_rate_day01": 0.4482758620689655,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "ETN",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Industrials",
+   "sub_industry": "Electrical Components & Equipment",
+   "ar_0525": 0.03761619085027598,
+   "ar_0526": 0.009755446614436666,
+   "car_0525_0526": 0.04737163746471265,
+   "rank_0525_0526": 19,
+   "car_0524_0526": 0.04028025823874871,
+   "rank_0524_0526": 24,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": -0.35919544612486143,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": -0.004118993147266366,
+     "z": -1.6213056034266418,
+     "q": 0.49916051434273306,
+     "significant": false,
+     "n_events": 21
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": -0.005143459312374351,
+     "z": -2.3307961726674304,
+     "q": 0.4999769337187674,
+     "significant": false,
+     "n_events": 41
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 2,
+   "follow_rate_day0": 0.3448275862068966,
+   "follow_rate_day01": 0.5517241379310345,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "JBL",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services",
+   "ar_0525": 0.028358496498306435,
+   "ar_0526": 0.01568164428460633,
+   "car_0525_0526": 0.04404014078291277,
+   "rank_0525_0526": 22,
+   "car_0524_0526": 0.0491486654763902,
+   "rank_0524_0526": 20,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.12391491130793053,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.0018470953528420134,
+     "z": 0.47791896978356835,
+     "q": 0.8916125869872293,
+     "significant": false,
+     "n_events": 23
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.006816266053502486,
+     "z": 2.7948199706879375,
+     "q": 0.34929396013557523,
+     "significant": false,
+     "n_events": 45
+    }
+   },
+   "relations_with_nvda": [],
+   "comention_urls_with_nvda": 0,
+   "follow_rate_day0": 0.4482758620689655,
+   "follow_rate_day01": 0.5517241379310345,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "FLEX",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Electronic Manufacturing Services",
+   "ar_0525": 0.025552452960303812,
+   "ar_0526": -0.0037806817672350647,
+   "car_0525_0526": 0.021771771193068747,
+   "rank_0525_0526": 33,
+   "car_0524_0526": 0.030618640678274033,
+   "rank_0524_0526": 30,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.09692274894176386,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": -0.0009589971934129304,
+     "z": -0.2386678116081134,
+     "q": 0.9563042816737719,
+     "significant": false,
+     "n_events": 22
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.006806525174880491,
+     "z": 2.0332836083475088,
+     "q": 0.630245346435937,
+     "significant": false,
+     "n_events": 43
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies FLEX",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "Nvidia said auto suppliers and contract manufacturers Desay, Flex, Quanta, Valeo and ZF also will use its Drive platform as the foundation for automated driving systems in vehicles they engineer for EV brands."
+    }
+   ],
+   "comention_urls_with_nvda": 9,
+   "follow_rate_day0": 0.4482758620689655,
+   "follow_rate_day01": 0.6551724137931034,
+   "n_nvda_shock_events": 29
+  },
+  {
+   "ticker": "ADBE",
+   "in_data": true,
+   "has_prices": true,
+   "sector": "Information Technology",
+   "sub_industry": "Application Software",
+   "ar_0525": 0.056161784247777374,
+   "ar_0526": 0.03689458173918897,
+   "car_0525_0526": 0.09305636598696634,
+   "rank_0525_0526": 10,
+   "car_0524_0526": 0.0920961660952191,
+   "rank_0524_0526": 10,
+   "n_companies": 147,
+   "corr_with_nvda_2021_22": 0.3613705586939736,
+   "edge_nvda_to_x": {
+    "shock": {
+     "tested": true,
+     "effect": 0.014030855881202987,
+     "z": 3.5037740489062172,
+     "q": 0.02981990916219051,
+     "significant": true,
+     "n_events": 19
+    },
+    "sentiment": {
+     "tested": true,
+     "effect": 0.006144256572181943,
+     "z": 1.4342484373442745,
+     "q": 0.8145491904054667,
+     "significant": false,
+     "n_events": 40
+    }
+   },
+   "relations_with_nvda": [
+    {
+     "relation": "none",
+     "direction": "none",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "In addition, Zacks Equity Research provides analysis on NVIDIA Corporation NVDA, Salesforce CRM and Adobe ADBE."
+    },
+    {
+     "relation": "partner",
+     "direction": "partner",
+     "n_sentences": 3,
+     "n_conf_ge_0_7": 3,
+     "example": "WPP designers can create images from text prompts while responsibly train generative AI tools and content from Nvidia partners such as Adobe and Getty Images using NVIDIA Picasso, a foundry for custom generative AI models for visual design."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "ADBE supplies NVDA",
+     "n_sentences": 1,
+     "n_conf_ge_0_7": 1,
+     "example": "Notably, some of Adobe’s professional customers include NVIDIA, MasterCard, JPMorgan, and LinkedIn."
+    },
+    {
+     "relation": "supplier_of",
+     "direction": "NVDA supplies ADBE",
+     "n_sentences": 2,
+     "n_conf_ge_0_7": 2,
+     "example": "But Adobe is an Nvidia customer and needs to purchase lots of AI-enabling hardware and develop new services to keep pace with all of its software peers that are doing the same."
+    }
+   ],
+   "comention_urls_with_nvda": 147,
+   "follow_rate_day0": 0.7241379310344828,
+   "follow_rate_day01": 0.6551724137931034,
+   "n_nvda_shock_events": 29
+  }
+ ],
+ "ego_network": {
+  "center": "NVDA",
+  "nodes": [
+   {
+    "ticker": "ADBE",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→ADBE",
+      "effect": 0.014030855881202987,
+      "z": 3.5037740489062172,
+      "q": 0.02981990916219051
+     },
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 3,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "ADBE supplies NVDA",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies ADBE",
+      "n_sentences": 2,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 147
+     }
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "relation_competitor",
+      "direction": "undirected",
+      "n_sentences": 25,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 3,
+      "max_confidence": 0.7
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "INTC supplies NVDA",
+      "n_sentences": 11,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 872
+     }
+    ]
+   },
+   {
+    "ticker": "MSFT",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "relation_competitor",
+      "direction": "undirected",
+      "n_sentences": 3,
+      "max_confidence": 0.7
+     },
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 10,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "MSFT supplies NVDA",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies MSFT",
+      "n_sentences": 29,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 1349
+     }
+    ]
+   },
+   {
+    "ticker": "AMD",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→AMD",
+      "effect": 0.025321765642360754,
+      "z": 4.114303636329955,
+      "q": 0.006101949052293088
+     },
+     {
+      "type": "relation_competitor",
+      "direction": "undirected",
+      "n_sentences": 59,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 1407
+     }
+    ]
+   },
+   {
+    "ticker": "CDNS",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 3,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "CDNS supplies NVDA",
+      "n_sentences": 8,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 44
+     }
+    ]
+   },
+   {
+    "ticker": "DELL",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 12,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies DELL",
+      "n_sentences": 3,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 96
+     }
+    ]
+   },
+   {
+    "ticker": "NOW",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NOW→NVDA",
+      "effect": 0.02599080896526012,
+      "z": 3.2957196554339383,
+      "q": 0.04702798590654153
+     },
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 7,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 37
+     }
+    ]
+   },
+   {
+    "ticker": "ORCL",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 12,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies ORCL",
+      "n_sentences": 8,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "ORCL supplies NVDA",
+      "n_sentences": 3,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 105
+     }
+    ]
+   },
+   {
+    "ticker": "SMCI",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 4,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies SMCI",
+      "n_sentences": 4,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 60
+     }
+    ]
+   },
+   {
+    "ticker": "ACN",
+    "sector": "Information Technology",
+    "sub_industry": "IT Consulting & Other Services",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 3,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 33
+     }
+    ]
+   },
+   {
+    "ticker": "ADI",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→ADI",
+      "effect": 0.010950459267728477,
+      "z": 3.7971565233550653,
+      "q": 0.016725570739935074
+     },
+     {
+      "type": "comention",
+      "n_urls": 51
+     }
+    ]
+   },
+   {
+    "ticker": "AMAT",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→AMAT",
+      "effect": 0.02362419967327559,
+      "z": 4.602241956209601,
+      "q": 0.0011982460868182447
+     },
+     {
+      "type": "comention",
+      "n_urls": 106
+     }
+    ]
+   },
+   {
+    "ticker": "FLEX",
+    "sector": "Information Technology",
+    "sub_industry": "Electronic Manufacturing Services",
+    "edges": [
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies FLEX",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 9
+     }
+    ]
+   },
+   {
+    "ticker": "HBAN",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→HBAN",
+      "effect": -0.014371901380756889,
+      "z": -3.5251443327225855,
+      "q": 0.02879494141582179
+     },
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   },
+   {
+    "ticker": "HPE",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 62
+     }
+    ]
+   },
+   {
+    "ticker": "HPQ",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "relation_supplier_of",
+      "direction": "NVDA supplies HPQ",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 46
+     }
+    ]
+   },
+   {
+    "ticker": "LHX",
+    "sector": "Industrials",
+    "sub_industry": "Aerospace & Defense",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→LHX",
+      "effect": -0.015557294991580031,
+      "z": -3.3660395598826347,
+      "q": 0.04078226087191017
+     },
+     {
+      "type": "comention",
+      "n_urls": 7
+     }
+    ]
+   },
+   {
+    "ticker": "MPWR",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→MPWR",
+      "effect": 0.03147942103731547,
+      "z": 5.318199352972281,
+      "q": 0.00010124417686866648
+     },
+     {
+      "type": "comention",
+      "n_urls": 15
+     }
+    ]
+   },
+   {
+    "ticker": "MRVL",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→MRVL",
+      "effect": 0.028685971511293134,
+      "z": 4.845128598468929,
+      "q": 0.0005743393800356493
+     },
+     {
+      "type": "comention",
+      "n_urls": 142
+     }
+    ]
+   },
+   {
+    "ticker": "MU",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "relation_supplier_of",
+      "direction": "MU supplies NVDA",
+      "n_sentences": 10,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 254
+     }
+    ]
+   },
+   {
+    "ticker": "NTAP",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 12
+     }
+    ]
+   },
+   {
+    "ticker": "PCAR",
+    "sector": "Industrials",
+    "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→PCAR",
+      "effect": -0.013580522990659864,
+      "z": -3.9487427425026036,
+      "q": 0.011163421616545167
+     },
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "QCOM",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "relation_competitor",
+      "direction": "undirected",
+      "n_sentences": 2,
+      "max_confidence": 0.9
+     },
+     {
+      "type": "comention",
+      "n_urls": 356
+     }
+    ]
+   },
+   {
+    "ticker": "ROL",
+    "sector": "Industrials",
+    "sub_industry": "Environmental & Facilities Services",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→ROL",
+      "effect": -0.015778370929035498,
+      "z": -3.6953559495848713,
+      "q": 0.020442594219406418
+     },
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   },
+   {
+    "ticker": "TER",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→TER",
+      "effect": 0.018886384475054776,
+      "z": 3.6844972217667515,
+      "q": 0.02091963181299139
+     },
+     {
+      "type": "comention",
+      "n_urls": 11
+     }
+    ]
+   },
+   {
+    "ticker": "USB",
+    "sector": "Financials",
+    "sub_industry": "Diversified Banks",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→USB",
+      "effect": -0.014537167653818765,
+      "z": -3.6926890618402255,
+      "q": 0.020442594219406418
+     },
+     {
+      "type": "comention",
+      "n_urls": 7
+     }
+    ]
+   },
+   {
+    "ticker": "AAPL",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 1035
+     }
+    ]
+   },
+   {
+    "ticker": "ADSK",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 38
+     }
+    ]
+   },
+   {
+    "ticker": "AKAM",
+    "sector": "Information Technology",
+    "sub_industry": "Internet Services & Infrastructure",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "ALB",
+    "sector": "Materials",
+    "sub_industry": "Specialty Chemicals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 19
+     }
+    ]
+   },
+   {
+    "ticker": "AME",
+    "sector": "Industrials",
+    "sub_industry": "Electrical Components & Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 11
+     }
+    ]
+   },
+   {
+    "ticker": "ANET",
+    "sector": "Information Technology",
+    "sub_industry": "Communications Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 108
+     }
+    ]
+   },
+   {
+    "ticker": "APD",
+    "sector": "Materials",
+    "sub_industry": "Industrial Gases",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "AVGO",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "relation_competitor",
+      "direction": "undirected",
+      "n_sentences": 2,
+      "max_confidence": 0.9
+     }
+    ]
+   },
+   {
+    "ticker": "BA",
+    "sector": "Industrials",
+    "sub_industry": "Aerospace & Defense",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 15
+     }
+    ]
+   },
+   {
+    "ticker": "C",
+    "sector": "Financials",
+    "sub_industry": "Diversified Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 47
+     }
+    ]
+   },
+   {
+    "ticker": "CARR",
+    "sector": "Industrials",
+    "sub_industry": "Building Products",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "CAT",
+    "sector": "Industrials",
+    "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 36
+     }
+    ]
+   },
+   {
+    "ticker": "CF",
+    "sector": "Materials",
+    "sub_industry": "Fertilizers & Agricultural Chemicals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 8
+     }
+    ]
+   },
+   {
+    "ticker": "CFG",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 10
+     }
+    ]
+   },
+   {
+    "ticker": "CHRW",
+    "sector": "Industrials",
+    "sub_industry": "Air Freight & Logistics",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 3
+     }
+    ]
+   },
+   {
+    "ticker": "CIEN",
+    "sector": "Information Technology",
+    "sub_industry": "Communications Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "CPRT",
+    "sector": "Industrials",
+    "sub_industry": "Diversified Support Services",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 11
+     }
+    ]
+   },
+   {
+    "ticker": "CRM",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 176
+     }
+    ]
+   },
+   {
+    "ticker": "CRWD",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 102
+     }
+    ]
+   },
+   {
+    "ticker": "CSCO",
+    "sector": "Information Technology",
+    "sub_industry": "Communications Equipment",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 1,
+      "max_confidence": 0.9
+     }
+    ]
+   },
+   {
+    "ticker": "CTSH",
+    "sector": "Information Technology",
+    "sub_industry": "IT Consulting & Other Services",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   },
+   {
+    "ticker": "DAL",
+    "sector": "Industrials",
+    "sub_industry": "Passenger Airlines",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 26
+     }
+    ]
+   },
+   {
+    "ticker": "DD",
+    "sector": "Industrials",
+    "sub_industry": "Industrial Conglomerates",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "DDOG",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 36
+     }
+    ]
+   },
+   {
+    "ticker": "DE",
+    "sector": "Industrials",
+    "sub_industry": "Agricultural & Farm Machinery",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 31
+     }
+    ]
+   },
+   {
+    "ticker": "DOW",
+    "sector": "Materials",
+    "sub_industry": "Commodity Chemicals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "EMR",
+    "sector": "Industrials",
+    "sub_industry": "Electrical Components & Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 14
+     }
+    ]
+   },
+   {
+    "ticker": "FAST",
+    "sector": "Industrials",
+    "sub_industry": "Trading Companies & Distributors",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "FDX",
+    "sector": "Industrials",
+    "sub_industry": "Air Freight & Logistics",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 37
+     }
+    ]
+   },
+   {
+    "ticker": "FICO",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "FITB",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   },
+   {
+    "ticker": "FSLR",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 19
+     }
+    ]
+   },
+   {
+    "ticker": "FTNT",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 28
+     }
+    ]
+   },
+   {
+    "ticker": "GE",
+    "sector": "Industrials",
+    "sub_industry": "Aerospace & Defense",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 30
+     }
+    ]
+   },
+   {
+    "ticker": "GEN",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 3
+     }
+    ]
+   },
+   {
+    "ticker": "GLW",
+    "sector": "Information Technology",
+    "sub_industry": "Electronic Components",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "GNRC",
+    "sector": "Industrials",
+    "sub_industry": "Heavy Electrical Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "HUBB",
+    "sector": "Industrials",
+    "sub_industry": "Industrial Machinery & Supplies & Components",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 3
+     }
+    ]
+   },
+   {
+    "ticker": "IBM",
+    "sector": "Information Technology",
+    "sub_industry": "IT Consulting & Other Services",
+    "edges": [
+     {
+      "type": "relation_partner",
+      "direction": "undirected",
+      "n_sentences": 2,
+      "max_confidence": 0.9
+     }
+    ]
+   },
+   {
+    "ticker": "KEY",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 16
+     }
+    ]
+   },
+   {
+    "ticker": "KLAC",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→KLAC",
+      "effect": 0.022040815156209786,
+      "z": 3.99520991619847,
+      "q": 0.00943064736143325
+     }
+    ]
+   },
+   {
+    "ticker": "LDOS",
+    "sector": "Industrials",
+    "sub_industry": "Diversified Support Services",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→LDOS",
+      "effect": -0.019067846167956863,
+      "z": -4.3049713530612,
+      "q": 0.0030322967002722485
+     }
+    ]
+   },
+   {
+    "ticker": "LMT",
+    "sector": "Industrials",
+    "sub_industry": "Aerospace & Defense",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→LMT",
+      "effect": -0.026468043299637332,
+      "z": -5.16250024135481,
+      "q": 0.00017312441244660503
+     }
+    ]
+   },
+   {
+    "ticker": "LRCX",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→LRCX",
+      "effect": 0.02654399129969016,
+      "z": 4.308999921776152,
+      "q": 0.0030322967002722485
+     }
+    ]
+   },
+   {
+    "ticker": "MMM",
+    "sector": "Industrials",
+    "sub_industry": "Industrial Conglomerates",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 21
+     }
+    ]
+   },
+   {
+    "ticker": "MOS",
+    "sector": "Materials",
+    "sub_industry": "Fertilizers & Agricultural Chemicals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 8
+     }
+    ]
+   },
+   {
+    "ticker": "MSI",
+    "sector": "Information Technology",
+    "sub_industry": "Communications Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 52
+     }
+    ]
+   },
+   {
+    "ticker": "MTB",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "NEM",
+    "sector": "Materials",
+    "sub_industry": "Gold",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   },
+   {
+    "ticker": "NOC",
+    "sector": "Industrials",
+    "sub_industry": "Aerospace & Defense",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 8
+     }
+    ]
+   },
+   {
+    "ticker": "NUE",
+    "sector": "Materials",
+    "sub_industry": "Steel",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "ODFL",
+    "sector": "Industrials",
+    "sub_industry": "Cargo Ground Transportation",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "OKTA",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 23
+     }
+    ]
+   },
+   {
+    "ticker": "ON",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 67
+     }
+    ]
+   },
+   {
+    "ticker": "PANW",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 142
+     }
+    ]
+   },
+   {
+    "ticker": "PKG",
+    "sector": "Materials",
+    "sub_industry": "Paper & Plastic Packaging Products & Materials",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→PKG",
+      "effect": -0.013404926594103724,
+      "z": -3.4693192161440054,
+      "q": 0.031761846286754505
+     }
+    ]
+   },
+   {
+    "ticker": "PNC",
+    "sector": "Financials",
+    "sub_industry": "Diversified Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "ROK",
+    "sector": "Industrials",
+    "sub_industry": "Electrical Components & Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 7
+     }
+    ]
+   },
+   {
+    "ticker": "ROP",
+    "sector": "Information Technology",
+    "sub_industry": "Electronic Equipment & Instruments",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→ROP",
+      "effect": -0.011216817980518292,
+      "z": -3.3146657977773075,
+      "q": 0.04614019075657511
+     }
+    ]
+   },
+   {
+    "ticker": "RSG",
+    "sector": "Industrials",
+    "sub_industry": "Environmental & Facilities Services",
+    "edges": [
+     {
+      "type": "reaction_shock",
+      "direction": "NVDA→RSG",
+      "effect": -0.012964560595775769,
+      "z": -3.493444596020419,
+      "q": 0.0303187173259157
+     }
+    ]
+   },
+   {
+    "ticker": "SBNY",
+    "sector": "Financials",
+    "sub_industry": "Regional Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 6
+     }
+    ]
+   },
+   {
+    "ticker": "SHW",
+    "sector": "Materials",
+    "sub_industry": "Specialty Chemicals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 7
+     }
+    ]
+   },
+   {
+    "ticker": "SWK",
+    "sector": "Industrials",
+    "sub_industry": "Industrial Machinery & Supplies & Components",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 5
+     }
+    ]
+   },
+   {
+    "ticker": "SWKS",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 16
+     }
+    ]
+   },
+   {
+    "ticker": "TFC",
+    "sector": "Financials",
+    "sub_industry": "Diversified Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 15
+     }
+    ]
+   },
+   {
+    "ticker": "TWLO",
+    "sector": "Information Technology",
+    "sub_industry": "Systems Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 25
+     }
+    ]
+   },
+   {
+    "ticker": "TXN",
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 90
+     }
+    ]
+   },
+   {
+    "ticker": "TYL",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 10
+     }
+    ]
+   },
+   {
+    "ticker": "UAL",
+    "sector": "Industrials",
+    "sub_industry": "Passenger Airlines",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 31
+     }
+    ]
+   },
+   {
+    "ticker": "UBER",
+    "sector": "Industrials",
+    "sub_industry": "Passenger Ground Transportation",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 51
+     }
+    ]
+   },
+   {
+    "ticker": "UPS",
+    "sector": "Industrials",
+    "sub_industry": "Air Freight & Logistics",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 22
+     }
+    ]
+   },
+   {
+    "ticker": "VRT",
+    "sector": "Industrials",
+    "sub_industry": "Electrical Components & Equipment",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 12
+     }
+    ]
+   },
+   {
+    "ticker": "WDAY",
+    "sector": "Information Technology",
+    "sub_industry": "Application Software",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 59
+     }
+    ]
+   },
+   {
+    "ticker": "WDC",
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 13
+     }
+    ]
+   },
+   {
+    "ticker": "WFC",
+    "sector": "Financials",
+    "sub_industry": "Diversified Banks",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 65
+     }
+    ]
+   },
+   {
+    "ticker": "ZBRA",
+    "sector": "Information Technology",
+    "sub_industry": "Electronic Equipment & Instruments",
+    "edges": [
+     {
+      "type": "comention",
+      "n_urls": 4
+     }
+    ]
+   }
+  ]
+ },
+ "omicron": {
+  "2021-11-26": {
+   "market_mean_return": -0.024518512027084438,
+   "watch": [
+    {
+     "ticker": "UAL",
+     "sub_industry": "Passenger Airlines",
+     "return": null,
+     "ar": null,
+     "rank": null
+    },
+    {
+     "ticker": "DAL",
+     "sub_industry": "Passenger Airlines",
+     "return": -0.08339628983234049,
+     "ar": -0.06225596310358928,
+     "rank": 147
+    },
+    {
+     "ticker": "LUV",
+     "sub_industry": "Passenger Airlines",
+     "return": -0.04320086138506907,
+     "ar": -0.01933770000150626,
+     "rank": 134
+    },
+    {
+     "ticker": "BA",
+     "sub_industry": "Aerospace & Defense",
+     "return": -0.054083566284655715,
+     "ar": -0.030776954223571636,
+     "rank": 143
+    },
+    {
+     "ticker": "GE",
+     "sub_industry": "Aerospace & Defense",
+     "return": -0.042942537049233453,
+     "ar": -0.019067748389464796,
+     "rank": 133
+    },
+    {
+     "ticker": "RTX",
+     "sub_industry": "Aerospace & Defense",
+     "return": null,
+     "ar": null,
+     "rank": null
+    }
+   ],
+   "top10_gainers": [
+    {
+     "ticker": "TWLO",
+     "sub_industry": "Systems Software",
+     "ar": 0.04697982585246673
+    },
+    {
+     "ticker": "OKTA",
+     "sub_industry": "Application Software",
+     "ar": 0.03888813767703957
+    },
+    {
+     "ticker": "PKG",
+     "sub_industry": "Paper & Plastic Packaging Products & Materials",
+     "ar": 0.0357393670923658
+    },
+    {
+     "ticker": "NEM",
+     "sub_industry": "Gold",
+     "ar": 0.03326135775864358
+    },
+    {
+     "ticker": "CRWD",
+     "sub_industry": "Systems Software",
+     "ar": 0.03289472575284868
+    },
+    {
+     "ticker": "DDOG",
+     "sub_industry": "Application Software",
+     "ar": 0.02985745203142453
+    },
+    {
+     "ticker": "NOW",
+     "sub_industry": "Systems Software",
+     "ar": 0.02519363587325251
+    },
+    {
+     "ticker": "WDAY",
+     "sub_industry": "Application Software",
+     "ar": 0.023635765820159797
+    },
+    {
+     "ticker": "LMT",
+     "sub_industry": "Aerospace & Defense",
+     "ar": 0.022318014097098875
+    },
+    {
+     "ticker": "LII",
+     "sub_industry": "Building Products",
+     "ar": 0.021082579675631756
+    }
+   ],
+   "top10_losers": [
+    {
+     "ticker": "DAL",
+     "sub_industry": "Passenger Airlines",
+     "ar": -0.06225596310358928
+    },
+    {
+     "ticker": "PACW",
+     "sub_industry": "Regional Banks",
+     "ar": -0.0371724189207825
+    },
+    {
+     "ticker": "HBAN",
+     "sub_industry": "Regional Banks",
+     "ar": -0.036986303479455536
+    },
+    {
+     "ticker": "WFC",
+     "sub_industry": "Diversified Banks",
+     "ar": -0.03294206582730031
+    },
+    {
+     "ticker": "BA",
+     "sub_industry": "Aerospace & Defense",
+     "ar": -0.030776954223571636
+    },
+    {
+     "ticker": "CFG",
+     "sub_industry": "Regional Banks",
+     "ar": -0.0249854075926872
+    },
+    {
+     "ticker": "FITB",
+     "sub_industry": "Regional Banks",
+     "ar": -0.02387638364783396
+    },
+    {
+     "ticker": "PH",
+     "sub_industry": "Industrial Machinery & Supplies & Components",
+     "ar": -0.023713676219712994
+    },
+    {
+     "ticker": "EME",
+     "sub_industry": "Construction & Engineering",
+     "ar": -0.02294799950586591
+    },
+    {
+     "ticker": "MTB",
+     "sub_industry": "Regional Banks",
+     "ar": -0.022607530601186816
+    }
+   ]
+  },
+  "2021-11-29": {
+   "market_mean_return": 0.012165420923344605,
+   "watch": [
+    {
+     "ticker": "UAL",
+     "sub_industry": "Passenger Airlines",
+     "return": null,
+     "ar": null,
+     "rank": null
+    },
+    {
+     "ticker": "DAL",
+     "sub_industry": "Passenger Airlines",
+     "return": -0.003848265730435285,
+     "ar": -0.015947706274171657,
+     "rank": 120
+    },
+    {
+     "ticker": "LUV",
+     "sub_industry": "Passenger Airlines",
+     "return": -0.009341551456379382,
+     "ar": -0.021477474312827115,
+     "rank": 137
+    },
+    {
+     "ticker": "BA",
+     "sub_industry": "Aerospace & Defense",
+     "return": -0.0035641116908694537,
+     "ar": -0.015662495186566615,
+     "rank": 118
+    },
+    {
+     "ticker": "GE",
+     "sub_industry": "Aerospace & Defense",
+     "return": 0.005723616747299598,
+     "ar": -0.006384717830281515,
+     "rank": 89
+    },
+    {
+     "ticker": "RTX",
+     "sub_industry": "Aerospace & Defense",
+     "return": null,
+     "ar": null,
+     "rank": null
+    }
+   ],
+   "top10_gainers": [
+    {
+     "ticker": "LRCX",
+     "sub_industry": "Semiconductor Materials & Equipment",
+     "ar": 0.046237422006975316
+    },
+    {
+     "ticker": "NVDA",
+     "sub_industry": "Semiconductors",
+     "ar": 0.04566244549900276
+    },
+    {
+     "ticker": "TER",
+     "sub_industry": "Semiconductor Materials & Equipment",
+     "ar": 0.041777244595334474
+    },
+    {
+     "ticker": "AMAT",
+     "sub_industry": "Semiconductor Materials & Equipment",
+     "ar": 0.04177326538153157
+    },
+    {
+     "ticker": "MPWR",
+     "sub_industry": "Semiconductors",
+     "ar": 0.04122536879741432
+    },
+    {
+     "ticker": "FTNT",
+     "sub_industry": "Systems Software",
+     "ar": 0.03536066456141871
+    },
+    {
+     "ticker": "CDNS",
+     "sub_industry": "Application Software",
+     "ar": 0.033553500227606926
+    },
+    {
+     "ticker": "AMD",
+     "sub_industry": "Semiconductors",
+     "ar": 0.03275008821714618
+    },
+    {
+     "ticker": "QCOM",
+     "sub_industry": "Semiconductors",
+     "ar": 0.032424078435733784
+    },
+    {
+     "ticker": "ON",
+     "sub_industry": "Semiconductors",
+     "ar": 0.03202803559450871
+    }
+   ],
+   "top10_losers": [
+    {
+     "ticker": "CRWD",
+     "sub_industry": "Systems Software",
+     "ar": -0.0473967134343626
+    },
+    {
+     "ticker": "DE",
+     "sub_industry": "Agricultural & Farm Machinery",
+     "ar": -0.04378857205274169
+    },
+    {
+     "ticker": "UBER",
+     "sub_industry": "Passenger Ground Transportation",
+     "ar": -0.032536500684606916
+    },
+    {
+     "ticker": "GNRC",
+     "sub_industry": "Heavy Electrical Equipment",
+     "ar": -0.03207567778487821
+    },
+    {
+     "ticker": "NUE",
+     "sub_industry": "Steel",
+     "ar": -0.028991388468124234
+    },
+    {
+     "ticker": "CRH",
+     "sub_industry": "Construction Materials",
+     "ar": -0.028040722187019716
+    },
+    {
+     "ticker": "URI",
+     "sub_industry": "Trading Companies & Distributors",
+     "ar": -0.026579710698207214
+    },
+    {
+     "ticker": "CAT",
+     "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+     "ar": -0.026332627417640884
+    },
+    {
+     "ticker": "CMI",
+     "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+     "ar": -0.023123088576643268
+    },
+    {
+     "ticker": "NEM",
+     "sub_industry": "Gold",
+     "ar": -0.021792006693947562
+    }
+   ]
+  },
+  "headline_counts": {
+   "2021-11-26": {
+    "UAL": 0,
+    "DAL": 0,
+    "LUV": 0,
+    "BA": 0,
+    "GE": 4,
+    "RTX": 0
+   },
+   "2021-11-29": {
+    "UAL": 0,
+    "DAL": 0,
+    "LUV": 0,
+    "BA": 0,
+    "GE": 1,
+    "RTX": 0
+   }
+  },
+  "headlines": [
+   {
+    "date": "2021-11-29",
+    "ticker": "GE",
+    "title": "GE Healthcare Unveils Digital Technologies to Solve Healthcare Issues",
+    "score": 0.5466072838753462
+   },
+   {
+    "date": "2021-11-26",
+    "ticker": "GE",
+    "title": "Why GE and Airline Stocks Are Down Friday",
+    "score": -0.9411303857341409
+   },
+   {
+    "date": "2021-11-26",
+    "ticker": "GE",
+    "title": "Why AerCap Stock Is in a Freefall Today",
+    "score": -0.09831434860825539
+   },
+   {
+    "date": "2021-11-26",
+    "ticker": "GE",
+    "title": "GE, Optellum Join Hands To Boost Advance Lung Cancer Diagnosis With AI",
+    "score": 0.7156021660193801
+   },
+   {
+    "date": "2021-11-26",
+    "ticker": "GE",
+    "title": "GE Reports Early Participation Results Of Debt Tender Offers - Quick Facts",
+    "score": 0.03542009089142084
+   }
+  ],
+  "links_among_watch": [
+   {
+    "type": "relation_supplier_of",
+    "a": "BA",
+    "b": "DAL",
+    "detail": "8 sentences"
+   },
+   {
+    "type": "relation_partner",
+    "a": "BA",
+    "b": "GE",
+    "detail": "1 sentences"
+   },
+   {
+    "type": "relation_supplier_of",
+    "a": "BA",
+    "b": "LUV",
+    "detail": "20 sentences"
+   },
+   {
+    "type": "relation_competitor",
+    "a": "BA",
+    "b": "RTX",
+    "detail": "1 sentences"
+   },
+   {
+    "type": "relation_supplier_of",
+    "a": "BA",
+    "b": "UAL",
+    "detail": "37 sentences"
+   },
+   {
+    "type": "relation_competitor",
+    "a": "DAL",
+    "b": "UAL",
+    "detail": "7 sentences"
+   },
+   {
+    "type": "relation_supplier_of",
+    "a": "GE",
+    "b": "BA",
+    "detail": "20 sentences"
+   },
+   {
+    "type": "relation_competitor",
+    "a": "GE",
+    "b": "RTX",
+    "detail": "2 sentences"
+   },
+   {
+    "type": "relation_supplier_of",
+    "a": "RTX",
+    "b": "BA",
+    "detail": "12 sentences"
+   },
+   {
+    "type": "comention",
+    "a": "BA",
+    "b": "DAL",
+    "detail": "5 shared articles"
+   },
+   {
+    "type": "comention",
+    "a": "BA",
+    "b": "GE",
+    "detail": "77 shared articles"
+   },
+   {
+    "type": "comention",
+    "a": "BA",
+    "b": "UAL",
+    "detail": "16 shared articles"
+   },
+   {
+    "type": "comention",
+    "a": "DAL",
+    "b": "GE",
+    "detail": "9 shared articles"
+   },
+   {
+    "type": "comention",
+    "a": "DAL",
+    "b": "UAL",
+    "detail": "312 shared articles"
+   },
+   {
+    "type": "comention",
+    "a": "GE",
+    "b": "UAL",
+    "detail": "10 shared articles"
+   }
+  ],
+  "verdict": {
+   "pairs_possible": 15,
+   "pairs_with_any_link": 9,
+   "pairs_with_reaction_edge": 0,
+   "pairs_with_labelled_relation": 7,
+   "tickers_with_prices": [
+    "DAL",
+    "LUV",
+    "BA",
+    "GE"
+   ]
+  }
+ },
+ "notes": [
+  "36 of the 183 companies have no 2021–2023 prices (their FNSPID price file ends 2020-07-02), including SNPS, SMCI, UAL, RTX, CSCO, BAC, HON, FRC and SBNY. Step 1's check only tests that a file exists, so this was never flagged; every analysis runs on 147 companies.",
+  "NVDA has no headlines before 2021-08-17 in FNSPID (zero from January to July 2021).",
+  "The 2023-05-25 earnings jump (AR +20.5%) is tagged news type 'merger' and its top headline is an analyst note, not the results: the news-type tagger is unreliable.",
+  "Of the top 10 movers on 05-24..05-26, 4 have a shock-mode reaction edge from NVDA (MRVL, MPWR, AMD, ADBE) and 3 a labelled relation with NVDA (AVGO, AMD, ADBE). MRVL, the biggest mover, has a reaction edge but no labelled relation.",
+  "The 'ripple' headlines are mostly the same market-wrap articles tagged to several tickers: 42 rows but 16 distinct titles.",
+  "Sentiment mode finds no NVDA → X edges at all for the watch list; every edge here is from shock mode.",
+  "Omicron: no reaction edges among the six; UAL and RTX have no prices; only GE has headlines on those days (5)."
+ ],
+ "definitions": {
+  "abnormal return (AR)": "log return minus the equal-weighted mean of our stocks with prices that day (as in the pipeline)",
+  "\"moved in the same direction\"": "sign of the company's AR on the event day equals the NVDA event sign",
+  "follow rate": "share of NVDA shock events where X moved in the same direction (day 0, and day 0+1)",
+  "monthly return": "exp(sum of daily log returns) - 1"
+ }
+}

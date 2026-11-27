@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>Prediction</h1>
+<h2 id="q4" style="margin-top:20px">Q4 · Can it predict?</h2>
+<p>We learn everything on 2021-2022 and test on 2023 events. Each method names some companies and a direction for each.
+Besides the network's top-5 links, we test a <b>pooled sub-industry prediction</b>: "the whole sub-industry moves with the event company".
+It needs no learned links, which matters because single links are sparse. We score three ways:
+the share of named companies that move the right way (hit rate), whether the group's <i>average</i> moves the right way (group hit rate),
+and the hit rate on the <i>next day</i> alone, which leaves out same-day co-movement.</p>
+
+<div class="card wide" data-explorable="prediction">
+  <div class="controls">
+    {{ ui.seg("score", "score", [("hit_rate", "hit rate"), ("portfolio_hit_rate", "group hit rate"), ("hit_rate_day1", "next day")], "hit_rate") }}
+  </div>
+  <div class="panels one">
+    <div class="panel"><h3 class="ph">2023 test: share predicted in the right direction</h3><div class="legend"></div><svg class="chart"></svg></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("events", "Test events") }}{{ ui.tile("best", "Best method") }}{{ ui.tile("netbest", "Network − best baseline", true) }}
+  </div>
+</div>
+<p class="caption">Each row is a method with its 95% CI. The dotted line is a coin flip. Click <b>next day</b>: if a method only works on day 0 + day 1 but not on day 1 alone,
+it catches same-day co-movement rather than a ripple. Then switch the events definition at the top.</p>
+
+{% for m in modes %}{% set q4 = r.modes[m].q4 %}
+<div class="by-mode" data-mode="{{ m }}">
+<h3>{{ ui.modelabel(m, r) }} ({{ "{:,}".format(q4.n_events_used) }} test events)</h3>
+<div class="table-wrap"><table><tr><th>Method</th><th class="num">hit rate</th><th class="num">group hit rate</th><th class="num">next-day hit rate</th><th class="num">companies / event</th></tr>
+{% for k in ["network", "network_fdr_only", "same_sub_industry", "price_correlation", "same_sector_random", "random"] if k in q4.methods %}{% set v = q4.methods[k] %}
+<tr><td>{{ names[k] }}</td><td class="num">{{ pct(v.hit_rate.mean) }} <span class="how">{{ ci(v.hit_rate) }}</span></td>
+<td class="num">{{ pct(v.portfolio_hit_rate.mean) }} <span class="how">{{ ci(v.portfolio_hit_rate) }}</span></td>
+<td class="num">{{ pct(v.hit_rate_day1.mean) }} <span class="how">{{ ci(v.hit_rate_day1) }}</span></td><td class="num">{{ "%.1f"|format(v.targets_per_event) }}</td></tr>{% endfor %}
+</table></div>
+{% set b = q4.best_baseline %}{% set nb = cmp(m, "network", b, "hit_rate") %}{% set sr = cmp(m, "same_sub_industry", "random", "hit_rate") %}
+{% set ss = cmp(m, "same_sub_industry", "same_sector_random", "hit_rate") %}{% set sb = cmp(m, "same_sub_industry", b, "hit_rate") %}{% set s1 = cmp(m, "same_sub_industry", "random", "hit_rate_day1") %}
+<p class="takeaway">
+{% if nb %}Network vs the best baseline ({{ names[b] }}): {{ pts(nb) }}{% if nb.a_better %}, so the network is better.{% elif nb.b_better %}, so the baseline is better.{% else %}: no clear difference.{% endif %}{% endif %}
+{% if sr %}The pooled sub-industry beats random stocks by {{ pts(sr) }}{% if not sr.a_better %} (not clearly){% endif %}{% if ss %} and random same-sector stocks by {{ pts(ss) }}{% if not ss.a_better %} (not clearly){% endif %}{% endif %}.{% endif %}
+{% if sb and b != "same_sector_random" %}Against {{ names[b] }}: {{ pts(sb) }}.{% endif %}
+{% if s1 %}On the next day alone, the pooled sub-industry vs random is {{ pts(s1) }}{% if s1.lo is not none and s1.lo <= 0 <= s1.hi %}: no next-day ripple{% endif %}.{% endif %}</p>
+</div>
+{% endfor %}
+<p class="how"><b>How we checked it:</b> one score per event (the average over its named companies), then a bootstrap over events for the 95% CIs.
+Differences are paired: they compare two methods on the same events. The random baseline should sit near 50%:{% for m in modes %} {{ pct(r.modes[m].q4.methods.random.hit_rate.mean) }} for {{ r.mode_labels[m] | lower }}{{ "," if not loop.last else "." }}{% endfor %}</p>
+{% endblock %}

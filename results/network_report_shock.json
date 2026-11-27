@@ -1,0 +1,138 @@
+{
+  "mode": "shock",
+  "n_companies": 183,
+  "train_days": 503,
+  "train_events": 1283,
+  "n_pairs_tested": 16341,
+  "n_p05_raw": 2234,
+  "n_edges": 353,
+  "n_positive_edges": 216,
+  "n_negative_edges": 137,
+  "placebo_edges": 0,
+  "placebo_pairs_tested": 16502,
+  "placebo_p05_raw": 758,
+  "own_signed_car": 0.05851465991487724,
+  "random_day_car": 3.514533425962199e-05,
+  "known_pairs": [
+    {
+      "source": "NVDA",
+      "target": "AMD",
+      "tested": true,
+      "effect": 0.025321765642360754,
+      "z": 4.114303636329955,
+      "p": 3.883499794617717e-05,
+      "q": 0.006101949052293088,
+      "significant": true
+    },
+    {
+      "source": "AMD",
+      "target": "NVDA",
+      "tested": true,
+      "effect": 0.014300048347011275,
+      "z": 2.302189149766456,
+      "p": 0.0213245075963711,
+      "q": 0.24833967555148267,
+      "significant": false
+    },
+    {
+      "source": "JPM",
+      "target": "BAC",
+      "tested": false
+    },
+    {
+      "source": "BAC",
+      "target": "JPM",
+      "tested": false
+    },
+    {
+      "source": "AAPL",
+      "target": "QCOM",
+      "tested": true,
+      "effect": 0.015265678158913594,
+      "z": 2.0504574053403704,
+      "p": 0.04031981627360371,
+      "q": 0.3361561825137542,
+      "significant": false
+    },
+    {
+      "source": "AAPL",
+      "target": "AVGO",
+      "tested": true,
+      "effect": 0.007965266608660286,
+      "z": 1.1687491423570333,
+      "p": 0.24250471623442682,
+      "q": 0.6802616566438955,
+      "significant": false
+    },
+    {
+      "source": "AAPL",
+      "target": "SWKS",
+      "tested": true,
+      "effect": 0.010285538920329249,
+      "z": 1.4602637928520068,
+      "p": 0.14421758889026012,
+      "q": 0.5633898207161704,
+      "significant": false
+    },
+    {
+      "source": "AAPL",
+      "target": "TXN",
+      "tested": true,
+      "effect": 0.004577843075265489,
+      "z": 0.9159984503118582,
+      "p": 0.35966770771014556,
+      "q": 0.770886417590573,
+      "significant": false
+    },
+    {
+      "source": "AAPL",
+      "target": "GLW",
+      "tested": true,
+      "effect": -0.002203558340826898,
+      "z": -0.4029554346578955,
+      "p": 0.6869810094423946,
+      "q": 0.9122344120996401,
+      "significant": false
+    },
+    {
+      "source": "SIVB",
+      "target": "FRC",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "SBNY",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "PACW",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "CMA",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "ZION",
+      "tested": false
+    },
+    {
+      "source": "SIVB",
+      "target": "KEY",
+      "tested": false
+    },
+    {
+      "source": "FRC",
+      "target": "SIVB",
+      "tested": false
+    }
+  ],
+  "same_sector_share_edges": 0.5410764872521246,
+  "same_sector_share_pairs": 0.34936662382963096,
+  "n_relation_edges": 219,
+  "n_comention_edges": 1758,
+  "text_network": "comention"
+}

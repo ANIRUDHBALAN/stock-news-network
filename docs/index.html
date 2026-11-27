@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-default-mode="shock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Overview · News Ripples</title>
+<meta name="description" content="When one company has news, which other stocks move too? S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" data-page="index.html" aria-current="page">Overview</a>
+      <a href="method.html" data-page="method.html">Data &amp; Method</a>
+      <a href="network.html" data-page="network.html">Network</a>
+      <a href="text-sectors.html" data-page="text-sectors.html">Text &amp; Sectors</a>
+      <a href="prediction.html" data-page="prediction.html">Prediction</a>
+      <a href="cases.html" data-page="cases.html">Nvidia: a ripple story</a>
+      <a href="about.html" data-page="about.html">About</a>
+      
+    </nav>
+    <div class="modeswitch">Events
+      <span class="seg" id="mode-seg" role="group" aria-label="Which news events to use">
+        <button type="button" data-v="shock" aria-pressed="false" title="The stock itself jumped or fell sharply on a news day">Shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="The headlines were clearly positive or negative">Sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+
+
+<section class="hero">
+  <h1>Which stocks move when another company has news?</h1>
+  <p>We studied US companies (183 selected, 147 with 2021–2023 prices), 133,649 news headlines and daily stock prices from 2021 to 2023.
+  The question: when one company has news, which other companies' stocks react, and can the news text tell us which ones?</p>
+  <a class="cta" href="#findings">Main findings ↓</a>
+</section>
+
+
+<div class="stats by-mode" data-mode="shock">
+  <div class="stat"><div class="value">353</div><div class="label">links found<br><span class="muted">0 on random days</span></div></div>
+  <div class="stat"><div class="value">+0.96%</div><div class="label">extra move of companies<br>in the same sub-industry</div></div>
+  <div class="stat"><div class="value">62.2%</div><div class="label">correct direction in 2023<br><span class="muted">a coin flip gives 50%</span></div></div>
+</div>
+
+<div class="stats by-mode" data-mode="sentiment">
+  <div class="stat"><div class="value">18</div><div class="label">links found<br><span class="muted">0 on random days</span></div></div>
+  <div class="stat"><div class="value">+0.10%</div><div class="label">extra move of companies<br>in the same sub-industry</div></div>
+  <div class="stat"><div class="value">50.0%</div><div class="label">correct direction in 2023<br><span class="muted">a coin flip gives 50%</span></div></div>
+</div>
+
+
+<h2 id="findings">Main findings</h2>
+
+
+
+<ol class="findings by-mode" data-mode="shock">
+  <li><span class="n">1</span><b>Companies in the same sub-industry react the most.</b><span class="t">On another company's news day they move +0.96% more than companies in other sectors.</span></li>
+  <li><span class="n">2</span><b>The news text helps a little, but only within a sub-industry.</b><span class="t">Companies that are often mentioned together react more, but we find no hidden links between different sectors.</span></li>
+  <li><span class="n">3</span><b>Next-day moves cannot be predicted.</b><span class="t">Related stocks move on the same day as the news. No method predicts the following day better than chance.</span></li>
+</ol>
+
+
+
+<ol class="findings by-mode" data-mode="sentiment">
+  <li><span class="n">1</span><b>Companies in the same sub-industry react the most.</b><span class="t">On another company's news day they move +0.10% more than companies in other sectors.</span></li>
+  <li><span class="n">2</span><b>The news text helps a little, but only within a sub-industry.</b><span class="t">Companies that are often mentioned together react more, but we find no hidden links between different sectors.</span></li>
+  <li><span class="n">3</span><b>Next-day moves cannot be predicted.</b><span class="t">No method predicts the following day better than chance.</span></li>
+</ol>
+
+<p class="small">The <b>Events</b> switch at the top chooses what counts as news. <b>Shock</b>: the company's stock rose or fell sharply on a day with news.
+<b>Sentiment</b>: the headlines were clearly positive or negative. All pages follow this choice.</p>
+
+<h2>How a ripple works</h2>
+<svg viewBox="0 0 720 200" width="100%" role="img" aria-labelledby="idea-t">
+  <title id="idea-t">News about company X reaches a supplier in another sector and a peer in the same sector</title>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/></marker></defs>
+  <text x="10" y="96" font-size="16" fill="#0a0a0a" font-weight="500">News</text>
+  <text x="10" y="118" font-size="13" fill="#8c8c8c">"X wins a big order"</text>
+  <line x1="150" y1="100" x2="262" y2="100" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <circle cx="310" cy="100" r="40" fill="#0a0a0a"/>
+  <text x="310" y="107" text-anchor="middle" font-size="20" fill="#fff" font-weight="500">X</text>
+  <line x1="352" y1="86" x2="512" y2="48" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="352" y1="114" x2="512" y2="152" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="524" y="44" font-size="16" fill="#0a0a0a" font-weight="500">Supplier, other sector</text>
+  <text x="524" y="64" font-size="13" fill="#8c8c8c">hidden link</text>
+  <text x="524" y="150" font-size="16" fill="#0a0a0a" font-weight="500">Peer, same sector</text>
+  <text x="524" y="170" font-size="13" fill="#8c8c8c">obvious link</text>
+</svg>
+<p class="small">Example: a bigger railway budget lifts railway stocks, but also the steel supplier.
+We call it a link from X to Y when Y's stock moves more than usual on the days X has news.</p>
+
+<h2>Pages</h2>
+<div class="links">
+  <a href="method.html" data-page="method.html"><div class="t">Data and method</div><div class="d">The data, and how we test a link.</div></a>
+  <a href="network.html" data-page="network.html"><div class="t">The network</div><div class="d">Which companies react to which.</div></a>
+  <a href="text-sectors.html" data-page="text-sectors.html"><div class="t">Text and sectors</div><div class="d">Does the news text find the links?</div></a>
+  <a href="prediction.html" data-page="prediction.html"><div class="t">Prediction</div><div class="d">Testing the links on 2023.</div></a>
+  <a href="cases.html" data-page="cases.html"><div class="t">Case studies</div><div class="d">SVB and Nvidia in 2023.</div></a>
+  <a href="about.html" data-page="about.html"><div class="t">About</div><div class="d">Limitations and sources.</div></a>
+</div>
+
+<nav class="pager" aria-label="Previous and next page">
+  <span></span>
+  <span><a href="method.html" data-page="method.html">Data &amp; Method →</a></span>
+</nav>
+<footer>DTU 02805 Social Graphs final project · every number comes from results/results.json · not investment advice</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

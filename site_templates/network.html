@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>The Network</h1>
+<h2 id="q1" style="margin-top:20px">Q1 · Who moves with whom?</h2>
+{% for m in modes %}{% set q = r.modes[m].q1 %}
+<p class="takeaway by-mode" data-mode="{{ m }}">{{ ui.modelabel(m, r) }}: {% if q.n_edges > 0 %}{{ q.n_edges }} links connect {{ q.n_nodes_with_edges }} of the companies ({{ r.data.companies_label }})
+({{ q.n_positive }} move with the event company, {{ q.n_negative }} against it); fake event days give {{ q.placebo_edges }}.{% else %}no link passes the false-discovery test.{% endif %}</p>
+{% endfor %}
+<p>An arrow X → Y means: when X has a news event, Y makes an abnormal move in a consistent direction (day 0 + day 1),
+more than on random days, after a false-discovery correction over all pairs. Learned on 2021-2022 only.</p>
+
+<div class="card wide" data-explorable="network">
+  <div class="controls">
+    {{ ui.seg("links", "links", [("all", "all"), ("with", "with"), ("against", "against")], "all") }}
+    {{ ui.seg("color", "colour", [("sector", "sector"), ("community", "community")], "sector") }}
+    <span class="ctl">min |z| <input type="range" min="0" max="10" step="0.1" value="0" aria-label="Minimum |z| of the links shown"><span class="val">–</span></span>
+    <span class="ctl">find <input type="search" list="nr-tickers" placeholder="e.g. NVDA" aria-label="Find a company and its neighbours"><datalist id="nr-tickers"></datalist></span>
+  </div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Who moves when whom has news</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Top influencers, by name</h3><ol class="names"></ol>
+      <p class="note">Bold: companies that react to it (out-links) in the links shown. Shape shows the sector, so colour is never the only cue.</p></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("nodes", "Nodes") }}{{ ui.tile("links", "Links") }}{{ ui.tile("meank", "Mean degree") }}{{ ui.tile("cross", "Cross-sector links") }}
+  </div>
+</div>
+<p class="caption">Type <b>NVDA</b> or <b>AAPL</b> in <i>find</i> to see one company's neighbours. Raise <i>min |z|</i> to keep only the strongest links,
+and switch the colour to <b>community</b> to compare Louvain communities with sectors. Hover a node or a link for its numbers.</p>
+
+<h3>Biggest influencers and followers</h3>
+<div class="table-wrap"><table><tr><th></th>{% for m in modes %}<th colspan="2">{{ ui.modelabel(m, r) }}</th>{% endfor %}</tr>
+<tr><th>Rank</th>{% for m in modes %}<th>influencer</th><th>follower</th>{% endfor %}</tr>
+{% for i in range(6) %}<tr><td>{{ i + 1 }}</td>{% for m in modes %}{% set q = r.modes[m].q1 %}
+<td>{% if i < q.influencers|length %}{{ q.influencers[i].ticker }} <span class="how">({{ q.influencers[i].degree }})</span>{% endif %}</td>
+<td>{% if i < q.followers|length %}{{ q.followers[i].ticker }} <span class="how">({{ q.followers[i].degree }})</span>{% endif %}</td>{% endfor %}</tr>{% endfor %}
+</table></div>
+<p class="how">Influencers have the largest total out-going effect, followers the largest in-coming effect. The number of links is in brackets.</p>
+
+<h2 id="degree">The degree distribution</h2>
+<p>How unequal is the network? The same question the course asks of the Marvel network: compare the degree distribution with a random network that has the same mean degree.</p>
+<div class="card wide" data-explorable="degree" data-src="network">
+  <div class="controls">
+    {{ ui.seg("deg", "degree", [("in", "in"), ("out", "out"), ("total", "total")], "in") }}
+    {{ ui.seg("ax", "axes", [("lin", "linear"), ("log", "log–log")], "log") }}
+    {{ ui.seg("bin", "binning", [("raw", "raw"), ("binned", "binned")], "raw") }}
+    {{ ui.seg("ref", "reference", [("none", "none"), ("poisson", "random network, same ⟨k⟩")], "poisson") }}
+  </div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">P(k) — fraction of companies with degree k</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">The hubs, by name</h3><ol class="names"></ol></div>
+  </div>
+  <div class="readout">
+    {{ ui.tile("nodes", "Nodes") }}{{ ui.tile("links", "Links") }}{{ ui.tile("maxk", "Max k") }}{{ ui.tile("meank", "Mean k") }}{{ ui.tile("medk", "Median k") }}{{ ui.tile("zero", "Nodes with k = 0") }}
+  </div>
+</div>
+<p class="caption">All companies count ({{ r.data.companies_label }}), including those with no link (k = 0); the {{ r.data.companies_without_prices | length }} without prices can only have k = 0. On log–log axes, compare the tail with the green random-network line:
+hubs far to the right of it are companies whose news moves many others (out) or that react to many (in). Switch the events definition to see how sparse the sentiment network is.</p>
+{% endblock %}

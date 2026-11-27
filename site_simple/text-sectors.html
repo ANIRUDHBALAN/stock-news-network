@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<section class="pagehead"><h1>Text and sectors</h1><p>Does the news text point to the companies that react? And do the links cross sectors, or stay within the same industry?</p></section>
+
+<h2>Do text links match price links?</h2>
+<p class="small">Two companies are <b>linked in the text</b> when at least 3 articles are about both of them.</p>
+{% for m in modes %}{% set t = r.modes[m].q2[r.modes[m].q2.used] %}
+<p class="answer by-mode" data-mode="{{ m }}">{% if t.z is not none and t.z >= 2 %}Yes. {{ t.overlap }} pairs are linked both in the text and in the prices, while about {{ "%.0f"|format(t.null_mean) }} would be expected by chance.{% elif t.z is not none %}No. {{ t.overlap }} pairs are linked both in the text and in the prices, close to the {{ "%.0f"|format(t.null_mean) }} expected by chance.{% else %}There are too few text links to test.{% endif %}
+<span class="tag">{{ r.mode_labels[m] | lower }}</span></p>
+{% endfor %}
+<div class="card" data-explorable="overlap">
+  <div class="panels one"><div class="panel"><h3 class="ph">Pairs linked in both the text and the prices</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+  <div class="readout">{{ ui.tile("obs", "Observed") }}{{ ui.tile("nullmean", "Expected by chance") }}{{ ui.tile("z", "z-score") }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>The grey bars show the overlap when the text links are shuffled at random, 500 times. The blue line shows the real overlap.</dd>
+  <dt>What it means</dt><dd>The further the blue line is to the right of the grey bars, the more the news text and the price reactions agree.</dd>
+</dl>
+
+<h2>Which pairs react most?</h2>
+{% for m in modes %}{% set P = r.modes[m].pooled.real %}{% set s = P["same sub-industry minus different sector"] %}{% set w = P["text minus not text, within same sub-industry"] %}{% set x = P["text minus not text, within different sectors"] %}
+<p class="answer by-mode" data-mode="{{ m }}">{% if s.lo > 0 %}Companies in the same sub-industry react the most.{% else %}No type of pair clearly reacts more than the others.{% endif %}
+{% if w.lo > 0 %}Within a sub-industry, pairs that are also linked in the text react a little more.{% endif %}
+{% if x.lo <= 0 %}Between different sectors, a text link makes no difference.{% else %}Between different sectors, text-linked pairs also react more.{% endif %}
+<span class="tag">{{ r.mode_labels[m] | lower }}</span></p>
+{% endfor %}
+<div class="card wide" data-explorable="pooled">
+  <div class="panels one"><div class="panel"><h3 class="ph">Average extra move, by type of pair</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+  <div class="readout">{{ ui.tile("subvsother", "Same sub-industry vs other sectors", true) }}{{ ui.tile("textwithin", "Text link, same sub-industry", true) }}{{ ui.tile("textacross", "Text link, other sectors", true) }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each row is a type of company pair. The blue dot is the average move in the direction of the news, and the line around it is the 95% confidence interval.
+  The grey ring shows the same measure on fake news days and should be close to zero.</dd>
+  <dt>What it means</dt><dd>When a row's line lies entirely to the right of the dotted zero line, that type of pair reacts to the news.</dd>
+</dl>
+
+{% if r.modes[primary].q2_relations is defined %}{% set RM = r.modes[primary].q2_relations %}
+<h2>Which kind of text link matters?</h2>
+<p class="small">We hand-labelled the news sentences that name two companies: supplier, competitor, partner, or no relation.
+Each group is compared with unlinked pairs.</p>
+{% for m in modes %}
+<p class="answer by-mode" data-mode="{{ m }}">Same sub-industry: {{ relsum(m, "same sub-industry") }}
+Across sectors: {{ relsum(m, "different sector") }}
+<span class="tag">{{ r.mode_labels[m] | lower }}</span></p>
+{% endfor %}
+<div class="card wide" data-explorable="relations">
+  <div class="controls">{{ ui.seg("conf", "relations", [("main", "confidence ≥ " ~ RM.min_conf), ("all_confidence", "all")], "main") }}</div>
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Same sub-industry</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Different sectors</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="readout">{{ ui.tile("links", "Labelled links") }}{{ ui.tile("supwithin", "Supplier vs unlinked, same sub-industry", true) }}{{ ui.tile("compwithin", "Competitor vs unlinked, same sub-industry", true) }}{{ ui.tile("supacross", "Supplier vs unlinked, other sectors", true) }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each row is a kind of pair, with the number of pairs in brackets. The dashed line is unlinked pairs. Grey rows have fewer than {{ RM.min_pairs }} pairs: too few to trust.</dd>
+  <dt>By direction</dt><dd>{% for m in modes %}<span class="by-mode" data-mode="{{ m }}">Supplier pairs vs unlinked, same sub-industry: {{ reldir(m, "same sub-industry") }}.</span>{% endfor %}</dd>
+</dl>
+{% endif %}
+
+<h2>Hidden or obvious links?</h2>
+{% for m in modes %}{% set q = r.modes[m].q3 %}
+<p class="answer by-mode" data-mode="{{ m }}">{% if q.cross_sector_share is not none and q.cross_sector_share < q.cross_sector_share_all_pairs %}{{ "Mostly obvious." if q.cross_sector_share < 0.5 else "Partly obvious." }} Links stay within the same sector more often than random pairs would.{% elif q.cross_sector_share is not none %}Unclear. Links cross sectors about as often as random pairs{% if r.modes[m].q1.n_edges < 50 %}, but there are only {{ r.modes[m].q1.n_edges }} links{% endif %}.{% else %}There are too few links to tell.{% endif %}
+<span class="tag">{{ r.mode_labels[m] | lower }}</span></p>
+{% endfor %}
+<div class="card wide" data-explorable="hidden">
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Share of links between sectors</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Do communities match sectors?</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Companies per community and sector</h3><svg class="chart chart-c"></svg></div></div>
+  <div class="readout">{{ ui.tile("links", "Links") }}{{ ui.tile("cross", "Between sectors") }}{{ ui.tile("nmi", "Match score (NMI)") }}{{ ui.tile("comms", "Communities") }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Left: the share of links between different sectors, compared with random pairs. Right: how well the network's communities match the official sectors,
+  from 0 (no match) to 1 (perfect match); values above the green line are better than chance. Bottom: each column is one community.</dd>
+  <dt>What it means</dt><dd>Hidden supply-chain links would often cross sectors.
+  {% for m in modes %}{% set q = r.modes[m].q3 %}<span class="by-mode" data-mode="{{ m }}">{% if q.cross_sector_share_negative is not none and q.cross_sector_share is not none and q.cross_sector_share_negative > q.cross_sector_share %}Links in the opposite direction (red) cross sectors more often. This is partly a side effect of subtracting the market average.{% endif %}</span>{% endfor %}</dd>
+</dl>
+{% endblock %}

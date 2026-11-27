@@ -1,0 +1,24 @@
+# Direct dependencies only. Exact versions are frozen in requirements-lock.txt.
+# For a GPU build of torch on Windows/Linux, install torch first with:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0
+huggingface_hub>=0.20
+networkx>=3.2
+scipy>=1.11
+statsmodels>=0.14
+scikit-learn>=1.3
+transformers>=4.38
+torch>=2.6
+nltk>=3.8
+rapidfuzz>=3.5
+pysentiment2>=0.1.1
+anthropic>=0.40
+python-dotenv>=1.0
+scattertext>=0.1.19
+six>=1.16            # scattertext needs it but does not declare it
+jinja2>=3.1
+tqdm>=4.66
+lxml>=4.9
+matplotlib>=3.8

@@ -1,0 +1,1919 @@
+{
+ "events": [
+  {
+   "date": "2021-10-26",
+   "ar": 0.07012987868551787,
+   "sign": 1,
+   "finbert": 0.11806091330945492,
+   "semis_following": 9,
+   "semis_total": 14,
+   "headline": "Why AMD's and Nvidia's Stock Prices Were Up Last Week"
+  },
+  {
+   "date": "2021-11-04",
+   "ar": 0.10696589997925172,
+   "sign": 1,
+   "finbert": 0.3638205863535404,
+   "semis_following": 8,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Rocketed Higher Today"
+  },
+  {
+   "date": "2021-11-18",
+   "ar": 0.08098844021326017,
+   "sign": 1,
+   "finbert": 0.15505085308104755,
+   "semis_following": 9,
+   "semis_total": 14,
+   "headline": "US STOCKS-S&P, Nasdaq rise on strong results from Nvidia, retailers"
+  },
+  {
+   "date": "2021-12-07",
+   "ar": 0.05389177314654579,
+   "sign": 1,
+   "finbert": -0.12558049522340298,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "New Troubles Hit Nvidia, No Need to Worry"
+  },
+  {
+   "date": "2021-12-13",
+   "ar": -0.05868782128407711,
+   "sign": -1,
+   "finbert": -0.15099361538887024,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Keeps Dropping"
+  },
+  {
+   "date": "2021-12-15",
+   "ar": 0.05698747265611112,
+   "sign": 1,
+   "finbert": 0.023240355774760246,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Nvidia Stock Was Hot Before, But the Metaverse Should Light Things Up"
+  },
+  {
+   "date": "2021-12-16",
+   "ar": -0.061455926205148025,
+   "sign": -1,
+   "finbert": -0.3697272138670087,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Dropped Again Today"
+  },
+  {
+   "date": "2022-02-11",
+   "ar": -0.05394325028795072,
+   "sign": -1,
+   "finbert": -0.19971012960498533,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Slipped Early Today"
+  },
+  {
+   "date": "2022-02-15",
+   "ar": 0.06242098993741781,
+   "sign": 1,
+   "finbert": 0.018286891863681376,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Buy Nvidia Stock: It’s America’s 7th-Largest Company "
+  },
+  {
+   "date": "2022-02-17",
+   "ar": -0.051461861153421676,
+   "sign": -1,
+   "finbert": -0.21540635842829942,
+   "semis_following": 8,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Dropped Today After Record Earnings"
+  },
+  {
+   "date": "2022-03-15",
+   "ar": 0.05311046967655789,
+   "sign": 1,
+   "finbert": 0.03324632439762354,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Should Investors Worry About Nvidia's Latest Hack?"
+  },
+  {
+   "date": "2022-03-18",
+   "ar": 0.0521362427332676,
+   "sign": 1,
+   "finbert": 0.40381218905427624,
+   "semis_following": 6,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Rocketed 18% Higher This Week"
+  },
+  {
+   "date": "2022-03-24",
+   "ar": 0.0770728779165126,
+   "sign": 1,
+   "finbert": 0.14702880413581929,
+   "semis_following": 12,
+   "semis_total": 14,
+   "headline": "Up 15% Over The Last Month, NVIDIA Stock Could Continue Rallying"
+  },
+  {
+   "date": "2022-05-09",
+   "ar": -0.062284925693981724,
+   "sign": -1,
+   "finbert": -0.22346278124799332,
+   "semis_following": 7,
+   "semis_total": 14,
+   "headline": "Why Nvidia Stock Fell Nearly 7% Today"
+  },
+  {
+   "date": "2022-05-13",
+   "ar": 0.06245815808853439,
+   "sign": 1,
+   "finbert": 0.46678056629995507,
+   "semis_following": 9,
+   "semis_total": 14,
+   "headline": "1 Reason Why Nvidia Stock Is Rising Today"
+  },
+  {
+   "date": "2022-08-08",
+   "ar": -0.06530490508932191,
+   "sign": -1,
+   "finbert": -0.3942687671764621,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Nvidia expects second-quarter revenue to drop on gaming weakness"
+  },
+  {
+   "date": "2022-08-26",
+   "ar": -0.057129236940044285,
+   "sign": -1,
+   "finbert": -0.6206998561974615,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Why Nvidia, AMD, and Applied Materials Stocks Dropped Today"
+  },
+  {
+   "date": "2022-09-01",
+   "ar": -0.0710145613687105,
+   "sign": -1,
+   "finbert": -0.5266783537420755,
+   "semis_following": 5,
+   "semis_total": 14,
+   "headline": "NVIDIA (NVDA) Falls 7% as US Halts Top AI Chip Sales to China"
+  },
+  {
+   "date": "2022-09-13",
+   "ar": -0.05637453096229844,
+   "sign": -1,
+   "finbert": -0.4638785251881927,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Why Nvidia, Amazon, and Apple Stocks All Slumped Tuesday Morning"
+  },
+  {
+   "date": "2022-11-10",
+   "ar": 0.06854595842253804,
+   "sign": 1,
+   "finbert": 0.12703660130500793,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Why Nvidia, Shopify, and Snowflake Stocks All Surged Early Thursday"
+  },
+  {
+   "date": "2022-12-08",
+   "ar": 0.051253578764466345,
+   "sign": 1,
+   "finbert": 0.21078012371435761,
+   "semis_following": 9,
+   "semis_total": 14,
+   "headline": "Why Amazon, Nvidia, and Snowflake All Gained Ground Today"
+  },
+  {
+   "date": "2022-12-22",
+   "ar": -0.056295810900288665,
+   "sign": -1,
+   "finbert": 0.1430537374690175,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Better Stock to Buy for 2023: Nvidia Stock vs. AMD Stock"
+  },
+  {
+   "date": "2022-12-27",
+   "ar": -0.07192613617094043,
+   "sign": -1,
+   "finbert": 0.18023401033133268,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Better Buy: Apple vs. Nvidia"
+  },
+  {
+   "date": "2023-01-23",
+   "ar": 0.052209362717637764,
+   "sign": 1,
+   "finbert": -0.07685303284476201,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Why Qualcomm, Skyworks, and Nvidia Stocks Popped Today"
+  },
+  {
+   "date": "2023-02-23",
+   "ar": 0.12128250395697465,
+   "sign": 1,
+   "finbert": 0.2612093478674069,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Nvidia's Revenue Is Down 21% -- So Why Are Investors Buying It Up?"
+  },
+  {
+   "date": "2023-05-25",
+   "ar": 0.20481211451598744,
+   "sign": 1,
+   "finbert": 0.12745599648042116,
+   "semis_following": 7,
+   "semis_total": 14,
+   "headline": "Raymond James Maintains NVIDIA (NVDA) Strong Buy Recommendation"
+  },
+  {
+   "date": "2023-08-14",
+   "ar": 0.06335628218597342,
+   "sign": 1,
+   "finbert": 0.3934882945780243,
+   "semis_following": 11,
+   "semis_total": 14,
+   "headline": "Why Artificial Intelligence (AI) Poster Child Nvidia Stock Rallied on Monday"
+  },
+  {
+   "date": "2023-08-21",
+   "ar": 0.07417708172286085,
+   "sign": 1,
+   "finbert": 0.07923619695007801,
+   "semis_following": 9,
+   "semis_total": 14,
+   "headline": "PREVIEW-Nvidia earnings will be major test for AI demand, market rally"
+  },
+  {
+   "date": "2023-10-17",
+   "ar": -0.0522735598938762,
+   "sign": -1,
+   "finbert": -0.07918407001039561,
+   "semis_following": 10,
+   "semis_total": 14,
+   "headline": "Nvidia may be forced to shift out of some countries after new US export curbs"
+  }
+ ],
+ "groups": [
+  {
+   "key": "equipment",
+   "label": "Chip equipment",
+   "members": [
+    "AMAT",
+    "LRCX",
+    "KLAC",
+    "TER"
+   ],
+   "n": 4,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.9396551724137931,
+     "lo": 0.8706896551724138,
+     "hi": 0.9913793103448276
+    },
+    "follow_day01": {
+     "mean": 0.8793103448275862,
+     "lo": 0.8017241379310345,
+     "hi": 0.9482758620689655
+    },
+    "signed_day0": {
+     "mean": 0.02075795356372159,
+     "lo": 0.016474021773005457,
+     "hi": 0.02539644967858208
+    },
+    "signed_day01": {
+     "mean": 0.02322032188771925,
+     "lo": 0.015585030457821874,
+     "hi": 0.031595043070241045
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.41916379310344826,
+     "lo": 0.21551724137931036,
+     "hi": 0.6810344827586207,
+     "share_random_at_or_above": 0.0
+    },
+    "follow_day01": {
+     "mean": 0.45052586206896544,
+     "lo": 0.27586206896551724,
+     "hi": 0.6379310344827586,
+     "share_random_at_or_above": 0.0
+    },
+    "signed_day0": {
+     "mean": -0.00044500386891662823,
+     "lo": -0.00949457773476108,
+     "hi": 0.01150416267779798,
+     "share_random_at_or_above": 0.0
+    },
+    "signed_day01": {
+     "mean": -0.0005778376656235016,
+     "lo": -0.009973847347290302,
+     "hi": 0.011631371933244474,
+     "share_random_at_or_above": 0.0
+    }
+   }
+  },
+  {
+   "key": "suppliers",
+   "label": "Labelled suppliers",
+   "members": [
+    "CDNS",
+    "MU"
+   ],
+   "n": 2,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.8620689655172413,
+     "lo": 0.7758620689655172,
+     "hi": 0.9482758620689655
+    },
+    "follow_day01": {
+     "mean": 0.7931034482758621,
+     "lo": 0.6896551724137931,
+     "hi": 0.8793103448275862
+    },
+    "signed_day0": {
+     "mean": 0.014799388482520636,
+     "lo": 0.010874001115498607,
+     "hi": 0.01927234870282138
+    },
+    "signed_day01": {
+     "mean": 0.01606068563125554,
+     "lo": 0.009707028727827647,
+     "hi": 0.02310369958489564
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.4148103448275862,
+     "lo": 0.15517241379310345,
+     "hi": 0.7758620689655172,
+     "share_random_at_or_above": 0.01
+    },
+    "follow_day01": {
+     "mean": 0.4472758620689655,
+     "lo": 0.20689655172413796,
+     "hi": 0.7413793103448276,
+     "share_random_at_or_above": 0.009
+    },
+    "signed_day0": {
+     "mean": -0.0005883434600451126,
+     "lo": -0.012625290432475842,
+     "hi": 0.01687623211734722,
+     "share_random_at_or_above": 0.039
+    },
+    "signed_day01": {
+     "mean": -0.0006785873667088699,
+     "lo": -0.014168478500136026,
+     "hi": 0.018198460305729244,
+     "share_random_at_or_above": 0.035
+    }
+   }
+  },
+  {
+   "key": "networking",
+   "label": "Networking / optics",
+   "members": [
+    "MRVL",
+    "ANET",
+    "COHR",
+    "LITE",
+    "AVGO"
+   ],
+   "n": 5,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.7793103448275862,
+     "lo": 0.6965517241379311,
+     "hi": 0.8620689655172413
+    },
+    "follow_day01": {
+     "mean": 0.7241379310344829,
+     "lo": 0.6344827586206897,
+     "hi": 0.806896551724138
+    },
+    "signed_day0": {
+     "mean": 0.01778048809593449,
+     "lo": 0.013244783679055737,
+     "hi": 0.022467000581749545
+    },
+    "signed_day01": {
+     "mean": 0.021311668052603896,
+     "lo": 0.010950107761724386,
+     "hi": 0.035232284034466876
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.41676551724137934,
+     "lo": 0.23448275862068962,
+     "hi": 0.6551724137931034,
+     "share_random_at_or_above": 0.0
+    },
+    "follow_day01": {
+     "mean": 0.4517448275862068,
+     "lo": 0.2896551724137931,
+     "hi": 0.6208620689655172,
+     "share_random_at_or_above": 0.003
+    },
+    "signed_day0": {
+     "mean": -0.0004953440169090424,
+     "lo": -0.009472589270147524,
+     "hi": 0.010234849512751824,
+     "share_random_at_or_above": 0.002
+    },
+    "signed_day01": {
+     "mean": -0.00032437972793238214,
+     "lo": -0.009114843867442091,
+     "hi": 0.010706464217201977,
+     "share_random_at_or_above": 0.001
+    }
+   }
+  },
+  {
+   "key": "power",
+   "label": "Power / cooling",
+   "members": [
+    "MPWR",
+    "VRT",
+    "ETN"
+   ],
+   "n": 3,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.6436781609195402,
+     "lo": 0.5632183908045977,
+     "hi": 0.7241379310344828
+    },
+    "follow_day01": {
+     "mean": 0.7241379310344828,
+     "lo": 0.6091954022988506,
+     "hi": 0.8275862068965517
+    },
+    "signed_day0": {
+     "mean": 0.01611257669925561,
+     "lo": 0.009944480233210833,
+     "hi": 0.02392181185108643
+    },
+    "signed_day01": {
+     "mean": 0.019539757743866473,
+     "lo": 0.010520092011282787,
+     "hi": 0.030713330731684373
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.41288505747126436,
+     "lo": 0.1839080459770115,
+     "hi": 0.7011494252873564,
+     "share_random_at_or_above": 0.059
+    },
+    "follow_day01": {
+     "mean": 0.45154022988505743,
+     "lo": 0.25287356321839083,
+     "hi": 0.689655172413793,
+     "share_random_at_or_above": 0.01
+    },
+    "signed_day0": {
+     "mean": -0.00046729994953513624,
+     "lo": -0.010582160563353343,
+     "hi": 0.013866893775389378,
+     "share_random_at_or_above": 0.006
+    },
+    "signed_day01": {
+     "mean": -0.0005549714866647534,
+     "lo": -0.011735743460106512,
+     "hi": 0.014455882546902535,
+     "share_random_at_or_above": 0.005
+    }
+   }
+  },
+  {
+   "key": "customers",
+   "label": "Labelled customers",
+   "members": [
+    "MSFT",
+    "ORCL",
+    "DELL",
+    "HPE",
+    "FLEX"
+   ],
+   "n": 5,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.4827586206896552,
+     "lo": 0.39999999999999997,
+     "hi": 0.5655172413793104
+    },
+    "follow_day01": {
+     "mean": 0.5379310344827587,
+     "lo": 0.4482758620689656,
+     "hi": 0.6275862068965515
+    },
+    "signed_day0": {
+     "mean": 0.0003612752188981515,
+     "lo": -0.0028583716603003823,
+     "hi": 0.003928755066537092
+    },
+    "signed_day01": {
+     "mean": 0.0004733672423422905,
+     "lo": -0.003825448650546764,
+     "hi": 0.004580829786498251
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.42092413793103445,
+     "lo": 0.23448275862068968,
+     "hi": 0.6413793103448275,
+     "share_random_at_or_above": 0.275
+    },
+    "follow_day01": {
+     "mean": 0.4467793103448276,
+     "lo": 0.29655172413793107,
+     "hi": 0.6413793103448275,
+     "share_random_at_or_above": 0.154
+    },
+    "signed_day0": {
+     "mean": -0.00045461672634039595,
+     "lo": -0.00891045411094413,
+     "hi": 0.010447094885780528,
+     "share_random_at_or_above": 0.403
+    },
+    "signed_day01": {
+     "mean": -0.0007708329957173652,
+     "lo": -0.00927748886936118,
+     "hi": 0.010000153041520873,
+     "share_random_at_or_above": 0.362
+    }
+   }
+  },
+  {
+   "key": "competitors",
+   "label": "Competitors",
+   "members": [
+    "AMD",
+    "INTC"
+   ],
+   "n": 2,
+   "stats": {
+    "follow_day0": {
+     "mean": 0.7413793103448276,
+     "lo": 0.6379310344827587,
+     "hi": 0.8448275862068966
+    },
+    "follow_day01": {
+     "mean": 0.7241379310344828,
+     "lo": 0.6206896551724138,
+     "hi": 0.8275862068965517
+    },
+    "signed_day0": {
+     "mean": 0.01878393448673501,
+     "lo": 0.013960266768105644,
+     "hi": 0.024101256680677557
+    },
+    "signed_day01": {
+     "mean": 0.018680508870951244,
+     "lo": 0.012867329592720163,
+     "hi": 0.025362285112218226
+    }
+   },
+   "random": {
+    "follow_day0": {
+     "mean": 0.41462068965517246,
+     "lo": 0.15517241379310345,
+     "hi": 0.8103448275862069,
+     "share_random_at_or_above": 0.057
+    },
+    "follow_day01": {
+     "mean": 0.4533103448275862,
+     "lo": 0.22413793103448276,
+     "hi": 0.7068965517241379,
+     "share_random_at_or_above": 0.023
+    },
+    "signed_day0": {
+     "mean": -0.0005109608684621474,
+     "lo": -0.011873591128669744,
+     "hi": 0.016586969671206375,
+     "share_random_at_or_above": 0.011
+    },
+    "signed_day01": {
+     "mean": -0.0002382535129626248,
+     "lo": -0.013586924169864479,
+     "hi": 0.019210170868739957,
+     "share_random_at_or_above": 0.03
+    }
+   }
+  }
+ ],
+ "diffs": {
+  "follow_day0": {
+   "mean": 0.3793103448275862,
+   "lo": 0.24827586206896554,
+   "hi": 0.5103448275862068
+  },
+  "follow_day01": {
+   "mean": 0.2551724137931034,
+   "lo": 0.13103448275862067,
+   "hi": 0.37931034482758613
+  },
+  "signed_day0": {
+   "mean": 0.014438113263622486,
+   "lo": 0.008921894588217313,
+   "hi": 0.019254233374350654
+  },
+  "signed_day01": {
+   "mean": 0.015587318388913252,
+   "lo": 0.007963510982800352,
+   "hi": 0.02311167097658839
+  }
+ },
+ "finbert": {
+  "n_events": 29,
+  "n_right_direction": 25,
+  "spearman_abs_score_vs_abs_ar": 0.09605911330049259,
+  "biggest_move": {
+   "date": "2023-05-25",
+   "ar": 0.20481211451598744,
+   "finbert": 0.12745599648042116
+  },
+  "strongest_score": {
+   "date": "2022-08-26",
+   "ar": -0.057129236940044285,
+   "finbert": -0.6206998561974615
+  },
+  "n_headlines_0525": 94,
+  "mean_score_0525": 0.03240589606278437,
+  "examples_0525": [
+   {
+    "title": "NVIDIA (NVDA) Soars 25% on Q1 Earnings Beat, Strong Guidance",
+    "score": 0.9193225018680096
+   },
+   {
+    "title": "Raymond James Maintains NVIDIA (NVDA) Strong Buy Recommendation",
+    "score": 0.9337402619421482
+   },
+   {
+    "title": "Unusual Call Option Trade in NVIDIA (NVDA) Worth $5,705.48K",
+    "score": 0.03373079001903534
+   },
+   {
+    "title": "GLOBAL MARKETS-Asian stocks slide to two-month low on debt ceiling jitters",
+    "score": -0.9588781427592039
+   },
+   {
+    "title": "INDIA STOCKS-Indian shares set to open lower despite improved global cues",
+    "score": -0.957921945489943
+   }
+  ]
+ },
+ "tldr": {
+  "n_events": 29,
+  "n_majority_semis": 25,
+  "mpwr_ar_0525": 0.1476592587119213,
+  "mpwr_rank_0524_0526": 3,
+  "mpwr_edge": {
+   "tested": true,
+   "effect": 0.03147942103731547,
+   "z": 5.318199352972281,
+   "q": 0.00010124417686866648,
+   "significant": true,
+   "n_events": 20
+  },
+  "mpwr_has_relation": false,
+  "mpwr_comention": 15,
+  "mpwr_name": "Monolithic Power Systems",
+  "vrt_ar_0525": 0.11755814686575414,
+  "vrt_rank_0524_0526": 5,
+  "vrt_edge": {
+   "tested": true,
+   "effect": 0.020280626475055394,
+   "z": 2.9211872456686034,
+   "q": 0.0997917638102939,
+   "significant": false,
+   "n_events": 23
+  },
+  "vrt_comention": 12,
+  "vrt_has_relation": false,
+  "vrt_name": "Vertiv",
+  "vrt_sector": "Industrials",
+  "mrvl_ar_0525": 0.05988420623209931,
+  "mrvl_ar_0526": 0.259928036593064,
+  "nvda_ar_0525": 0.20481211451598744,
+  "n_priced": 147,
+  "suppliers": {
+   "follow_day0": {
+    "mean": 0.8620689655172413,
+    "lo": 0.7758620689655172,
+    "hi": 0.9482758620689655
+   },
+   "follow_day01": {
+    "mean": 0.7931034482758621,
+    "lo": 0.6896551724137931,
+    "hi": 0.8793103448275862
+   },
+   "signed_day0": {
+    "mean": 0.014799388482520636,
+    "lo": 0.010874001115498607,
+    "hi": 0.01927234870282138
+   },
+   "signed_day01": {
+    "mean": 0.01606068563125554,
+    "lo": 0.009707028727827647,
+    "hi": 0.02310369958489564
+   }
+  },
+  "customers": {
+   "follow_day0": {
+    "mean": 0.4827586206896552,
+    "lo": 0.39999999999999997,
+    "hi": 0.5655172413793104
+   },
+   "follow_day01": {
+    "mean": 0.5379310344827587,
+    "lo": 0.4482758620689656,
+    "hi": 0.6275862068965515
+   },
+   "signed_day0": {
+    "mean": 0.0003612752188981515,
+    "lo": -0.0028583716603003823,
+    "hi": 0.003928755066537092
+   },
+   "signed_day01": {
+    "mean": 0.0004733672423422905,
+    "lo": -0.003825448650546764,
+    "hi": 0.004580829786498251
+   }
+  },
+  "suppliers_minus_customers": {
+   "follow_day0": {
+    "mean": 0.3793103448275862,
+    "lo": 0.24827586206896554,
+    "hi": 0.5103448275862068
+   },
+   "follow_day01": {
+    "mean": 0.2551724137931034,
+    "lo": 0.13103448275862067,
+    "hi": 0.37931034482758613
+   },
+   "signed_day0": {
+    "mean": 0.014438113263622486,
+    "lo": 0.008921894588217313,
+    "hi": 0.019254233374350654
+   },
+   "signed_day01": {
+    "mean": 0.015587318388913252,
+    "lo": 0.007963510982800352,
+    "hi": 0.02311167097658839
+   }
+  },
+  "fb_right": 25,
+  "fb_spearman": 0.09605911330049259
+ },
+ "ego": {
+  "window": [
+   "2023-05-24",
+   "2023-05-26"
+  ],
+  "nodes": [
+   {
+    "id": "NVDA",
+    "name": "Nvidia",
+    "sub_industry": "Semiconductors",
+    "car": 0.2158201255961263,
+    "ring": -1,
+    "highlight": true
+   },
+   {
+    "id": "ADBE",
+    "name": "Adobe Inc.",
+    "sub_industry": "Application Software",
+    "car": 0.0920961660952191,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "INTC",
+    "name": "Intel",
+    "sub_industry": "Semiconductors",
+    "car": -0.0399175217316574,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "MSFT",
+    "name": "Microsoft",
+    "sub_industry": "Systems Software",
+    "car": 0.03193026831061464,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "AMD",
+    "name": "Advanced Micro Devices",
+    "sub_industry": "Semiconductors",
+    "car": 0.13869734872029404,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "CDNS",
+    "name": "Cadence Design Systems",
+    "sub_industry": "Application Software",
+    "car": 0.08159737072026464,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "DELL",
+    "name": "Dell Technologies",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": 0.023064439140187975,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "NOW",
+    "name": "ServiceNow",
+    "sub_industry": "Systems Software",
+    "car": 0.04948211709801244,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "ORCL",
+    "name": "Oracle Corporation",
+    "sub_industry": "Application Software",
+    "car": 0.03221316004620435,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "SMCI",
+    "name": "Supermicro",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": null,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "ACN",
+    "name": "Accenture",
+    "sub_industry": "IT Consulting & Other Services",
+    "car": 0.029919321415608387,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "ADI",
+    "name": "Analog Devices",
+    "sub_industry": "Semiconductors",
+    "car": -0.0850095443016654,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "AMAT",
+    "name": "Applied Materials",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "car": 0.06896020556502248,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "FLEX",
+    "name": "Flex Ltd.",
+    "sub_industry": "Electronic Manufacturing Services",
+    "car": 0.030618640678274033,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "HBAN",
+    "name": "Huntington Bancshares",
+    "sub_industry": "Regional Banks",
+    "car": -0.02343425928741593,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "HPE",
+    "name": "Hewlett Packard Enterprise",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": 0.04214128805088003,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "HPQ",
+    "name": "HP Inc.",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": 0.0014419784417301143,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "LHX",
+    "name": "L3Harris",
+    "sub_industry": "Aerospace & Defense",
+    "car": -0.05511868959556042,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "MPWR",
+    "name": "Monolithic Power Systems",
+    "sub_industry": "Semiconductors",
+    "car": 0.18408664084214,
+    "ring": 0,
+    "highlight": true
+   },
+   {
+    "id": "MRVL",
+    "name": "Marvell Technology",
+    "sub_industry": "Semiconductors",
+    "car": 0.3183328139691435,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "MU",
+    "name": "Micron Technology",
+    "sub_industry": "Semiconductors",
+    "car": 0.09082839695260604,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "NTAP",
+    "name": "NetApp",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": 0.026979275856040996,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "PCAR",
+    "name": "Paccar",
+    "sub_industry": "Construction Machinery & Heavy Transportation Equipment",
+    "car": -0.023044725457770802,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "QCOM",
+    "name": "Qualcomm",
+    "sub_industry": "Semiconductors",
+    "car": 0.041021844177408624,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "ROL",
+    "name": "Rollins, Inc.",
+    "sub_industry": "Environmental & Facilities Services",
+    "car": -0.03536792416930012,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "TER",
+    "name": "Teradyne",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "car": 0.05946474647093149,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "USB",
+    "name": "U.S. Bancorp",
+    "sub_industry": "Diversified Banks",
+    "car": -0.037692268289474466,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "AAPL",
+    "name": "Apple Inc.",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "car": -0.00017722230200245027,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "ANET",
+    "name": "Arista Networks",
+    "sub_industry": "Communications Equipment",
+    "car": 0.17037705450911655,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "AVGO",
+    "name": "Broadcom",
+    "sub_industry": "Semiconductors",
+    "car": 0.14630856604597575,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "CRM",
+    "name": "Salesforce",
+    "sub_industry": "Application Software",
+    "car": 0.01922014010746676,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "CRWD",
+    "name": "CrowdStrike",
+    "sub_industry": "Systems Software",
+    "car": 0.046128742703554174,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "CSCO",
+    "name": "Cisco",
+    "sub_industry": "Communications Equipment",
+    "car": null,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "IBM",
+    "name": "IBM",
+    "sub_industry": "IT Consulting & Other Services",
+    "car": -0.016960291304065393,
+    "ring": 1,
+    "highlight": false
+   },
+   {
+    "id": "KLAC",
+    "name": "KLA Corporation",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "car": 0.08379457888048326,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "LDOS",
+    "name": "Leidos",
+    "sub_industry": "Diversified Support Services",
+    "car": -0.0321508508401056,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "LMT",
+    "name": "Lockheed Martin",
+    "sub_industry": "Aerospace & Defense",
+    "car": -0.03176191858529442,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "LRCX",
+    "name": "Lam Research",
+    "sub_industry": "Semiconductor Materials & Equipment",
+    "car": 0.06871339839764358,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "ON",
+    "name": "ON Semiconductor",
+    "sub_industry": "Semiconductors",
+    "car": 0.025763558184353393,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "PANW",
+    "name": "Palo Alto Networks",
+    "sub_industry": "Systems Software",
+    "car": 0.08703124691542465,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "PKG",
+    "name": "Packaging Corporation of America",
+    "sub_industry": "Paper & Plastic Packaging Products & Materials",
+    "car": -0.028206799717054303,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "ROP",
+    "name": "Roper Technologies",
+    "sub_industry": "Electronic Equipment & Instruments",
+    "car": -0.02252872291812035,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "RSG",
+    "name": "Republic Services",
+    "sub_industry": "Environmental & Facilities Services",
+    "car": -0.03390150674832792,
+    "ring": 0,
+    "highlight": false
+   },
+   {
+    "id": "TXN",
+    "name": "Texas Instruments",
+    "sub_industry": "Semiconductors",
+    "car": 0.015378351185312061,
+    "ring": 2,
+    "highlight": false
+   },
+   {
+    "id": "VRT",
+    "name": "Vertiv",
+    "sub_industry": "Electrical Components & Equipment",
+    "car": 0.16961134544923517,
+    "ring": 2,
+    "highlight": true
+   },
+   {
+    "id": "WFC",
+    "name": "Wells Fargo",
+    "sub_industry": "Diversified Banks",
+    "car": -0.021998899588224312,
+    "ring": 2,
+    "highlight": false
+   }
+  ],
+  "edges": [
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "ADBE",
+    "effect": 0.014030855881202987,
+    "z": 3.5037740489062172
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "ADBE",
+    "n": 3
+   },
+   {
+    "type": "supplier",
+    "source": "ADBE",
+    "target": "NVDA",
+    "n": 1
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "ADBE",
+    "n": 2
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "ADBE",
+    "n": 147
+   },
+   {
+    "type": "competitor",
+    "source": "NVDA",
+    "target": "INTC",
+    "n": 25
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "INTC",
+    "n": 3
+   },
+   {
+    "type": "supplier",
+    "source": "INTC",
+    "target": "NVDA",
+    "n": 11
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "INTC",
+    "n": 872
+   },
+   {
+    "type": "competitor",
+    "source": "NVDA",
+    "target": "MSFT",
+    "n": 3
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "MSFT",
+    "n": 10
+   },
+   {
+    "type": "supplier",
+    "source": "MSFT",
+    "target": "NVDA",
+    "n": 1
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "MSFT",
+    "n": 29
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "MSFT",
+    "n": 1349
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "AMD",
+    "effect": 0.025321765642360754,
+    "z": 4.114303636329955
+   },
+   {
+    "type": "competitor",
+    "source": "NVDA",
+    "target": "AMD",
+    "n": 59
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "AMD",
+    "n": 1407
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "CDNS",
+    "n": 3
+   },
+   {
+    "type": "supplier",
+    "source": "CDNS",
+    "target": "NVDA",
+    "n": 8
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "DELL",
+    "n": 12
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "DELL",
+    "n": 3
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "DELL",
+    "n": 96
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NOW",
+    "target": "NVDA",
+    "effect": 0.02599080896526012,
+    "z": 3.2957196554339383
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "NOW",
+    "n": 7
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "ORCL",
+    "n": 12
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "ORCL",
+    "n": 8
+   },
+   {
+    "type": "supplier",
+    "source": "ORCL",
+    "target": "NVDA",
+    "n": 3
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "ORCL",
+    "n": 105
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "SMCI",
+    "n": 4
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "SMCI",
+    "n": 4
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "SMCI",
+    "n": 60
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "ACN",
+    "n": 3
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "ADI",
+    "effect": 0.010950459267728477,
+    "z": 3.7971565233550653
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "AMAT",
+    "effect": 0.02362419967327559,
+    "z": 4.602241956209601
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "AMAT",
+    "n": 106
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "FLEX",
+    "n": 1
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "HBAN",
+    "effect": -0.014371901380756889,
+    "z": -3.5251443327225855
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "HPE",
+    "n": 1
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "HPE",
+    "n": 62
+   },
+   {
+    "type": "supplier",
+    "source": "NVDA",
+    "target": "HPQ",
+    "n": 1
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "LHX",
+    "effect": -0.015557294991580031,
+    "z": -3.3660395598826347
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "MPWR",
+    "effect": 0.03147942103731547,
+    "z": 5.318199352972281
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "MPWR",
+    "n": 15
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "MRVL",
+    "effect": 0.028685971511293134,
+    "z": 4.845128598468929
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "MRVL",
+    "n": 142
+   },
+   {
+    "type": "supplier",
+    "source": "MU",
+    "target": "NVDA",
+    "n": 10
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "MU",
+    "n": 254
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "NTAP",
+    "n": 1
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "PCAR",
+    "effect": -0.013580522990659864,
+    "z": -3.9487427425026036
+   },
+   {
+    "type": "competitor",
+    "source": "NVDA",
+    "target": "QCOM",
+    "n": 2
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "QCOM",
+    "n": 356
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "ROL",
+    "effect": -0.015778370929035498,
+    "z": -3.6953559495848713
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "TER",
+    "effect": 0.018886384475054776,
+    "z": 3.6844972217667515
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "USB",
+    "effect": -0.014537167653818765,
+    "z": -3.6926890618402255
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "AAPL",
+    "n": 1035
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "ANET",
+    "n": 108
+   },
+   {
+    "type": "competitor",
+    "source": "NVDA",
+    "target": "AVGO",
+    "n": 2
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "CRM",
+    "n": 176
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "CRWD",
+    "n": 102
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "CSCO",
+    "n": 1
+   },
+   {
+    "type": "partner",
+    "source": "NVDA",
+    "target": "IBM",
+    "n": 2
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "KLAC",
+    "effect": 0.022040815156209786,
+    "z": 3.99520991619847
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "LDOS",
+    "effect": -0.019067846167956863,
+    "z": -4.3049713530612
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "LMT",
+    "effect": -0.026468043299637332,
+    "z": -5.16250024135481
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "LRCX",
+    "effect": 0.02654399129969016,
+    "z": 4.308999921776152
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "ON",
+    "n": 67
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "PANW",
+    "n": 142
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "PKG",
+    "effect": -0.013404926594103724,
+    "z": -3.4693192161440054
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "ROP",
+    "effect": -0.011216817980518292,
+    "z": -3.3146657977773075
+   },
+   {
+    "type": "reaction",
+    "mode": "shock",
+    "source": "NVDA",
+    "target": "RSG",
+    "effect": -0.012964560595775769,
+    "z": -3.493444596020419
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "TXN",
+    "n": 90
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "VRT",
+    "n": 12
+   },
+   {
+    "type": "comention",
+    "source": "NVDA",
+    "target": "WFC",
+    "n": 65
+   }
+  ]
+ },
+ "movers": [
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.3183328139691435
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "sub_industry": "Semiconductors",
+   "car": 0.18408664084214
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "sub_industry": "Communications Equipment",
+   "car": 0.17037705450911655
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv",
+   "sub_industry": "Electrical Components & Equipment",
+   "car": 0.16961134544923517
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sub_industry": "Semiconductors",
+   "car": 0.14630856604597575
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "sub_industry": "Semiconductors",
+   "car": 0.13869734872029404
+  },
+  {
+   "ticker": "COHR",
+   "name": "Coherent Corp.",
+   "sub_industry": "Electronic Components",
+   "car": 0.12362062772559491
+  },
+  {
+   "ticker": "LITE",
+   "name": "Lumentum",
+   "sub_industry": "Communications Equipment",
+   "car": 0.10820104653611563
+  },
+  {
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sub_industry": "Application Software",
+   "car": 0.0920961660952191
+  },
+  {
+   "ticker": "WDAY",
+   "name": "Workday, Inc.",
+   "sub_industry": "Application Software",
+   "car": 0.09110192775573367
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sub_industry": "Semiconductors",
+   "car": 0.09082839695260604
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "sub_industry": "Systems Software",
+   "car": 0.08703124691542465
+  }
+ ],
+ "omicron": {
+  "day": "2021-11-26",
+  "market_mean_return": -0.024518512027084438,
+  "nodes": [
+   {
+    "id": "BA",
+    "name": "Boeing",
+    "ar": -0.030776954223571636,
+    "rank": 143,
+    "no_prices": false
+   },
+   {
+    "id": "DAL",
+    "name": "Delta Air Lines",
+    "ar": -0.06225596310358928,
+    "rank": 147,
+    "no_prices": false
+   },
+   {
+    "id": "LUV",
+    "name": "Southwest Airlines",
+    "ar": -0.01933770000150626,
+    "rank": 134,
+    "no_prices": false
+   },
+   {
+    "id": "GE",
+    "name": "GE Aerospace",
+    "ar": -0.019067748389464796,
+    "rank": 133,
+    "no_prices": false
+   },
+   {
+    "id": "UAL",
+    "name": "United Airlines Holdings",
+    "ar": null,
+    "rank": null,
+    "no_prices": true
+   },
+   {
+    "id": "RTX",
+    "name": "RTX Corporation",
+    "ar": null,
+    "rank": null,
+    "no_prices": true
+   }
+  ],
+  "edges": [
+   {
+    "type": "supplier_of",
+    "source": "BA",
+    "target": "DAL",
+    "detail": "8 sentences"
+   },
+   {
+    "type": "partner",
+    "source": "BA",
+    "target": "GE",
+    "detail": "1 sentences"
+   },
+   {
+    "type": "supplier_of",
+    "source": "BA",
+    "target": "LUV",
+    "detail": "20 sentences"
+   },
+   {
+    "type": "competitor",
+    "source": "BA",
+    "target": "RTX",
+    "detail": "1 sentences"
+   },
+   {
+    "type": "supplier_of",
+    "source": "BA",
+    "target": "UAL",
+    "detail": "37 sentences"
+   },
+   {
+    "type": "competitor",
+    "source": "DAL",
+    "target": "UAL",
+    "detail": "7 sentences"
+   },
+   {
+    "type": "supplier_of",
+    "source": "GE",
+    "target": "BA",
+    "detail": "20 sentences"
+   },
+   {
+    "type": "competitor",
+    "source": "GE",
+    "target": "RTX",
+    "detail": "2 sentences"
+   },
+   {
+    "type": "supplier_of",
+    "source": "RTX",
+    "target": "BA",
+    "detail": "12 sentences"
+   },
+   {
+    "type": "comention",
+    "source": "BA",
+    "target": "DAL",
+    "detail": "5 shared articles"
+   },
+   {
+    "type": "comention",
+    "source": "BA",
+    "target": "GE",
+    "detail": "77 shared articles"
+   },
+   {
+    "type": "comention",
+    "source": "BA",
+    "target": "UAL",
+    "detail": "16 shared articles"
+   },
+   {
+    "type": "comention",
+    "source": "DAL",
+    "target": "GE",
+    "detail": "9 shared articles"
+   },
+   {
+    "type": "comention",
+    "source": "DAL",
+    "target": "UAL",
+    "detail": "312 shared articles"
+   },
+   {
+    "type": "comention",
+    "source": "GE",
+    "target": "UAL",
+    "detail": "10 shared articles"
+   }
+  ],
+  "gainers": [
+   {
+    "ticker": "TWLO",
+    "sub_industry": "Systems Software",
+    "ar": 0.04697982585246673,
+    "name": "Twilio"
+   },
+   {
+    "ticker": "OKTA",
+    "sub_industry": "Application Software",
+    "ar": 0.03888813767703957,
+    "name": "Okta, Inc."
+   },
+   {
+    "ticker": "PKG",
+    "sub_industry": "Paper & Plastic Packaging Products & Materials",
+    "ar": 0.0357393670923658,
+    "name": "Packaging Corporation of America"
+   },
+   {
+    "ticker": "NEM",
+    "sub_industry": "Gold",
+    "ar": 0.03326135775864358,
+    "name": "Newmont"
+   },
+   {
+    "ticker": "CRWD",
+    "sub_industry": "Systems Software",
+    "ar": 0.03289472575284868,
+    "name": "CrowdStrike"
+   },
+   {
+    "ticker": "DDOG",
+    "sub_industry": "Application Software",
+    "ar": 0.02985745203142453,
+    "name": "Datadog"
+   },
+   {
+    "ticker": "NOW",
+    "sub_industry": "Systems Software",
+    "ar": 0.02519363587325251,
+    "name": "ServiceNow"
+   },
+   {
+    "ticker": "WDAY",
+    "sub_industry": "Application Software",
+    "ar": 0.023635765820159797,
+    "name": "Workday, Inc."
+   },
+   {
+    "ticker": "LMT",
+    "sub_industry": "Aerospace & Defense",
+    "ar": 0.022318014097098875,
+    "name": "Lockheed Martin"
+   },
+   {
+    "ticker": "LII",
+    "sub_industry": "Building Products",
+    "ar": 0.021082579675631756,
+    "name": "Lennox International"
+   }
+  ],
+  "n_reaction_edges": 0,
+  "n_labelled_pairs": 7,
+  "n_priced": 147
+ },
+ "n_random": 1000,
+ "n_boot": 2000
+}

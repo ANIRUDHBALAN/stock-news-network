@@ -1,0 +1,9 @@
+{
+  "model_vs_lexicon_agreement": 0.67,
+  "chance_agreement": 0.512,
+  "model_label_counts_in_sample": {
+    "neutral": 60,
+    "positive": 28,
+    "negative": 12
+  }
+}

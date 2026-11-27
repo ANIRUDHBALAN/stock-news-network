@@ -1,0 +1,75 @@
+{
+  "sentiment_method": "FinBERT (ProsusAI/finbert)",
+  "class_shares": {
+    "neutral": 0.6226186876322951,
+    "positive": 0.22206542799224988,
+    "negative": 0.155315884375455
+  },
+  "n_headlines": 133649,
+  "n_unique_headlines": 89289,
+  "n_company_days": 32202,
+  "events": {
+    "shock": {
+      "n_events": 2089,
+      "n_pos_events": 1070,
+      "n_neg_events": 1019,
+      "events_per_company_median": 15.0,
+      "n_companies_with_events": 130,
+      "event_types": {
+        "other": 1021,
+        "earnings": 846,
+        "merger": 110,
+        "guidance": 53,
+        "contract_order": 17,
+        "product_launch": 16,
+        "policy": 14,
+        "legal": 12
+      }
+    },
+    "sentiment": {
+      "n_events": 5542,
+      "n_pos_events": 3715,
+      "n_neg_events": 1827,
+      "events_per_company_median": 42.0,
+      "n_companies_with_events": 137,
+      "event_types": {
+        "other": 3710,
+        "earnings": 1356,
+        "merger": 154,
+        "contract_order": 137,
+        "guidance": 77,
+        "legal": 50,
+        "product_launch": 39,
+        "policy": 19
+      }
+    },
+    "agreement": {
+      "shock_days_with_finbert_opinion": 1253,
+      "finbert_sign_matches_return": 0.7118914604948124,
+      "events_in_both_modes": 391,
+      "sign_agreement_in_both": 0.7340153452685422
+    }
+  },
+  "type_stats": {
+    "by_rule": 39731,
+    "by_tfidf": 10115,
+    "other": 83803
+  },
+  "n_candidates": 2262,
+  "llm": {
+    "status": "not run: relations read from relations_new_updated.csv (hand-labelled)",
+    "candidates_used": 2262,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "usd": 0.0
+  },
+  "llm_model": "claude-opus-5-5",
+  "n_relations": 1307,
+  "relation_counts": {
+    "none": 1971,
+    "supplier_of": 756,
+    "competitor": 304,
+    "partner": 247
+  }
+}

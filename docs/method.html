@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-default-mode="shock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Data &amp; Method · News Ripples</title>
+<meta name="description" content="When one company has news, which other stocks move too? S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" data-page="index.html">Overview</a>
+      <a href="method.html" data-page="method.html" aria-current="page">Data &amp; Method</a>
+      <a href="network.html" data-page="network.html">Network</a>
+      <a href="text-sectors.html" data-page="text-sectors.html">Text &amp; Sectors</a>
+      <a href="prediction.html" data-page="prediction.html">Prediction</a>
+      <a href="cases.html" data-page="cases.html">Nvidia: a ripple story</a>
+      <a href="about.html" data-page="about.html">About</a>
+      
+    </nav>
+    <div class="modeswitch">Events
+      <span class="seg" id="mode-seg" role="group" aria-label="Which news events to use">
+        <button type="button" data-v="shock" aria-pressed="false" title="The stock itself jumped or fell sharply on a news day">Shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="The headlines were clearly positive or negative">Sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+
+
+<section class="pagehead"><h1>Data and method</h1><p>Where the data comes from, and how we decide whether a link between two companies is real.</p></section>
+
+<h2>Data</h2>
+<ul class="points">
+  <li><b>133,649 news headlines</b> from Nasdaq.com (the FNSPID dataset), 2021 to 2023.</li>
+  <li><b>Companies: 183 selected, 147 with 2021–2023 prices.</b> S&amp;P 500 companies in technology, industrials and materials, plus the large banks.</li>
+  <li>We only use headlines that <b>mention the company by name</b>.</li>
+</ul>
+
+<div class="card wide" data-explorable="coverage">
+  <div class="controls"><span class="ctl">show
+  <span class="seg" data-key="view" role="group" aria-label="show"><button type="button" data-v="all" class="on" aria-pressed="true">all</button><button type="button" data-v="sector" aria-pressed="false">by sector</button></span>
+</span></div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Headlines per month</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Companies with the most headlines</h3><ol class="names"></ol></div>
+  </div>
+  <div class="readout"><div class="tile"><div class="label">Headlines</div><div class="value" data-r="headlines">–</div></div><div class="tile"><div class="label">Companies: selected / with 2021–23 prices</div><div class="value" data-r="companies">–</div></div><div class="tile"><div class="label">News events</div><div class="value" data-r="events">–</div></div><div class="tile"><div class="label">With article text</div><div class="value" data-r="text">–</div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each bar is one month of headlines. Choose <b>by sector</b> to split the bars by industry. Hover over a bar to see the count.</dd>
+  
+  <dt>What it means</dt><dd>Headlines per year: 2021: 21,634, 2022: 43,761, 2023: 68,254.
+  Coverage grows over time, so later years have more weight in the results.</dd>
+</dl>
+<details><summary>Gaps in the data</summary>
+<p>The dataset has no headlines for 35 of the companies (AMCR, AXON, BAC, BALL, CDW, CSCO, EXPD, FCX, FRC, GD, HII, HON, HWM, IEX, IFF, INTU, IP, IR, IT, ITW, J, JBHT, JBL, JCI, JPM, KEYS, MAS, MCHP, NXPI, PACW, PPG, PTC, RTX, SNPS, TEL).
+ Stock prices are missing for P, FDXF, FERG, GEV, HONA, PLTR, Q, SNDK, STX, SW, STLD, TDY, TXT, TDG, VLTO, WM, SIVB.
+ 99.8% of the headlines have a date but no time, so for each news item we look at two days: the news day and the day after.</p>
+</details>
+
+<h2>Two definitions of a news event</h2>
+<table>
+  <tr><th></th><th>Shock</th><th>Sentiment</th></tr>
+  <tr><td>A company-day counts as an event when</td><td>the stock rose or fell sharply (more than 2.0 times its normal daily move) and a headline names the company</td><td>the headlines that day were clearly positive or negative, according to the FinBERT language model</td></tr>
+  <tr><td>Number of events</td><td>2,089</td><td>5,542</td></tr>
+</table>
+<p class="small">Shock events also include days when a whole industry moved together. Shock results therefore show which stocks move together, which is not always the same as news spreading.</p>
+
+<h2>How we test a link</h2>
+<ol class="steps">
+  <li><b>Remove market-wide moves.</b> Each day, we subtract the average move of all companies, so that only company-specific moves remain.</li>
+  <li><b>Measure the reaction.</b> For each pair of companies X and Y, we measure how much Y moves in the same direction as X's news, on the news day and the day after.</li>
+  <li><b>Compare with chance.</b> We repeat the measurement on 1000 sets of random days without news. A link is kept only if it is clearly stronger than on random days, after correcting for the large number of pairs tested.</li>
+</ol>
+<p class="small by-mode" data-mode="shock"><b>Check:</b> when we run the same test on fake news days (the real dates shifted by several months),
+it finds 0 links, compared with 353 on the real days.</p><p class="small by-mode" data-mode="sentiment"><b>Check:</b> when we run the same test on fake news days (the real dates shifted by several months),
+it finds 0 links, compared with 18 on the real days.</p>
+
+<h2>How reliable is the sentiment model?</h2>
+<div class="card" data-explorable="sentcheck">
+  <div class="panels one"><div class="panel"><h3 class="ph">Agreement checks</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Blue bars show how often FinBERT agrees with another source. Grey bars show the agreement we would expect by chance.</dd>
+  
+  <dt>What it means</dt><dd>On days with a large price move, FinBERT's positive or negative label matches the direction of the move 71.2% of the time, compared with 50% by chance.
+  The check against hand-labelled headlines will be added once the labels are complete.</dd>
+</dl>
+
+<nav class="pager" aria-label="Previous and next page">
+  <span><a href="index.html" data-page="index.html">← Overview</a></span>
+  <span><a href="network.html" data-page="network.html">Network →</a></span>
+</nav>
+<footer>DTU 02805 Social Graphs final project · every number comes from results/results.json · not investment advice</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

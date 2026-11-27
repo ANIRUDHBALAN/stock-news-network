@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>News Ripples</h1>
+<p class="sub">When one company gets news, which other stocks move with it?</p>
+<p>A government announces a bigger railway budget. Railway operators' shares rise, as you would expect.
+But the steel supplier's shares rise too: the news reached it through a supply link that no sector label shows.
+We map these links for US companies ({{ r.data.companies_label }}), using three years of financial news and stock prices.</p>
+<p class="question">When company X gets positive or negative news, which other companies reliably move with it?
+Can the news text itself reveal those links, beyond what sector labels or price correlation already tell us?</p>
+<p class="how">This builds on Cohen &amp; Frazzini (2008), who found that customer news predicts supplier returns
+when the links come from 10-K filings. We try to find the links from news instead.</p>
+
+<h2>The finding in one sentence</h2>
+{% for m in modes %}{% set P = r.modes[m].pooled.real %}{% set sub = P["same sub-industry minus different sector"] %}
+{% set tw = P["text minus not text, within same sub-industry"] %}{% set ta = P["text minus not text, within different sectors"] %}
+{% set ns = namespace(day1=false) %}{% for k, v in r.modes[m].q4.methods.items() %}{% if v.hit_rate_day1.lo is not none and v.hit_rate_day1.lo > 0.5 %}{% set ns.day1 = true %}{% endif %}{% endfor %}
+<p class="finding by-mode" data-mode="{{ m }}">
+{% if sub.lo > 0 %}News ripples mostly follow the official sector map: close peers move {{ pp(sub.mean) }} more in the news direction than companies in other sectors{% else %}We find no clear ripple along sector lines{% endif %};
+{% if tw.lo > 0 and ta.lo <= 0 %}the news text adds information only inside a sub-industry{% elif ta.lo > 0 %}the news text also reveals links across sectors{% else %}the news text adds nothing we can detect{% endif %};
+and {% if ns.day1 %}some method predicts next-day moves better than chance{% else %}no method predicts next-day moves better than a coin flip{% endif %}.
+<span class="muted" style="font-weight:400;font-size:15px">({{ r.mode_labels[m] | lower }})</span></p>
+{% endfor %}
+
+{% for m in modes %}{% set P = r.modes[m].pooled.real %}{% set q4 = r.modes[m].q4.methods %}
+<div class="stats by-mode" data-mode="{{ m }}">
+  <div class="stat"><div class="label">Links found, 2021-2022</div><div class="value">{{ r.modes[m].q1.n_edges }}</div>
+    <div class="note">fake event days: {{ r.modes[m].q1.placebo_edges }}</div></div>
+  <div class="stat"><div class="label">Close peers vs other sectors</div><div class="value">{{ pp(P["same sub-industry minus different sector"].mean) }}</div>
+    <div class="note">{{ ppci(P["same sub-industry minus different sector"]) }}</div></div>
+  <div class="stat"><div class="label">Text-linked, same sub-industry</div><div class="value">{{ pp(P["text minus not text, within same sub-industry"].mean) }}</div>
+    <div class="note">{{ ppci(P["text minus not text, within same sub-industry"]) }}</div></div>
+  <div class="stat"><div class="label">Whole sub-industry, 2023 hit rate</div><div class="value">{{ pct(q4.same_sub_industry.hit_rate.mean) }}</div>
+    <div class="note">next day only: {{ pct(q4.same_sub_industry.hit_rate_day1.mean) }} · random: {{ pct(q4.random.hit_rate.mean) }}</div></div>
+</div>
+{% endfor %}
+<p class="how">Use the <b>events</b> switch at the top to change the definition of a news event: <b>shock</b> (a big own price move on a day with news)
+or <b>sentiment</b> (strongly positive or negative headlines). Every chart and takeaway follows it.</p>
+
+<h2>The idea in one picture</h2>
+<svg viewBox="0 0 720 220" width="100%" role="img" aria-labelledby="idea-title">
+  <title id="idea-title">News about company X ripples to a supplier in another sector and a peer in the same sector</title>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="var(--text-secondary)"/></marker></defs>
+  <rect x="10" y="80" width="140" height="56" rx="8" fill="var(--series-1-wash)" stroke="var(--series-1)"/>
+  <text x="80" y="104" text-anchor="middle" font-size="15" fill="var(--text-primary)" font-weight="600">News</text>
+  <text x="80" y="124" text-anchor="middle" font-size="13" fill="var(--text-secondary)">"X wins big order"</text>
+  <line x1="150" y1="108" x2="268" y2="108" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr)"/>
+  <circle cx="310" cy="108" r="40" fill="var(--series-1)"/>
+  <text x="310" y="114" text-anchor="middle" font-size="18" fill="var(--surface-1)" font-weight="700">X</text>
+  <text x="310" y="172" text-anchor="middle" font-size="13" fill="var(--text-secondary)">day 0: X moves</text>
+  <circle cx="310" cy="108" r="58" fill="none" stroke="var(--series-1)" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="310" cy="108" r="76" fill="none" stroke="var(--series-1)" stroke-opacity="0.18" stroke-width="2"/>
+  <line x1="352" y1="92" x2="520" y2="50" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="352" y1="124" x2="520" y2="168" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="524" y="24" width="180" height="52" rx="8" fill="var(--surface-1)" stroke="var(--cat-2)"/>
+  <text x="614" y="46" text-anchor="middle" font-size="15" fill="var(--text-primary)" font-weight="600">Supplier (other sector)</text>
+  <text x="614" y="66" text-anchor="middle" font-size="13" fill="var(--text-secondary)">hidden link</text>
+  <rect x="524" y="142" width="180" height="52" rx="8" fill="var(--surface-1)" stroke="var(--series-2)"/>
+  <text x="614" y="164" text-anchor="middle" font-size="15" fill="var(--text-primary)" font-weight="600">Peer (same sector)</text>
+  <text x="614" y="184" text-anchor="middle" font-size="13" fill="var(--text-secondary)">obvious link</text>
+  <text x="430" y="112" text-anchor="middle" font-size="13" fill="var(--text-secondary)">days 0-1</text>
+</svg>
+<p>An arrow X → Y in our <b>reaction network</b> means: on days when X has news, Y's stock makes an
+abnormal move in a consistent direction, more than it does on random days. A separate <b>text network</b> links
+companies that the news itself connects.</p>
+
+<h2>Explore</h2>
+<div class="tabcards">
+  <a class="tabcard" href="method.html" data-page="method.html"><div class="t">Data &amp; Method →</div><div class="d">{{ "{:,}".format(r.data.n_news_rows) }} headlines, two ways to define a news event, the random-day null and the placebo.</div></a>
+  <a class="tabcard" href="network.html" data-page="network.html"><div class="t">The Network →</div><div class="d">Q1. Who moves with whom? Explore the reaction network and its degree distribution.</div></a>
+  <a class="tabcard" href="text-sectors.html" data-page="text-sectors.html"><div class="t">Text &amp; Sectors →</div><div class="d">Q2 and Q3. Does the news text reveal the links, and are they hidden or obvious?</div></a>
+  <a class="tabcard" href="prediction.html" data-page="prediction.html"><div class="t">Prediction →</div><div class="d">Q4. Can links learned on 2021-2022 predict who moves in 2023?</div></a>
+  <a class="tabcard" href="cases.html" data-page="cases.html"><div class="t">Case Studies →</div><div class="d">Q5. The SVB collapse and Nvidia's earnings, and which news spreads furthest.</div></a>
+  <a class="tabcard" href="about.html" data-page="about.html"><div class="t">About →</div><div class="d">Limitations, how to reproduce, references.</div></a>
+</div>
+{% endblock %}

@@ -1,0 +1,38 @@
+{
+  "shock": {
+    "reaction_edges": 353,
+    "placebo_edges": 0,
+    "text_overlap": 134,
+    "text_overlap_null_mean": 78.732,
+    "text_overlap_z": 9.41269972296381,
+    "cross_sector_share": 0.45892351274787535,
+    "cross_sector_share_all_pairs": 0.650633376170369,
+    "network_hit_rate": 0.6003865393360619,
+    "best_baseline": "price_correlation",
+    "best_baseline_hit_rate": 0.6556161891768985,
+    "network_beats_best": false,
+    "sub_industry_hit_rate": 0.6216530441457767,
+    "sub_industry_portfolio_hit_rate": 0.6773255813953488,
+    "random_portfolio_hit_rate": 0.5088676671214188,
+    "nvda_spearman": 0.4813646573414439,
+    "svb_spearman": null
+  },
+  "sentiment": {
+    "reaction_edges": 18,
+    "placebo_edges": 0,
+    "text_overlap": 0,
+    "text_overlap_null_mean": 1.618,
+    "text_overlap_z": -1.4234246665591046,
+    "cross_sector_share": 0.6666666666666666,
+    "cross_sector_share_all_pairs": 0.6568416636072796,
+    "network_hit_rate": 0.49936902830358754,
+    "best_baseline": "same_sector_random",
+    "best_baseline_hit_rate": 0.49479053810039725,
+    "network_beats_best": false,
+    "sub_industry_hit_rate": 0.5002729917103453,
+    "sub_industry_portfolio_hit_rate": 0.4959016393442623,
+    "random_portfolio_hit_rate": 0.49186550976138826,
+    "nvda_spearman": 0.2803293069707808,
+    "svb_spearman": -0.14453074824894788
+  }
+}

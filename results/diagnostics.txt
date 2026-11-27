@@ -1,0 +1,789 @@
+
+--- DIAGNOSTICS 2_nlp (2026-11-21 18:59, 0.6 min) ---
+sentiment method: FinBERT (ProsusAI/finbert)
+headlines that name their own company: 45% (only these are used for events)
+[PASS] sentiment class shares within 5%-90%: positive 22%, negative 16%, neutral 62%
+  most positive +0.95: Semtech (SMTC) Strengthens Clientele With LoRa Selection
+  most positive +0.95: TomTom forecasts higher annual sales after Q3 beat
+  most positive +0.94: Juniper (JNPR) Boosts Raizen's Network Competencies in Brazil
+  most positive +0.94: Amazon AWS Strengthens Ties with Salesforce
+  most positive +0.94: NXP Semiconductors (NXPI) Boosts Customer Base With VinFast
+  most negative -0.97: Airbus deliveries fell by a third to 20 jets in January
+  most negative -0.97: Airbus deliveries fell 6% in May amid supply chain pressure
+  most negative -0.97: 5 Reasons 3M Stock Fell 10.5% in February and Is Still Sinking
+  most negative -0.97: Brazil's Carrefour Brasil posts 28% drop in Q4 adjusted net profit
+  most negative -0.97: Russia's MTS posts Q3 net profit drop, ups core earnings guidance
+news types (headlines): rules 39,731, TF-IDF 10,115, other 83,803
+[shock] news events: 2,089 (1,070 positive, 1,019 negative) out of 32,202 company-days with a naming headline; per company median 15, max 48 (INTC)
+[shock] event types: other 1,021, earnings 846, merger 110, guidance 53, contract_order 17, product_launch 16, policy 14, legal 12
+[PASS] [shock] events found: 2,089
+[sentiment] news events: 5,542 (3,715 positive, 1,827 negative) out of 32,202 company-days with a naming headline; per company median 42, max 96 (GE)
+[sentiment] event types: other 3,710, earnings 1,356, merger 154, contract_order 137, guidance 77, legal 50, product_launch 39, policy 19
+[PASS] [sentiment] events found: 5,542
+on 1,253 shock days where FinBERT has an opinion (|score| >= 0.1), its sign matches the return 71% of the time (coin flip: 50%); 391 events are in both modes
+relation candidates: 2,262; LLM results used: 0; status: skipped: no working API key (put ANTHROPIC_API_KEY in .env)
+LLM cost so far: 0 calls, 0 in / 0 out tokens, $0.00 (claude-opus-5-5)
+[WARN] LLM relations found: 0  (co-mention network will be used as fallback)
+FinBERT vs lexicon agreement on the label sample: 67%
+sentiment hand labels not filled in yet: C:\Users\Anirudh Balan\OneDrive\Desktop\workspace\studies\social_graphs\data\label_sentiment.csv
+relation hand labels not filled in yet: C:\Users\Anirudh Balan\OneDrive\Desktop\workspace\studies\social_graphs\data\label_relations.csv
+
+--- DIAGNOSTICS 3_networks (2026-11-21 18:59, 0.3 min) ---
+LLM relation edges: 0; co-mention edges: 1758; text network used for Q2: comention
+[shock] pairs tested: 16,341; p<0.05 before FDR: 2,234; after FDR (q<0.05): 353
+[shock] edge signs: 216 positive (move with), 137 negative (move against)
+    UNP -> NSC   effect +3.10%  z +7.5  n 16
+   AMAT -> KLAC  effect +4.44%  z +7.2  n 15
+    CAT -> WAB   effect +2.54%  z +6.9  n 11
+   AMAT -> LRCX  effect +4.76%  z +6.6  n 15
+      C -> JPM   effect +3.61%  z +6.3  n 9
+    NOC -> LMT   effect +4.52%  z +6.2  n 12
+    WFC -> USB   effect +2.03%  z +6.0  n 18
+    PNC -> FITB  effect +4.22%  z +5.8  n 8
+    NOC -> LDOS  effect +3.49%  z +5.7  n 12
+    WFC -> FITB  effect +2.25%  z +5.7  n 25
+[shock] own reaction on event days: mean sign*CAR +5.85% vs +0.00% on other days
+[PASS] [shock] companies move with their own news: +5.85%
+[shock] placebo pairs with p<0.05 before FDR: 758 of 16,502 (4.6%); real: 2,234 of 16,341 (13.7%); 5% expected by chance
+[PASS] [shock] placebo (fake event days) edges: 0 fake vs 353 real edges  (fake days give (almost) no edges)
+  [shock] known pair NVDA->AMD: effect +2.53%, z +4.1, p 3.88e-05, q 0.0061
+  [shock] known pair AMD->NVDA: effect +1.43%, z +2.3, p 0.0213, q 0.248
+  [shock] known pair AAPL->QCOM: effect +1.53%, z +2.1, p 0.0403, q 0.336
+  [shock] known pair AAPL->AVGO: effect +0.80%, z +1.2, p 0.243, q 0.68
+  [shock] known pair AAPL->SWKS: effect +1.03%, z +1.5, p 0.144, q 0.563
+  [shock] known pair AAPL->TXN: effect +0.46%, z +0.9, p 0.36, q 0.771
+  [shock] known pair AAPL->GLW: effect -0.22%, z -0.4, p 0.687, q 0.912
+  [shock] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [shock] known pairs positive with p<0.05: 3 of 7 tested
+[PASS] [shock] same-sector share of edges above random: 54% of edges vs 35% of all tested pairs
+[sentiment] pairs tested: 19,067; p<0.05 before FDR: 1,444; after FDR (q<0.05): 18
+[sentiment] edge signs: 11 positive (move with), 7 negative (move against)
+    AVY -> GLW   effect -1.99%  z -5.3  n 15
+    PWR -> CFG   effect -2.19%  z -5.3  n 22
+    ROK -> JCI   effect +1.63%  z +5.2  n 23
+    ROP -> GLW   effect +1.83%  z +5.2  n 17
+    URI -> ROL   effect +1.76%  z +4.8  n 32
+    PWR -> KEY   effect -1.88%  z -4.7  n 24
+    DOW -> WFC   effect -3.11%  z -4.7  n 10
+    WAB -> FSLR  effect +3.26%  z +4.6  n 26
+    ROP -> AVY   effect +1.68%  z +4.4  n 17
+   COHR -> FICO  effect +2.96%  z +4.3  n 15
+[sentiment] own reaction on event days: mean sign*CAR +0.46% vs +0.01% on other days
+[PASS] [sentiment] companies move with their own news: +0.46%
+[sentiment] placebo pairs with p<0.05 before FDR: 1,072 of 19,092 (5.6%); real: 1,444 of 19,067 (7.6%); 5% expected by chance
+[PASS] [sentiment] placebo (fake event days) edges: 0 fake vs 18 real edges  (fake days give (almost) no edges)
+  [sentiment] known pair NVDA->AMD: effect +1.89%, z +3.2, p 0.00131, q 0.211
+  [sentiment] known pair AMD->NVDA: effect -0.51%, z -1.1, p 0.293, q 0.908
+  [sentiment] known pair AAPL->AVGO: effect +0.16%, z +0.3, p 0.754, q 0.984
+  [sentiment] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, AAPL->QCOM, AAPL->SWKS, AAPL->TXN, AAPL->GLW, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [sentiment] known pairs positive with p<0.05: 1 of 3 tested
+[WARN] [sentiment] same-sector share of edges above random: 33% of edges vs 34% of all tested pairs
+
+--- DIAGNOSTICS 4_analysis (2026-11-21 19:05, 5.2 min) ---
+========== Shock events (shock) ==========
+Q1: 353 edges among 139 companies (placebo/null run: 0 edges)
+Q1: top influencer PNC, top follower FITB
+Q2 (llm): overlap 0 of 0 text pairs; null mean nan, z = None
+Q2 (comention): overlap 134 of 1758 text pairs; null mean 78.5, z = 9.31
+Q3: NMI(communities, sectors) = 0.36 vs shuffled-label null 0.09 (95th pct 0.12); 12 communities
+Q3: cross-sector share of edges 46% vs 65% of all tested pairs
+pooled same sub-industry                          excess +0.803% [+0.636, +0.960]  placebo -0.035%
+pooled same sector, other sub-industry            excess +0.117% [+0.063, +0.173]  placebo +0.002%
+pooled different sector                           excess -0.154% [-0.184, -0.123]  placebo +0.001%
+pooled linked in news text                        excess +0.181% [+0.123, +0.240]  placebo +0.013%
+pooled not linked in news text                    excess -0.083% [-0.100, -0.066]  placebo -0.003%
+pooled text-linked, different sector              excess -0.193% [-0.266, -0.119]  placebo +0.027%
+pooled text-linked, same sub-industry             excess +0.963% [+0.773, +1.132]  placebo -0.015%
+pooled not text-linked, same sub-industry         excess +0.490% [+0.282, +0.700]  placebo -0.076%
+pooled not text-linked, different sector          excess -0.149% [-0.180, -0.118]  placebo -0.003%
+pooled text minus not text                        excess +0.264% [+0.192, +0.334]  placebo +0.016%
+pooled same sub-industry minus different sector   excess +0.957% [+0.778, +1.127]  placebo -0.036%
+pooled text minus not text, within same sub-industry excess +0.473% [+0.221, +0.700]  placebo +0.061%
+pooled text minus not text, within different sectors excess -0.044% [-0.114, +0.028]  placebo +0.030%
+Q4 network              hit 60.0% [58.1%, 62.1%]  portfolio 64.3% [60.8%, 67.7%]  day-1 49.6%  events 733
+Q4 network_fdr_only     hit 63.3% [60.1%, 66.5%]  portfolio 67.0% [62.7%, 71.3%]  day-1 50.3%  events 512
+Q4 price_correlation    hit 65.6% [63.1%, 67.7%]  portfolio 69.7% [66.4%, 72.9%]  day-1 49.5%  events 733
+Q4 random               hit 49.8% [47.7%, 51.9%]  portfolio 50.9% [47.3%, 54.3%]  day-1 50.1%  events 733
+Q4 same_sector_random   hit 56.5% [54.4%, 58.6%]  portfolio 57.4% [53.9%, 60.7%]  day-1 49.5%  events 733
+Q4 same_sub_industry    hit 62.2% [59.8%, 64.7%]  portfolio 67.7% [64.1%, 71.1%]  day-1 48.5%  events 688
+[PASS] [shock] random baseline hit rate ~50%: 49.8% [47.7%, 51.9%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - price_correlation (hit_rate): -5.5 pts [-7.9, -3.0]
+Q4: network - price_correlation (portfolio_hit_rate): -5.5 pts [-9.3, -1.5]
+Q4: network - price_correlation (hit_rate_day1): +0.2 pts [-2.2, +2.3]
+Q4: same_sub_industry - random (hit_rate): +12.5 pts [+9.2, +15.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +17.4 pts [+12.1, +22.5]
+Q4: same_sub_industry - random (hit_rate_day1): -1.3 pts [-4.2, +1.7]
+Q4: same_sub_industry - same_sector_random (hit_rate): +5.8 pts [+2.9, +8.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): +10.0 pts [+5.7, +14.4]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.9 pts [-3.5, +1.8]
+Q4: same_sub_industry - price_correlation (hit_rate): -3.7 pts [-6.3, -1.3]
+Q4: same_sub_industry - price_correlation (portfolio_hit_rate): -2.6 pts [-6.7, +1.3]
+Q4: same_sub_industry - price_correlation (hit_rate_day1): -1.1 pts [-3.5, +1.4]
+Q4: same_sub_industry - network (hit_rate): +1.4 pts [-1.2, +4.2]
+Q4: same_sub_industry - network (portfolio_hit_rate): +2.8 pts [-1.5, +7.7]
+Q4: same_sub_industry - network (hit_rate_day1): -1.0 pts [-3.9, +1.8]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +7.6%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: no network prediction (none of ['SIVB', 'FRC', 'SBNY', 'PACW'] has enough 2021-2022 events)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.6%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: True (2023-05-25 +)
+Q5 Nvidia earnings: predicted top-10 ['MPWR', 'MRVL', 'AMAT', 'LRCX', 'AMD', 'KLAC', 'ADI', 'TER', 'ADBE', 'ZBRA']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 4 (random 0.7), Spearman 0.48 (null 95th pct 0.14)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 5.1%, earnings 5.9%, guidance 4.6%, legal 4.1%, merger 4.5%, other 5.6%, policy 5.7%, product_launch 6.2%
+========== Sentiment events (sentiment) ==========
+Q1: 18 edges among 29 companies (placebo/null run: 0 edges)
+Q1: top influencer PWR, top follower GLW
+Q2 (llm): overlap 0 of 0 text pairs; null mean nan, z = None
+Q2 (comention): overlap 0 of 1758 text pairs; null mean 1.6, z = -1.5
+Q3: NMI(communities, sectors) = 0.33 vs shuffled-label null 0.30 (95th pct 0.41); 8 communities
+Q3: cross-sector share of edges 67% vs 66% of all tested pairs
+pooled same sub-industry                          excess +0.076% [+0.001, +0.148]  placebo -0.006%
+pooled same sector, other sub-industry            excess +0.011% [-0.023, +0.044]  placebo -0.016%
+pooled different sector                           excess -0.023% [-0.041, -0.003]  placebo +0.011%
+pooled linked in news text                        excess -0.000% [-0.029, +0.026]  placebo -0.015%
+pooled not linked in news text                    excess -0.011% [-0.017, -0.004]  placebo +0.006%
+pooled text-linked, different sector              excess -0.042% [-0.083, +0.002]  placebo +0.015%
+pooled text-linked, same sub-industry             excess +0.133% [+0.037, +0.223]  placebo -0.058%
+pooled not text-linked, same sub-industry         excess -0.020% [-0.121, +0.070]  placebo +0.082%
+pooled not text-linked, different sector          excess -0.021% [-0.038, -0.001]  placebo +0.011%
+pooled text minus not text                        excess +0.011% [-0.024, +0.043]  placebo -0.020%
+pooled same sub-industry minus different sector   excess +0.099% [+0.012, +0.179]  placebo -0.018%
+pooled text minus not text, within same sub-industry excess +0.153% [+0.040, +0.279]  placebo -0.141%
+pooled text minus not text, within different sectors excess -0.021% [-0.066, +0.022]  placebo +0.004%
+Q4 network              hit 49.9% [48.6%, 51.2%]  portfolio 50.7% [48.5%, 52.9%]  day-1 50.0%  events 1849
+Q4 network_fdr_only     hit 48.2% [41.3%, 55.1%]  portfolio 49.0% [42.3%, 56.1%]  day-1 47.2%  events 196
+Q4 price_correlation    hit 49.1% [47.7%, 50.8%]  portfolio 48.9% [46.5%, 51.2%]  day-1 48.5%  events 1760
+Q4 random               hit 49.5% [48.1%, 50.8%]  portfolio 49.2% [46.8%, 51.5%]  day-1 50.2%  events 1844
+Q4 same_sector_random   hit 49.5% [48.0%, 50.8%]  portfolio 49.6% [47.3%, 52.0%]  day-1 49.2%  events 1846
+Q4 same_sub_industry    hit 50.0% [48.4%, 51.7%]  portfolio 49.6% [47.3%, 52.0%]  day-1 48.4%  events 1708
+[PASS] [sentiment] random baseline hit rate ~50%: 49.5% [48.1%, 50.8%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - same_sector_random (hit_rate): +0.5 pts [-1.4, +2.3]
+Q4: network - same_sector_random (portfolio_hit_rate): +1.1 pts [-2.2, +4.2]
+Q4: network - same_sector_random (hit_rate_day1): +0.8 pts [-1.1, +2.6]
+Q4: same_sub_industry - random (hit_rate): +0.4 pts [-1.7, +2.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +0.1 pts [-3.2, +3.3]
+Q4: same_sub_industry - random (hit_rate_day1): -1.8 pts [-3.9, +0.3]
+Q4: same_sub_industry - same_sector_random (hit_rate): +0.6 pts [-1.4, +2.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): -0.1 pts [-3.3, +2.8]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.8 pts [-2.8, +1.1]
+Q4: same_sub_industry - network (hit_rate): +0.1 pts [-2.0, +2.0]
+Q4: same_sub_industry - network (portfolio_hit_rate): -0.9 pts [-4.2, +2.2]
+Q4: same_sub_industry - network (hit_rate_day1): -1.4 pts [-3.5, +0.7]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +9.3%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: source SBNY, event in window: True (2023-03-10 +)
+Q5 SVB collapse: predicted top-10 ['SWKS', 'DAL', 'FSLR', 'AVY', 'J', 'WAB', 'LUV', 'MSI', 'RSG', 'ROL']
+Q5 SVB collapse: actual top-10    ['PACW', 'KEY', 'TFC', 'USB', 'HBAN', 'FITB', 'BE', 'URI', 'CFG', 'MOS']
+Q5 SVB collapse: overlap 0 (random 0.7), Spearman -0.14 (null 95th pct 0.14)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.7%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: False (none)
+Q5 Nvidia earnings: predicted top-10 ['BE', 'AMD', 'JBL', 'KLAC', 'CRM', 'OKTA', 'ON', 'AMAT', 'ADSK', 'VRT']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 2 (random 0.7), Spearman 0.28 (null 95th pct 0.13)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 3.2%, earnings 5.2%, guidance 3.5%, legal 3.7%, merger 3.4%, other 3.8%, policy 3.6%, product_launch 3.9%
+
+--- DIAGNOSTICS 5_figures (2026-11-21 19:06, 1.2 min) ---
+figures made: 01_news_per_month, 02_sentiment_check, 03_network_shock, network_interactive_shock, 04_ego_AAPL, 04_ego_NVDA, 03_network_sentiment, network_interactive_sentiment, 05_overlap_null, 11_pooled, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words, scattertext
+[PASS] PNG copies written: 14 PNG files
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 19:06, 0.0 min) ---
+[PASS] figures referenced by the site exist: all present
+site written to C:\Users\Anirudh Balan\OneDrive\Desktop\workspace\studies\social_graphs\docs\index.html (36 KB)
+
+--- DIAGNOSTICS 5_figures (2026-11-21 19:45, 0.6 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 19:54, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+pages written: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 19:55, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+pages written: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 19:57, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+pages written: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+
+--- DIAGNOSTICS 5_figures (2026-11-21 19:59, 0.5 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 19:59, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+pages written: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+
+--- DIAGNOSTICS 5_figures (2026-11-21 20:05, 0.6 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:05, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+pages written: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:21, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 7 KB, method.html 6 KB, network.html 8 KB, text-sectors.html 7 KB, prediction.html 5 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:23, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 7 KB, method.html 6 KB, network.html 8 KB, text-sectors.html 7 KB, prediction.html 5 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:26, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 7 KB, method.html 6 KB, network.html 8 KB, text-sectors.html 7 KB, prediction.html 5 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:47, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 8 KB, text-sectors.html 8 KB, prediction.html 6 KB, cases.html 6 KB, about.html 5 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:49, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 8 KB, text-sectors.html 8 KB, prediction.html 6 KB, cases.html 6 KB, about.html 5 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:57, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 9 KB, text-sectors.html 8 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 20:59, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 9 KB, text-sectors.html 8 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-21 21:10, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 10 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 9 KB, text-sectors.html 8 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 2_nlp (2026-11-27 12:28, 1.0 min) ---
+sentiment method: FinBERT (ProsusAI/finbert)
+headlines that name their own company: 45% (only these are used for events)
+[PASS] sentiment class shares within 5%-90%: positive 22%, negative 16%, neutral 62%
+  most positive +0.95: Semtech (SMTC) Strengthens Clientele With LoRa Selection
+  most positive +0.95: TomTom forecasts higher annual sales after Q3 beat
+  most positive +0.94: Juniper (JNPR) Boosts Raizen's Network Competencies in Brazil
+  most positive +0.94: Amazon AWS Strengthens Ties with Salesforce
+  most positive +0.94: NXP Semiconductors (NXPI) Boosts Customer Base With VinFast
+  most negative -0.97: Airbus deliveries fell by a third to 20 jets in January
+  most negative -0.97: Airbus deliveries fell 6% in May amid supply chain pressure
+  most negative -0.97: 5 Reasons 3M Stock Fell 10.5% in February and Is Still Sinking
+  most negative -0.97: Brazil's Carrefour Brasil posts 28% drop in Q4 adjusted net profit
+  most negative -0.97: Russia's MTS posts Q3 net profit drop, ups core earnings guidance
+news types (headlines): rules 39,731, TF-IDF 10,115, other 83,803
+[shock] news events: 2,089 (1,070 positive, 1,019 negative) out of 32,202 company-days with a naming headline; per company median 15, max 48 (INTC)
+[shock] event types: other 1,021, earnings 846, merger 110, guidance 53, contract_order 17, product_launch 16, policy 14, legal 12
+[PASS] [shock] events found: 2,089
+[sentiment] news events: 5,542 (3,715 positive, 1,827 negative) out of 32,202 company-days with a naming headline; per company median 42, max 96 (GE)
+[sentiment] event types: other 3,710, earnings 1,356, merger 154, contract_order 137, guidance 77, legal 50, product_launch 39, policy 19
+[PASS] [sentiment] events found: 5,542
+on 1,253 shock days where FinBERT has an opinion (|score| >= 0.1), its sign matches the return 71% of the time (coin flip: 50%); 391 events are in both modes
+relation candidates: 2,262; LLM results used: 2,262; status: not run: relations read from relations_new_updated.csv (hand-labelled)
+LLM cost so far: 0 calls, 0 in / 0 out tokens, $0.00 (claude-opus-5-5)
+  relation none: 1971
+  relation supplier_of: 756
+  relation competitor: 304
+  relation partner: 247
+  BA -competitor-> LMT (0.70): As Bloomberg reported, not only Lockheed, but Boeing (NYSE: BA) also had bid on this contract, submitting preliminary de
+  FDX -partner-> MSFT (0.90): May 9 (Reuters) - FedEx Corp FDX.N can boost its profit by $1 billion annually if the delivery giant leverages its ShopR
+  AMD -partner-> MSFT (0.70): Microsoft holds a 49% stake in OpenAI, making the company a powerful partner for AMD.
+  LMT -partner-> RTX (0.90): RTX and Lockheed Martin Corp’s LMT joint venture (JV), Javelin, recently secured a contract for full-rate production of 
+  QCOM -supplier_of-> AAPL (0.90): The company specializes in chips that filter out interference on communications devices and, like Qualcomm, is a major s
+  SWKS -supplier_of-> AAPL (0.90): Given that TSMC produces Apple's Bionic iPhone processors, Qualcomm designs the iPhone's modem (and produces it with TSM
+  AMD -supplier_of-> MSFT (0.90): AMD supplies chips to Sony and Microsoft's PlayStation 5 and Xbox Series X|S game consoles.
+  GE -supplier_of-> BA (0.90): One of Boeing's biggest suppliers, engine maker General Electric GE.N, said on Tuesday aviation remained "challenged" an
+  BA -supplier_of-> UAL (0.90): Recently, United Airlines announced an additional 200 plane order of Boeing 737 MAX aircraft, raising hopes of a quick r
+  QCOM -supplier_of-> AAPL (0.90): Kuo speculated that Apple's struggles mean Qualcomm will remain the sole supplier of 5G chips for the tech giant's upcom
+relations file relations_new_updated.csv: 3,278 rows, covers 2,262 of 2,262 candidate sentences; 1274 typed relations with confidence >= 0.7 (main), 1307 in all
+[PASS] relations file valid (known tickers and relation names, pair named in its sentence): 0 invalid rows dropped, 0 pairs not in their sentence
+[PASS] relations found: 1307
+FinBERT vs lexicon agreement on the label sample: 67%
+sentiment hand labels not filled in yet: C:\Users\Anirudh Balan\OneDrive\Desktop\workspace\studies\social_graphs\data\label_sentiment.csv
+relations are hand-labelled (relations_new_updated.csv), so no relation label file is needed
+
+--- DIAGNOSTICS 3_networks (2026-11-27 12:29, 0.4 min) ---
+relation edges (confidence >= 0.7): 219 (supplier_of 93, partner 69, competitor 57); all confidences: 224; co-mention edges: 1758; main text network for the Q2 overlap test: comention
+[shock] pairs tested: 16,341; p<0.05 before FDR: 2,234; after FDR (q<0.05): 353
+[shock] edge signs: 216 positive (move with), 137 negative (move against)
+    UNP -> NSC   effect +3.10%  z +7.5  n 16
+   AMAT -> KLAC  effect +4.44%  z +7.2  n 15
+    CAT -> WAB   effect +2.54%  z +6.9  n 11
+   AMAT -> LRCX  effect +4.76%  z +6.6  n 15
+      C -> JPM   effect +3.61%  z +6.3  n 9
+    NOC -> LMT   effect +4.52%  z +6.2  n 12
+    WFC -> USB   effect +2.03%  z +6.0  n 18
+    PNC -> FITB  effect +4.22%  z +5.8  n 8
+    NOC -> LDOS  effect +3.49%  z +5.7  n 12
+    WFC -> FITB  effect +2.25%  z +5.7  n 25
+[shock] own reaction on event days: mean sign*CAR +5.85% vs +0.00% on other days
+[PASS] [shock] companies move with their own news: +5.85%
+[shock] placebo pairs with p<0.05 before FDR: 758 of 16,502 (4.6%); real: 2,234 of 16,341 (13.7%); 5% expected by chance
+[PASS] [shock] placebo (fake event days) edges: 0 fake vs 353 real edges  (fake days give (almost) no edges)
+  [shock] known pair NVDA->AMD: effect +2.53%, z +4.1, p 3.88e-05, q 0.0061
+  [shock] known pair AMD->NVDA: effect +1.43%, z +2.3, p 0.0213, q 0.248
+  [shock] known pair AAPL->QCOM: effect +1.53%, z +2.1, p 0.0403, q 0.336
+  [shock] known pair AAPL->AVGO: effect +0.80%, z +1.2, p 0.243, q 0.68
+  [shock] known pair AAPL->SWKS: effect +1.03%, z +1.5, p 0.144, q 0.563
+  [shock] known pair AAPL->TXN: effect +0.46%, z +0.9, p 0.36, q 0.771
+  [shock] known pair AAPL->GLW: effect -0.22%, z -0.4, p 0.687, q 0.912
+  [shock] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [shock] known pairs positive with p<0.05: 3 of 7 tested
+[PASS] [shock] same-sector share of edges above random: 54% of edges vs 35% of all tested pairs
+[sentiment] pairs tested: 19,067; p<0.05 before FDR: 1,444; after FDR (q<0.05): 18
+[sentiment] edge signs: 11 positive (move with), 7 negative (move against)
+    AVY -> GLW   effect -1.99%  z -5.3  n 15
+    PWR -> CFG   effect -2.19%  z -5.3  n 22
+    ROK -> JCI   effect +1.63%  z +5.2  n 23
+    ROP -> GLW   effect +1.83%  z +5.2  n 17
+    URI -> ROL   effect +1.76%  z +4.8  n 32
+    PWR -> KEY   effect -1.88%  z -4.7  n 24
+    DOW -> WFC   effect -3.11%  z -4.7  n 10
+    WAB -> FSLR  effect +3.26%  z +4.6  n 26
+    ROP -> AVY   effect +1.68%  z +4.4  n 17
+   COHR -> FICO  effect +2.96%  z +4.3  n 15
+[sentiment] own reaction on event days: mean sign*CAR +0.46% vs +0.01% on other days
+[PASS] [sentiment] companies move with their own news: +0.46%
+[sentiment] placebo pairs with p<0.05 before FDR: 1,072 of 19,092 (5.6%); real: 1,444 of 19,067 (7.6%); 5% expected by chance
+[PASS] [sentiment] placebo (fake event days) edges: 0 fake vs 18 real edges  (fake days give (almost) no edges)
+  [sentiment] known pair NVDA->AMD: effect +1.89%, z +3.2, p 0.00131, q 0.211
+  [sentiment] known pair AMD->NVDA: effect -0.51%, z -1.1, p 0.293, q 0.908
+  [sentiment] known pair AAPL->AVGO: effect +0.16%, z +0.3, p 0.754, q 0.984
+  [sentiment] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, AAPL->QCOM, AAPL->SWKS, AAPL->TXN, AAPL->GLW, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [sentiment] known pairs positive with p<0.05: 1 of 3 tested
+[WARN] [sentiment] same-sector share of edges above random: 33% of edges vs 34% of all tested pairs
+
+--- DIAGNOSTICS 4_analysis (2026-11-27 12:35, 5.8 min) ---
+========== Shock events (shock) ==========
+Q1: 353 edges among 139 companies (placebo/null run: 0 edges)
+Q1: top influencer PNC, top follower FITB
+Q2 (relation network): overlap 27 of 181 text pairs; null mean 8.6, z = 7.86
+Q2 (comention): overlap 134 of 1758 text pairs; null mean 78.6, z = 9.43
+Q3: NMI(communities, sectors) = 0.36 vs shuffled-label null 0.09 (95th pct 0.12); 12 communities
+Q3: cross-sector share of edges 46% vs 65% of all tested pairs
+pooled same sub-industry                          excess +0.803% [+0.636, +0.960]  placebo -0.035%
+pooled same sector, other sub-industry            excess +0.117% [+0.063, +0.173]  placebo +0.002%
+pooled different sector                           excess -0.154% [-0.184, -0.123]  placebo +0.001%
+pooled linked in news text                        excess +0.181% [+0.123, +0.240]  placebo +0.013%
+pooled not linked in news text                    excess -0.083% [-0.100, -0.066]  placebo -0.003%
+pooled text-linked, different sector              excess -0.193% [-0.266, -0.119]  placebo +0.027%
+pooled text-linked, same sub-industry             excess +0.963% [+0.773, +1.132]  placebo -0.015%
+pooled not text-linked, same sub-industry         excess +0.490% [+0.282, +0.700]  placebo -0.076%
+pooled not text-linked, different sector          excess -0.149% [-0.180, -0.118]  placebo -0.003%
+pooled text minus not text                        excess +0.264% [+0.192, +0.334]  placebo +0.016%
+pooled same sub-industry minus different sector   excess +0.957% [+0.778, +1.127]  placebo -0.036%
+pooled text minus not text, within same sub-industry excess +0.473% [+0.221, +0.700]  placebo +0.061%
+pooled text minus not text, within different sectors excess -0.044% [-0.114, +0.028]  placebo +0.030%
+Q2 relation types (main: confidence >= 0.7); typed links: supplier/customer 90, competitor 57, partner 69
+  [same sub-industry] supplier/customer          pairs    19 (links   11, sources  16)  excess +1.073% [+0.439%, +1.911%]  placebo -0.071%  minus unlinked +0.638% [-0.041%, +1.510%]  TOO SMALL TO INTERPRET
+  [same sub-industry] customer news → supplier   pairs     8 (links    8, sources   7)  excess +0.924% [+0.281%, +1.668%]  placebo -0.088%  minus unlinked +0.489% [-0.162%, +1.275%]  TOO SMALL TO INTERPRET
+  [same sub-industry] supplier news → customer   pairs    11 (links   11, sources   9)  excess +1.181% [+0.148%, +2.606%]  placebo -0.059%  minus unlinked +0.746% [-0.263%, +2.189%]  TOO SMALL TO INTERPRET
+  [same sub-industry] competitor                 pairs    45 (links   26, sources  28)  excess +0.909% [+0.544%, +1.250%]  placebo -0.026%  minus unlinked +0.474% [+0.063%, +0.841%]
+  [same sub-industry] partner                    pairs    17 (links   10, sources  13)  excess +1.256% [+0.588%, +1.834%]  placebo +0.163%  minus unlinked +0.821% [+0.146%, +1.446%]  TOO SMALL TO INTERPRET
+  [same sub-industry] co-mentioned only          pairs   307 (links  168, sources  93)  excess +0.955% [+0.764%, +1.132%]  placebo -0.015%  minus unlinked +0.520% [+0.278%, +0.742%]
+  [same sub-industry] unlinked                   pairs   176 (links  127, sources  75)  excess +0.435% [+0.232%, +0.636%]  placebo -0.077%
+  [different sector] supplier/customer          pairs    20 (links   12, sources  17)  excess -0.137% [-0.657%, +0.347%]  placebo +0.269%  minus unlinked +0.012% [-0.515%, +0.498%]
+  [different sector] customer news → supplier   pairs     8 (links    8, sources   7)  excess -0.004% [-0.841%, +0.664%]  placebo +0.362%  minus unlinked +0.145% [-0.690%, +0.812%]  TOO SMALL TO INTERPRET
+  [different sector] supplier news → customer   pairs    12 (links   12, sources  10)  excess -0.226% [-0.893%, +0.471%]  placebo +0.206%  minus unlinked -0.077% [-0.752%, +0.619%]  TOO SMALL TO INTERPRET
+  [different sector] competitor                 pairs     0 (links    0, sources   0)  excess    n/a   [   n/a  ,    n/a  ]  placebo    n/a    minus unlinked    n/a   [   n/a  ,    n/a  ]  TOO SMALL TO INTERPRET
+  [different sector] partner                    pairs    13 (links    8, sources  10)  excess -0.257% [-1.083%, +0.270%]  placebo +0.512%  minus unlinked -0.108% [-0.945%, +0.419%]  TOO SMALL TO INTERPRET
+  [different sector] co-mentioned only          pairs  1218 (links  661, sources 109)  excess -0.193% [-0.267%, -0.119%]  placebo +0.022%  minus unlinked -0.044% [-0.113%, +0.027%]
+  [different sector] unlinked                   pairs  9381 (links 5972, sources 114)  excess -0.149% [-0.180%, -0.118%]  placebo -0.004%
+Q2 relation types (all_confidence: confidence >= 0); typed links: supplier/customer 93, competitor 58, partner 70
+  [same sub-industry] minus unlinked: supplier/customer +0.571% [-0.110%, +1.476%]; customer news → supplier +0.486% [-0.166%, +1.275%] (too small); supplier news → customer +0.628% [-0.333%, +2.189%] (too small); competitor +0.470% [+0.055%, +0.841%]; partner +0.746% [+0.132%, +1.310%] (too small); co-mentioned only +0.519% [+0.270%, +0.746%]
+  [different sector] minus unlinked: supplier/customer +0.012% [-0.515%, +0.498%]; customer news → supplier +0.145% [-0.690%, +0.812%] (too small); supplier news → customer -0.077% [-0.752%, +0.619%] (too small); competitor    n/a   [   n/a  ,    n/a  ] (too small); partner -0.108% [-0.945%, +0.419%] (too small); co-mentioned only -0.044% [-0.113%, +0.027%]
+Q4 network              hit 60.0% [58.1%, 62.1%]  portfolio 64.3% [60.8%, 67.7%]  day-1 49.6%  events 733
+Q4 network_fdr_only     hit 63.3% [60.1%, 66.5%]  portfolio 67.0% [62.7%, 71.3%]  day-1 50.3%  events 512
+Q4 price_correlation    hit 65.6% [63.1%, 67.7%]  portfolio 69.7% [66.4%, 72.9%]  day-1 49.5%  events 733
+Q4 random               hit 49.8% [47.7%, 51.9%]  portfolio 50.9% [47.3%, 54.3%]  day-1 50.1%  events 733
+Q4 same_sector_random   hit 56.5% [54.4%, 58.6%]  portfolio 57.4% [53.9%, 60.7%]  day-1 49.5%  events 733
+Q4 same_sub_industry    hit 62.2% [59.8%, 64.7%]  portfolio 67.7% [64.1%, 71.1%]  day-1 48.5%  events 688
+[PASS] [shock] random baseline hit rate ~50%: 49.8% [47.7%, 51.9%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - price_correlation (hit_rate): -5.5 pts [-7.9, -3.0]
+Q4: network - price_correlation (portfolio_hit_rate): -5.5 pts [-9.3, -1.5]
+Q4: network - price_correlation (hit_rate_day1): +0.2 pts [-2.2, +2.3]
+Q4: same_sub_industry - random (hit_rate): +12.5 pts [+9.2, +15.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +17.4 pts [+12.1, +22.5]
+Q4: same_sub_industry - random (hit_rate_day1): -1.3 pts [-4.2, +1.7]
+Q4: same_sub_industry - same_sector_random (hit_rate): +5.8 pts [+2.9, +8.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): +10.0 pts [+5.7, +14.4]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.9 pts [-3.5, +1.8]
+Q4: same_sub_industry - price_correlation (hit_rate): -3.7 pts [-6.3, -1.3]
+Q4: same_sub_industry - price_correlation (portfolio_hit_rate): -2.6 pts [-6.7, +1.3]
+Q4: same_sub_industry - price_correlation (hit_rate_day1): -1.1 pts [-3.5, +1.4]
+Q4: same_sub_industry - network (hit_rate): +1.4 pts [-1.2, +4.2]
+Q4: same_sub_industry - network (portfolio_hit_rate): +2.8 pts [-1.5, +7.7]
+Q4: same_sub_industry - network (hit_rate_day1): -1.0 pts [-3.9, +1.8]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +7.6%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: no network prediction (none of ['SIVB', 'FRC', 'SBNY', 'PACW'] has enough 2021-2022 events)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.6%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: True (2023-05-25 +)
+Q5 Nvidia earnings: predicted top-10 ['MPWR', 'MRVL', 'AMAT', 'LRCX', 'AMD', 'KLAC', 'ADI', 'TER', 'ADBE', 'ZBRA']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 4 (random 0.7), Spearman 0.48 (null 95th pct 0.14)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 5.1%, earnings 5.9%, guidance 4.6%, legal 4.1%, merger 4.5%, other 5.6%, policy 5.7%, product_launch 6.2%
+========== Sentiment events (sentiment) ==========
+Q1: 18 edges among 29 companies (placebo/null run: 0 edges)
+Q1: top influencer PWR, top follower GLW
+Q2 (relation network): overlap 0 of 181 text pairs; null mean 0.0, z = -0.09
+Q2 (comention): overlap 0 of 1758 text pairs; null mean 1.6, z = -1.55
+Q3: NMI(communities, sectors) = 0.33 vs shuffled-label null 0.30 (95th pct 0.41); 8 communities
+Q3: cross-sector share of edges 67% vs 66% of all tested pairs
+pooled same sub-industry                          excess +0.076% [+0.001, +0.148]  placebo -0.006%
+pooled same sector, other sub-industry            excess +0.011% [-0.023, +0.044]  placebo -0.016%
+pooled different sector                           excess -0.023% [-0.041, -0.003]  placebo +0.011%
+pooled linked in news text                        excess -0.000% [-0.029, +0.026]  placebo -0.015%
+pooled not linked in news text                    excess -0.011% [-0.017, -0.004]  placebo +0.006%
+pooled text-linked, different sector              excess -0.042% [-0.083, +0.002]  placebo +0.015%
+pooled text-linked, same sub-industry             excess +0.133% [+0.037, +0.223]  placebo -0.058%
+pooled not text-linked, same sub-industry         excess -0.020% [-0.121, +0.070]  placebo +0.082%
+pooled not text-linked, different sector          excess -0.021% [-0.038, -0.001]  placebo +0.011%
+pooled text minus not text                        excess +0.011% [-0.024, +0.043]  placebo -0.020%
+pooled same sub-industry minus different sector   excess +0.099% [+0.012, +0.179]  placebo -0.018%
+pooled text minus not text, within same sub-industry excess +0.153% [+0.040, +0.279]  placebo -0.141%
+pooled text minus not text, within different sectors excess -0.021% [-0.066, +0.022]  placebo +0.004%
+Q2 relation types (main: confidence >= 0.7); typed links: supplier/customer 90, competitor 57, partner 69
+  [same sub-industry] supplier/customer          pairs    19 (links   11, sources  16)  excess -0.048% [-0.424%, +0.249%]  placebo -0.188%  minus unlinked -0.027% [-0.396%, +0.284%]  TOO SMALL TO INTERPRET
+  [same sub-industry] customer news → supplier   pairs     8 (links    8, sources   7)  excess -0.141% [-0.887%, +0.483%]  placebo -0.062%  minus unlinked -0.119% [-0.869%, +0.502%]  TOO SMALL TO INTERPRET
+  [same sub-industry] supplier news → customer   pairs    11 (links   11, sources   9)  excess +0.019% [-0.359%, +0.292%]  placebo -0.279%  minus unlinked +0.041% [-0.341%, +0.342%]  TOO SMALL TO INTERPRET
+  [same sub-industry] competitor                 pairs    46 (links   28, sources  30)  excess +0.180% [+0.006%, +0.336%]  placebo -0.144%  minus unlinked +0.202% [+0.006%, +0.384%]
+  [same sub-industry] partner                    pairs    18 (links   10, sources  14)  excess +0.170% [-0.065%, +0.406%]  placebo -0.136%  minus unlinked +0.191% [-0.048%, +0.441%]  TOO SMALL TO INTERPRET
+  [same sub-industry] co-mentioned only          pairs   349 (links  186, sources 106)  excess +0.137% [+0.035%, +0.227%]  placebo -0.031%  minus unlinked +0.158% [+0.046%, +0.288%]
+  [same sub-industry] unlinked                   pairs   231 (links  149, sources  89)  excess -0.022% [-0.122%, +0.071%]  placebo +0.089%
+  [different sector] supplier/customer          pairs    19 (links   13, sources  17)  excess +0.183% [-0.014%, +0.399%]  placebo +0.357%  minus unlinked +0.204% [+0.009%, +0.427%]  TOO SMALL TO INTERPRET
+  [different sector] customer news → supplier   pairs     6 (links    6, sources   6)  excess +0.227% [-0.021%, +0.460%]  placebo +0.773%  minus unlinked +0.248% [-0.000%, +0.483%]  TOO SMALL TO INTERPRET
+  [different sector] supplier news → customer   pairs    13 (links   13, sources  11)  excess +0.162% [-0.124%, +0.485%]  placebo +0.100%  minus unlinked +0.183% [-0.097%, +0.507%]  TOO SMALL TO INTERPRET
+  [different sector] competitor                 pairs     0 (links    0, sources   0)  excess    n/a   [   n/a  ,    n/a  ]  placebo    n/a    minus unlinked    n/a   [   n/a  ,    n/a  ]  TOO SMALL TO INTERPRET
+  [different sector] partner                    pairs    14 (links    8, sources  11)  excess -0.343% [-0.928%, +0.106%]  placebo -0.024%  minus unlinked -0.322% [-0.910%, +0.130%]  TOO SMALL TO INTERPRET
+  [different sector] co-mentioned only          pairs  1364 (links  747, sources 124)  excess -0.040% [-0.082%, +0.003%]  placebo +0.013%  minus unlinked -0.019% [-0.063%, +0.026%]
+  [different sector] unlinked                   pairs 11127 (links 6826, sources 131)  excess -0.021% [-0.038%, -0.001%]  placebo +0.011%
+Q2 relation types (all_confidence: confidence >= 0); typed links: supplier/customer 93, competitor 58, partner 70
+  [same sub-industry] minus unlinked: supplier/customer -0.042% [-0.395%, +0.242%]; customer news → supplier -0.120% [-0.870%, +0.502%] (too small); supplier news → customer +0.010% [-0.341%, +0.272%] (too small); competitor +0.200% [+0.005%, +0.383%]; partner +0.159% [-0.061%, +0.389%]; co-mentioned only +0.158% [+0.045%, +0.289%]
+  [different sector] minus unlinked: supplier/customer +0.204% [+0.009%, +0.427%] (too small); customer news → supplier +0.248% [-0.000%, +0.483%] (too small); supplier news → customer +0.183% [-0.097%, +0.507%] (too small); competitor    n/a   [   n/a  ,    n/a  ] (too small); partner -0.322% [-0.910%, +0.130%] (too small); co-mentioned only -0.019% [-0.063%, +0.026%]
+Q4 network              hit 49.9% [48.6%, 51.2%]  portfolio 50.7% [48.5%, 52.9%]  day-1 50.0%  events 1849
+Q4 network_fdr_only     hit 48.2% [41.3%, 55.1%]  portfolio 49.0% [42.3%, 56.1%]  day-1 47.2%  events 196
+Q4 price_correlation    hit 49.1% [47.7%, 50.8%]  portfolio 48.9% [46.5%, 51.2%]  day-1 48.5%  events 1760
+Q4 random               hit 49.5% [48.1%, 50.8%]  portfolio 49.2% [46.8%, 51.5%]  day-1 50.2%  events 1844
+Q4 same_sector_random   hit 49.5% [48.0%, 50.8%]  portfolio 49.6% [47.3%, 52.0%]  day-1 49.2%  events 1846
+Q4 same_sub_industry    hit 50.0% [48.4%, 51.7%]  portfolio 49.6% [47.3%, 52.0%]  day-1 48.4%  events 1708
+[PASS] [sentiment] random baseline hit rate ~50%: 49.5% [48.1%, 50.8%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - same_sector_random (hit_rate): +0.5 pts [-1.4, +2.3]
+Q4: network - same_sector_random (portfolio_hit_rate): +1.1 pts [-2.2, +4.2]
+Q4: network - same_sector_random (hit_rate_day1): +0.8 pts [-1.1, +2.6]
+Q4: same_sub_industry - random (hit_rate): +0.4 pts [-1.7, +2.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +0.1 pts [-3.2, +3.3]
+Q4: same_sub_industry - random (hit_rate_day1): -1.8 pts [-3.9, +0.3]
+Q4: same_sub_industry - same_sector_random (hit_rate): +0.6 pts [-1.4, +2.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): -0.1 pts [-3.3, +2.8]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.8 pts [-2.8, +1.1]
+Q4: same_sub_industry - network (hit_rate): +0.1 pts [-2.0, +2.0]
+Q4: same_sub_industry - network (portfolio_hit_rate): -0.9 pts [-4.2, +2.2]
+Q4: same_sub_industry - network (hit_rate_day1): -1.4 pts [-3.5, +0.7]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +9.3%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: source SBNY, event in window: True (2023-03-10 +)
+Q5 SVB collapse: predicted top-10 ['SWKS', 'DAL', 'FSLR', 'AVY', 'J', 'WAB', 'LUV', 'MSI', 'RSG', 'ROL']
+Q5 SVB collapse: actual top-10    ['PACW', 'KEY', 'TFC', 'USB', 'HBAN', 'FITB', 'BE', 'URI', 'CFG', 'MOS']
+Q5 SVB collapse: overlap 0 (random 0.7), Spearman -0.14 (null 95th pct 0.14)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.7%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: False (none)
+Q5 Nvidia earnings: predicted top-10 ['BE', 'AMD', 'JBL', 'KLAC', 'CRM', 'OKTA', 'ON', 'AMAT', 'ADSK', 'VRT']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 2 (random 0.7), Spearman 0.28 (null 95th pct 0.13)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 3.2%, earnings 5.2%, guidance 3.5%, legal 3.7%, merger 3.4%, other 3.8%, policy 3.6%, product_launch 3.9%
+
+--- DIAGNOSTICS 2_nlp (2026-11-27 12:36, 0.5 min) ---
+sentiment method: FinBERT (ProsusAI/finbert)
+headlines that name their own company: 45% (only these are used for events)
+[PASS] sentiment class shares within 5%-90%: positive 22%, negative 16%, neutral 62%
+  most positive +0.95: Semtech (SMTC) Strengthens Clientele With LoRa Selection
+  most positive +0.95: TomTom forecasts higher annual sales after Q3 beat
+  most positive +0.94: Juniper (JNPR) Boosts Raizen's Network Competencies in Brazil
+  most positive +0.94: Amazon AWS Strengthens Ties with Salesforce
+  most positive +0.94: NXP Semiconductors (NXPI) Boosts Customer Base With VinFast
+  most negative -0.97: Airbus deliveries fell by a third to 20 jets in January
+  most negative -0.97: Airbus deliveries fell 6% in May amid supply chain pressure
+  most negative -0.97: 5 Reasons 3M Stock Fell 10.5% in February and Is Still Sinking
+  most negative -0.97: Brazil's Carrefour Brasil posts 28% drop in Q4 adjusted net profit
+  most negative -0.97: Russia's MTS posts Q3 net profit drop, ups core earnings guidance
+news types (headlines): rules 39,731, TF-IDF 10,115, other 83,803
+[shock] news events: 2,089 (1,070 positive, 1,019 negative) out of 32,202 company-days with a naming headline; per company median 15, max 48 (INTC)
+[shock] event types: other 1,021, earnings 846, merger 110, guidance 53, contract_order 17, product_launch 16, policy 14, legal 12
+[PASS] [shock] events found: 2,089
+[sentiment] news events: 5,542 (3,715 positive, 1,827 negative) out of 32,202 company-days with a naming headline; per company median 42, max 96 (GE)
+[sentiment] event types: other 3,710, earnings 1,356, merger 154, contract_order 137, guidance 77, legal 50, product_launch 39, policy 19
+[PASS] [sentiment] events found: 5,542
+on 1,253 shock days where FinBERT has an opinion (|score| >= 0.1), its sign matches the return 71% of the time (coin flip: 50%); 391 events are in both modes
+relation candidates: 2,262; LLM results used: 2,262; status: not run: relations read from relations_new_updated.csv (hand-labelled)
+LLM cost so far: 0 calls, 0 in / 0 out tokens, $0.00 (claude-opus-5-5)
+  relation none: 1971
+  relation supplier_of: 756
+  relation competitor: 304
+  relation partner: 247
+  BA -competitor-> LMT (0.70): As Bloomberg reported, not only Lockheed, but Boeing (NYSE: BA) also had bid on this contract, submitting preliminary de
+  FDX -partner-> MSFT (0.90): May 9 (Reuters) - FedEx Corp FDX.N can boost its profit by $1 billion annually if the delivery giant leverages its ShopR
+  AMD -partner-> MSFT (0.70): Microsoft holds a 49% stake in OpenAI, making the company a powerful partner for AMD.
+  LMT -partner-> RTX (0.90): RTX and Lockheed Martin Corp’s LMT joint venture (JV), Javelin, recently secured a contract for full-rate production of 
+  QCOM -supplier_of-> AAPL (0.90): The company specializes in chips that filter out interference on communications devices and, like Qualcomm, is a major s
+  SWKS -supplier_of-> AAPL (0.90): Given that TSMC produces Apple's Bionic iPhone processors, Qualcomm designs the iPhone's modem (and produces it with TSM
+  AMD -supplier_of-> MSFT (0.90): AMD supplies chips to Sony and Microsoft's PlayStation 5 and Xbox Series X|S game consoles.
+  GE -supplier_of-> BA (0.90): One of Boeing's biggest suppliers, engine maker General Electric GE.N, said on Tuesday aviation remained "challenged" an
+  BA -supplier_of-> UAL (0.90): Recently, United Airlines announced an additional 200 plane order of Boeing 737 MAX aircraft, raising hopes of a quick r
+  QCOM -supplier_of-> AAPL (0.90): Kuo speculated that Apple's struggles mean Qualcomm will remain the sole supplier of 5G chips for the tech giant's upcom
+relations file relations_new_updated.csv: 3,278 rows, covers 2,262 of 2,262 candidate sentences; 1274 typed relations with confidence >= 0.7 (main), 1307 in all
+[PASS] relations file valid (known tickers and relation names, pair named in its sentence): 0 invalid rows dropped, 0 pairs not in their sentence
+[PASS] relations found: 1307
+FinBERT vs lexicon agreement on the label sample: 67%
+sentiment hand labels not filled in yet: C:\Users\Anirudh Balan\OneDrive\Desktop\workspace\studies\social_graphs\data\label_sentiment.csv
+relations are hand-labelled (relations_new_updated.csv), so no relation label file is needed
+
+--- DIAGNOSTICS 3_networks (2026-11-27 12:36, 0.4 min) ---
+relation edges (confidence >= 0.7): 219 (supplier_of 93, partner 69, competitor 57); all confidences: 224; co-mention edges: 1758; main text network for the Q2 overlap test: comention
+[shock] pairs tested: 16,341; p<0.05 before FDR: 2,234; after FDR (q<0.05): 353
+[shock] edge signs: 216 positive (move with), 137 negative (move against)
+    UNP -> NSC   effect +3.10%  z +7.5  n 16
+   AMAT -> KLAC  effect +4.44%  z +7.2  n 15
+    CAT -> WAB   effect +2.54%  z +6.9  n 11
+   AMAT -> LRCX  effect +4.76%  z +6.6  n 15
+      C -> JPM   effect +3.61%  z +6.3  n 9
+    NOC -> LMT   effect +4.52%  z +6.2  n 12
+    WFC -> USB   effect +2.03%  z +6.0  n 18
+    PNC -> FITB  effect +4.22%  z +5.8  n 8
+    NOC -> LDOS  effect +3.49%  z +5.7  n 12
+    WFC -> FITB  effect +2.25%  z +5.7  n 25
+[shock] own reaction on event days: mean sign*CAR +5.85% vs +0.00% on other days
+[PASS] [shock] companies move with their own news: +5.85%
+[shock] placebo pairs with p<0.05 before FDR: 758 of 16,502 (4.6%); real: 2,234 of 16,341 (13.7%); 5% expected by chance
+[PASS] [shock] placebo (fake event days) edges: 0 fake vs 353 real edges  (fake days give (almost) no edges)
+  [shock] known pair NVDA->AMD: effect +2.53%, z +4.1, p 3.88e-05, q 0.0061
+  [shock] known pair AMD->NVDA: effect +1.43%, z +2.3, p 0.0213, q 0.248
+  [shock] known pair AAPL->QCOM: effect +1.53%, z +2.1, p 0.0403, q 0.336
+  [shock] known pair AAPL->AVGO: effect +0.80%, z +1.2, p 0.243, q 0.68
+  [shock] known pair AAPL->SWKS: effect +1.03%, z +1.5, p 0.144, q 0.563
+  [shock] known pair AAPL->TXN: effect +0.46%, z +0.9, p 0.36, q 0.771
+  [shock] known pair AAPL->GLW: effect -0.22%, z -0.4, p 0.687, q 0.912
+  [shock] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [shock] known pairs positive with p<0.05: 3 of 7 tested
+[PASS] [shock] same-sector share of edges above random: 54% of edges vs 35% of all tested pairs
+[sentiment] pairs tested: 19,067; p<0.05 before FDR: 1,444; after FDR (q<0.05): 18
+[sentiment] edge signs: 11 positive (move with), 7 negative (move against)
+    AVY -> GLW   effect -1.99%  z -5.3  n 15
+    PWR -> CFG   effect -2.19%  z -5.3  n 22
+    ROK -> JCI   effect +1.63%  z +5.2  n 23
+    ROP -> GLW   effect +1.83%  z +5.2  n 17
+    URI -> ROL   effect +1.76%  z +4.8  n 32
+    PWR -> KEY   effect -1.88%  z -4.7  n 24
+    DOW -> WFC   effect -3.11%  z -4.7  n 10
+    WAB -> FSLR  effect +3.26%  z +4.6  n 26
+    ROP -> AVY   effect +1.68%  z +4.4  n 17
+   COHR -> FICO  effect +2.96%  z +4.3  n 15
+[sentiment] own reaction on event days: mean sign*CAR +0.46% vs +0.01% on other days
+[PASS] [sentiment] companies move with their own news: +0.46%
+[sentiment] placebo pairs with p<0.05 before FDR: 1,072 of 19,092 (5.6%); real: 1,444 of 19,067 (7.6%); 5% expected by chance
+[PASS] [sentiment] placebo (fake event days) edges: 0 fake vs 18 real edges  (fake days give (almost) no edges)
+  [sentiment] known pair NVDA->AMD: effect +1.89%, z +3.2, p 0.00131, q 0.211
+  [sentiment] known pair AMD->NVDA: effect -0.51%, z -1.1, p 0.293, q 0.908
+  [sentiment] known pair AAPL->AVGO: effect +0.16%, z +0.3, p 0.754, q 0.984
+  [sentiment] known pairs not testable (missing company or too few events): JPM->BAC, BAC->JPM, AAPL->QCOM, AAPL->SWKS, AAPL->TXN, AAPL->GLW, SIVB->FRC, SIVB->SBNY, SIVB->PACW, SIVB->CMA, SIVB->ZION, SIVB->KEY, FRC->SIVB
+[WARN] [sentiment] known pairs positive with p<0.05: 1 of 3 tested
+[WARN] [sentiment] same-sector share of edges above random: 33% of edges vs 34% of all tested pairs
+
+--- DIAGNOSTICS 4_analysis (2026-11-27 12:42, 5.7 min) ---
+========== Shock events (shock) ==========
+Q1: 353 edges among 139 companies (placebo/null run: 0 edges)
+Q1: top influencer PNC, top follower FITB
+Q2 (relation network): overlap 27 of 181 text pairs; null mean 8.7, z = 7.77
+Q2 (comention): overlap 134 of 1758 text pairs; null mean 78.7, z = 9.41
+Q3: NMI(communities, sectors) = 0.36 vs shuffled-label null 0.09 (95th pct 0.12); 12 communities
+Q3: cross-sector share of edges 46% vs 65% of all tested pairs
+pooled same sub-industry                          excess +0.803% [+0.636, +0.960]  placebo -0.035%
+pooled same sector, other sub-industry            excess +0.117% [+0.063, +0.173]  placebo +0.002%
+pooled different sector                           excess -0.154% [-0.184, -0.123]  placebo +0.001%
+pooled linked in news text                        excess +0.181% [+0.123, +0.240]  placebo +0.013%
+pooled not linked in news text                    excess -0.083% [-0.100, -0.066]  placebo -0.003%
+pooled text-linked, different sector              excess -0.193% [-0.266, -0.119]  placebo +0.027%
+pooled text-linked, same sub-industry             excess +0.963% [+0.773, +1.132]  placebo -0.015%
+pooled not text-linked, same sub-industry         excess +0.490% [+0.282, +0.700]  placebo -0.076%
+pooled not text-linked, different sector          excess -0.149% [-0.180, -0.118]  placebo -0.003%
+pooled text minus not text                        excess +0.264% [+0.192, +0.334]  placebo +0.016%
+pooled same sub-industry minus different sector   excess +0.957% [+0.778, +1.127]  placebo -0.036%
+pooled text minus not text, within same sub-industry excess +0.473% [+0.221, +0.700]  placebo +0.061%
+pooled text minus not text, within different sectors excess -0.044% [-0.114, +0.028]  placebo +0.030%
+Q2 relation types (main: confidence >= 0.7); typed links: supplier/customer 90, competitor 57, partner 69
+  [same sub-industry] supplier/customer          pairs    19 (links   11, sources  16)  excess +1.073% [+0.439%, +1.911%]  placebo -0.071%  minus unlinked +0.638% [-0.041%, +1.510%]  TOO SMALL TO INTERPRET
+  [same sub-industry] customer news → supplier   pairs     8 (links    8, sources   7)  excess +0.924% [+0.281%, +1.668%]  placebo -0.088%  minus unlinked +0.489% [-0.162%, +1.275%]  TOO SMALL TO INTERPRET
+  [same sub-industry] supplier news → customer   pairs    11 (links   11, sources   9)  excess +1.181% [+0.148%, +2.606%]  placebo -0.059%  minus unlinked +0.746% [-0.263%, +2.189%]  TOO SMALL TO INTERPRET
+  [same sub-industry] competitor                 pairs    45 (links   26, sources  28)  excess +0.909% [+0.544%, +1.250%]  placebo -0.026%  minus unlinked +0.474% [+0.063%, +0.841%]
+  [same sub-industry] partner                    pairs    17 (links   10, sources  13)  excess +1.256% [+0.588%, +1.834%]  placebo +0.163%  minus unlinked +0.821% [+0.146%, +1.446%]  TOO SMALL TO INTERPRET
+  [same sub-industry] co-mentioned only          pairs   307 (links  168, sources  93)  excess +0.955% [+0.764%, +1.132%]  placebo -0.015%  minus unlinked +0.520% [+0.278%, +0.742%]
+  [same sub-industry] unlinked                   pairs   176 (links  127, sources  75)  excess +0.435% [+0.232%, +0.636%]  placebo -0.077%
+  [different sector] supplier/customer          pairs    20 (links   12, sources  17)  excess -0.137% [-0.657%, +0.347%]  placebo +0.269%  minus unlinked +0.012% [-0.515%, +0.498%]
+  [different sector] customer news → supplier   pairs     8 (links    8, sources   7)  excess -0.004% [-0.841%, +0.664%]  placebo +0.362%  minus unlinked +0.145% [-0.690%, +0.812%]  TOO SMALL TO INTERPRET
+  [different sector] supplier news → customer   pairs    12 (links   12, sources  10)  excess -0.226% [-0.893%, +0.471%]  placebo +0.206%  minus unlinked -0.077% [-0.752%, +0.619%]  TOO SMALL TO INTERPRET
+  [different sector] competitor                 pairs     0 (links    0, sources   0)  excess    n/a   [   n/a  ,    n/a  ]  placebo    n/a    minus unlinked    n/a   [   n/a  ,    n/a  ]  TOO SMALL TO INTERPRET
+  [different sector] partner                    pairs    13 (links    8, sources  10)  excess -0.257% [-1.083%, +0.270%]  placebo +0.512%  minus unlinked -0.108% [-0.945%, +0.419%]  TOO SMALL TO INTERPRET
+  [different sector] co-mentioned only          pairs  1218 (links  661, sources 109)  excess -0.193% [-0.267%, -0.119%]  placebo +0.022%  minus unlinked -0.044% [-0.113%, +0.027%]
+  [different sector] unlinked                   pairs  9381 (links 5972, sources 114)  excess -0.149% [-0.180%, -0.118%]  placebo -0.004%
+Q2 relation types (all_confidence: confidence >= 0); typed links: supplier/customer 93, competitor 58, partner 70
+  [same sub-industry] minus unlinked: supplier/customer +0.571% [-0.110%, +1.476%]; customer news → supplier +0.486% [-0.166%, +1.275%] (too small); supplier news → customer +0.628% [-0.333%, +2.189%] (too small); competitor +0.470% [+0.055%, +0.841%]; partner +0.746% [+0.132%, +1.310%] (too small); co-mentioned only +0.519% [+0.270%, +0.746%]
+  [different sector] minus unlinked: supplier/customer +0.012% [-0.515%, +0.498%]; customer news → supplier +0.145% [-0.690%, +0.812%] (too small); supplier news → customer -0.077% [-0.752%, +0.619%] (too small); competitor    n/a   [   n/a  ,    n/a  ] (too small); partner -0.108% [-0.945%, +0.419%] (too small); co-mentioned only -0.044% [-0.113%, +0.027%]
+Q4 network              hit 60.0% [58.1%, 62.1%]  portfolio 64.3% [60.8%, 67.7%]  day-1 49.6%  events 733
+Q4 network_fdr_only     hit 63.3% [60.1%, 66.5%]  portfolio 67.0% [62.7%, 71.3%]  day-1 50.3%  events 512
+Q4 price_correlation    hit 65.6% [63.1%, 67.7%]  portfolio 69.7% [66.4%, 72.9%]  day-1 49.5%  events 733
+Q4 random               hit 49.8% [47.7%, 51.9%]  portfolio 50.9% [47.3%, 54.3%]  day-1 50.1%  events 733
+Q4 same_sector_random   hit 56.5% [54.4%, 58.6%]  portfolio 57.4% [53.9%, 60.7%]  day-1 49.5%  events 733
+Q4 same_sub_industry    hit 62.2% [59.8%, 64.7%]  portfolio 67.7% [64.1%, 71.1%]  day-1 48.5%  events 688
+[PASS] [shock] random baseline hit rate ~50%: 49.8% [47.7%, 51.9%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - price_correlation (hit_rate): -5.5 pts [-7.9, -3.0]
+Q4: network - price_correlation (portfolio_hit_rate): -5.5 pts [-9.3, -1.5]
+Q4: network - price_correlation (hit_rate_day1): +0.2 pts [-2.2, +2.3]
+Q4: same_sub_industry - random (hit_rate): +12.5 pts [+9.2, +15.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +17.4 pts [+12.1, +22.5]
+Q4: same_sub_industry - random (hit_rate_day1): -1.3 pts [-4.2, +1.7]
+Q4: same_sub_industry - same_sector_random (hit_rate): +5.8 pts [+2.9, +8.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): +10.0 pts [+5.7, +14.4]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.9 pts [-3.5, +1.8]
+Q4: same_sub_industry - price_correlation (hit_rate): -3.7 pts [-6.3, -1.3]
+Q4: same_sub_industry - price_correlation (portfolio_hit_rate): -2.6 pts [-6.7, +1.3]
+Q4: same_sub_industry - price_correlation (hit_rate_day1): -1.1 pts [-3.5, +1.4]
+Q4: same_sub_industry - network (hit_rate): +1.4 pts [-1.2, +4.2]
+Q4: same_sub_industry - network (portfolio_hit_rate): +2.8 pts [-1.5, +7.7]
+Q4: same_sub_industry - network (hit_rate_day1): -1.0 pts [-3.9, +1.8]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +7.6%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: no network prediction (none of ['SIVB', 'FRC', 'SBNY', 'PACW'] has enough 2021-2022 events)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.6%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: True (2023-05-25 +)
+Q5 Nvidia earnings: predicted top-10 ['MPWR', 'MRVL', 'AMAT', 'LRCX', 'AMD', 'KLAC', 'ADI', 'TER', 'ADBE', 'ZBRA']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 4 (random 0.7), Spearman 0.48 (null 95th pct 0.14)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 5.1%, earnings 5.9%, guidance 4.6%, legal 4.1%, merger 4.5%, other 5.6%, policy 5.7%, product_launch 6.2%
+========== Sentiment events (sentiment) ==========
+Q1: 18 edges among 29 companies (placebo/null run: 0 edges)
+Q1: top influencer PWR, top follower GLW
+Q2 (relation network): overlap 0 of 181 text pairs; null mean 0.0, z = -0.12
+Q2 (comention): overlap 0 of 1758 text pairs; null mean 1.6, z = -1.42
+Q3: NMI(communities, sectors) = 0.33 vs shuffled-label null 0.30 (95th pct 0.41); 8 communities
+Q3: cross-sector share of edges 67% vs 66% of all tested pairs
+pooled same sub-industry                          excess +0.076% [+0.001, +0.148]  placebo -0.006%
+pooled same sector, other sub-industry            excess +0.011% [-0.023, +0.044]  placebo -0.016%
+pooled different sector                           excess -0.023% [-0.041, -0.003]  placebo +0.011%
+pooled linked in news text                        excess -0.000% [-0.029, +0.026]  placebo -0.015%
+pooled not linked in news text                    excess -0.011% [-0.017, -0.004]  placebo +0.006%
+pooled text-linked, different sector              excess -0.042% [-0.083, +0.002]  placebo +0.015%
+pooled text-linked, same sub-industry             excess +0.133% [+0.037, +0.223]  placebo -0.058%
+pooled not text-linked, same sub-industry         excess -0.020% [-0.121, +0.070]  placebo +0.082%
+pooled not text-linked, different sector          excess -0.021% [-0.038, -0.001]  placebo +0.011%
+pooled text minus not text                        excess +0.011% [-0.024, +0.043]  placebo -0.020%
+pooled same sub-industry minus different sector   excess +0.099% [+0.012, +0.179]  placebo -0.018%
+pooled text minus not text, within same sub-industry excess +0.153% [+0.040, +0.279]  placebo -0.141%
+pooled text minus not text, within different sectors excess -0.021% [-0.066, +0.022]  placebo +0.004%
+Q2 relation types (main: confidence >= 0.7); typed links: supplier/customer 90, competitor 57, partner 69
+  [same sub-industry] supplier/customer          pairs    19 (links   11, sources  16)  excess -0.048% [-0.424%, +0.249%]  placebo -0.188%  minus unlinked -0.027% [-0.396%, +0.284%]  TOO SMALL TO INTERPRET
+  [same sub-industry] customer news → supplier   pairs     8 (links    8, sources   7)  excess -0.141% [-0.887%, +0.483%]  placebo -0.062%  minus unlinked -0.119% [-0.869%, +0.502%]  TOO SMALL TO INTERPRET
+  [same sub-industry] supplier news → customer   pairs    11 (links   11, sources   9)  excess +0.019% [-0.359%, +0.292%]  placebo -0.279%  minus unlinked +0.041% [-0.341%, +0.342%]  TOO SMALL TO INTERPRET
+  [same sub-industry] competitor                 pairs    46 (links   28, sources  30)  excess +0.180% [+0.006%, +0.336%]  placebo -0.144%  minus unlinked +0.202% [+0.006%, +0.384%]
+  [same sub-industry] partner                    pairs    18 (links   10, sources  14)  excess +0.170% [-0.065%, +0.406%]  placebo -0.136%  minus unlinked +0.191% [-0.048%, +0.441%]  TOO SMALL TO INTERPRET
+  [same sub-industry] co-mentioned only          pairs   349 (links  186, sources 106)  excess +0.137% [+0.035%, +0.227%]  placebo -0.031%  minus unlinked +0.158% [+0.046%, +0.288%]
+  [same sub-industry] unlinked                   pairs   231 (links  149, sources  89)  excess -0.022% [-0.122%, +0.071%]  placebo +0.089%
+  [different sector] supplier/customer          pairs    19 (links   13, sources  17)  excess +0.183% [-0.014%, +0.399%]  placebo +0.357%  minus unlinked +0.204% [+0.009%, +0.427%]  TOO SMALL TO INTERPRET
+  [different sector] customer news → supplier   pairs     6 (links    6, sources   6)  excess +0.227% [-0.021%, +0.460%]  placebo +0.773%  minus unlinked +0.248% [-0.000%, +0.483%]  TOO SMALL TO INTERPRET
+  [different sector] supplier news → customer   pairs    13 (links   13, sources  11)  excess +0.162% [-0.124%, +0.485%]  placebo +0.100%  minus unlinked +0.183% [-0.097%, +0.507%]  TOO SMALL TO INTERPRET
+  [different sector] competitor                 pairs     0 (links    0, sources   0)  excess    n/a   [   n/a  ,    n/a  ]  placebo    n/a    minus unlinked    n/a   [   n/a  ,    n/a  ]  TOO SMALL TO INTERPRET
+  [different sector] partner                    pairs    14 (links    8, sources  11)  excess -0.343% [-0.928%, +0.106%]  placebo -0.024%  minus unlinked -0.322% [-0.910%, +0.130%]  TOO SMALL TO INTERPRET
+  [different sector] co-mentioned only          pairs  1364 (links  747, sources 124)  excess -0.040% [-0.082%, +0.003%]  placebo +0.013%  minus unlinked -0.019% [-0.063%, +0.026%]
+  [different sector] unlinked                   pairs 11127 (links 6826, sources 131)  excess -0.021% [-0.038%, -0.001%]  placebo +0.011%
+Q2 relation types (all_confidence: confidence >= 0); typed links: supplier/customer 93, competitor 58, partner 70
+  [same sub-industry] minus unlinked: supplier/customer -0.042% [-0.395%, +0.242%]; customer news → supplier -0.120% [-0.870%, +0.502%] (too small); supplier news → customer +0.010% [-0.341%, +0.272%] (too small); competitor +0.200% [+0.005%, +0.383%]; partner +0.159% [-0.061%, +0.389%]; co-mentioned only +0.158% [+0.045%, +0.289%]
+  [different sector] minus unlinked: supplier/customer +0.204% [+0.009%, +0.427%] (too small); customer news → supplier +0.248% [-0.000%, +0.483%] (too small); supplier news → customer +0.183% [-0.097%, +0.507%] (too small); competitor    n/a   [   n/a  ,    n/a  ] (too small); partner -0.322% [-0.910%, +0.130%] (too small); co-mentioned only -0.019% [-0.063%, +0.026%]
+Q4 network              hit 49.9% [48.6%, 51.2%]  portfolio 50.7% [48.5%, 52.9%]  day-1 50.0%  events 1849
+Q4 network_fdr_only     hit 48.2% [41.3%, 55.1%]  portfolio 49.0% [42.3%, 56.1%]  day-1 47.2%  events 196
+Q4 price_correlation    hit 49.1% [47.7%, 50.8%]  portfolio 48.9% [46.5%, 51.2%]  day-1 48.5%  events 1760
+Q4 random               hit 49.5% [48.1%, 50.8%]  portfolio 49.2% [46.8%, 51.5%]  day-1 50.2%  events 1844
+Q4 same_sector_random   hit 49.5% [48.0%, 50.8%]  portfolio 49.6% [47.3%, 52.0%]  day-1 49.2%  events 1846
+Q4 same_sub_industry    hit 50.0% [48.4%, 51.7%]  portfolio 49.6% [47.3%, 52.0%]  day-1 48.4%  events 1708
+[PASS] [sentiment] random baseline hit rate ~50%: 49.5% [48.1%, 50.8%]
+Q4: NO EVIDENCE network beats baseline
+Q4: network - same_sector_random (hit_rate): +0.5 pts [-1.4, +2.3]
+Q4: network - same_sector_random (portfolio_hit_rate): +1.1 pts [-2.2, +4.2]
+Q4: network - same_sector_random (hit_rate_day1): +0.8 pts [-1.1, +2.6]
+Q4: same_sub_industry - random (hit_rate): +0.4 pts [-1.7, +2.5]
+Q4: same_sub_industry - random (portfolio_hit_rate): +0.1 pts [-3.2, +3.3]
+Q4: same_sub_industry - random (hit_rate_day1): -1.8 pts [-3.9, +0.3]
+Q4: same_sub_industry - same_sector_random (hit_rate): +0.6 pts [-1.4, +2.5]
+Q4: same_sub_industry - same_sector_random (portfolio_hit_rate): -0.1 pts [-3.3, +2.8]
+Q4: same_sub_industry - same_sector_random (hit_rate_day1): -0.8 pts [-2.8, +1.1]
+Q4: same_sub_industry - network (hit_rate): +0.1 pts [-2.0, +2.0]
+Q4: same_sub_industry - network (portfolio_hit_rate): -0.9 pts [-4.2, +2.2]
+Q4: same_sub_industry - network (hit_rate_day1): -1.4 pts [-3.5, +0.7]
+Q5 SVB collapse: sub-industry of FRC (Regional Banks, 7 firms) moved +32.3% in the news direction (random groups 95th pct +9.3%); 5 of the actual top-10 (random 0.5)
+Q5 SVB collapse: source SBNY, event in window: True (2023-03-10 +)
+Q5 SVB collapse: predicted top-10 ['SWKS', 'DAL', 'FSLR', 'AVY', 'J', 'WAB', 'LUV', 'MSI', 'RSG', 'ROL']
+Q5 SVB collapse: actual top-10    ['PACW', 'KEY', 'TFC', 'USB', 'HBAN', 'FITB', 'BE', 'URI', 'CFG', 'MOS']
+Q5 SVB collapse: overlap 0 (random 0.7), Spearman -0.14 (null 95th pct 0.14)
+Q5 Nvidia earnings: sub-industry of NVDA (Semiconductors, 12 firms) moved +7.0% in the news direction (random groups 95th pct +2.7%); 4 of the actual top-10 (random 0.8)
+Q5 Nvidia earnings: source NVDA, event in window: False (none)
+Q5 Nvidia earnings: predicted top-10 ['BE', 'AMD', 'JBL', 'KLAC', 'CRM', 'OKTA', 'ON', 'AMAT', 'ADSK', 'VRT']
+Q5 Nvidia earnings: actual top-10    ['MRVL', 'MPWR', 'ANET', 'VRT', 'AVGO', 'AMD', 'COHR', 'LITE', 'ADBE', 'WDAY']
+Q5 Nvidia earnings: overlap 2 (random 0.7), Spearman 0.28 (null 95th pct 0.13)
+spread: share of companies with |CAR|>2sd on an average day 3.8%; by type: contract_order 3.2%, earnings 5.2%, guidance 3.5%, legal 3.7%, merger 3.4%, other 3.8%, policy 3.6%, product_launch 3.9%
+
+--- DIAGNOSTICS 5_figures (2026-11-27 12:43, 0.7 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, relations.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 13_relations, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 12:43, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 5_figures (2026-11-27 12:44, 0.6 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, relations.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 13_relations, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 12:44, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 7 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 5_figures (2026-11-27 13:56, 0.6 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, overlap.json, pooled.json, prediction.json, relations.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 13_relations, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 13:56, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 9 KB, cases.html 9 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 8 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 6 KB, about.html 4 KB
+
+--- DIAGNOSTICS 5_figures (2026-11-27 14:21, 0.6 min) ---
+chart data written: cases.json, coverage.json, hidden.json, network.json, nvidia_story.json, overlap.json, pooled.json, prediction.json, relations.json, sentcheck.json, spread.json
+paper figures (PNG + PDF): 01_news_per_month, 02_sentiment_check, 03_network_shock, 03_network_sentiment, 05_overlap_null, 11_pooled, 13_relations, 06_cross_sector, 07_prediction, 08_case_studies, 12_sub_industry_cases, 09_spread_by_type, 10_words
+[PASS] chart data has no missing values: none missing
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 14:21, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 10 KB, cases.html 14 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 8 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 11 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 14:23, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs/  pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 10 KB, cases.html 14 KB, about.html 6 KB
+docs2/ pages: index.html 8 KB, method.html 8 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 11 KB, about.html 4 KB
+
+--- DIAGNOSTICS 6_build_site (2026-11-27 20:20, 0.0 min) ---
+[PASS] chart data used by the site exists: all present
+docs_full/ pages: index.html 10 KB, method.html 10 KB, network.html 10 KB, text-sectors.html 14 KB, prediction.html 10 KB, cases.html 14 KB, about.html 6 KB
+docs/      pages: index.html 8 KB, method.html 8 KB, network.html 9 KB, text-sectors.html 11 KB, prediction.html 6 KB, cases.html 11 KB, about.html 4 KB

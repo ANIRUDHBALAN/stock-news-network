@@ -1,0 +1,1 @@
+{"labelled":false,"bars":[{"label":"FinBERT vs lexicon","value":0.67,"baseline":false},{"label":"Chance agreement","value":0.512,"baseline":true},{"label":"FinBERT sign vs shock-day return","value":0.711891,"baseline":false},{"label":"Coin flip","value":0.5,"baseline":true}]}

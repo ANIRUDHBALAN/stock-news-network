@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Which stocks move when another company has news?</h1>
+  <p>We studied US companies ({{ r.data.companies_label }}), {{ "{:,}".format(r.data.n_news_rows) }} news headlines and daily stock prices from 2021 to 2023.
+  The question: when one company has news, which other companies' stocks react, and can the news text tell us which ones?</p>
+  <a class="cta" href="#findings">Main findings ↓</a>
+</section>
+
+{% for m in modes %}{% set P = r.modes[m].pooled.real %}{% set q4 = r.modes[m].q4.methods %}
+<div class="stats by-mode" data-mode="{{ m }}">
+  <div class="stat"><div class="value">{{ r.modes[m].q1.n_edges }}</div><div class="label">links found<br><span class="muted">{{ r.modes[m].q1.placebo_edges }} on random days</span></div></div>
+  <div class="stat"><div class="value">{{ pp(P["same sub-industry minus different sector"].mean) }}</div><div class="label">extra move of companies<br>in the same sub-industry</div></div>
+  <div class="stat"><div class="value">{{ pct(q4.same_sub_industry.hit_rate.mean) }}</div><div class="label">correct direction in 2023<br><span class="muted">a coin flip gives 50%</span></div></div>
+</div>
+{% endfor %}
+
+<h2 id="findings">Main findings</h2>
+{% for m in modes %}{% set P = r.modes[m].pooled.real %}{% set sub = P["same sub-industry minus different sector"] %}
+{% set tw = P["text minus not text, within same sub-industry"] %}{% set ta = P["text minus not text, within different sectors"] %}
+{% set ns = namespace(day1=false, day01=false) %}{% for k, v in r.modes[m].q4.methods.items() if k != "random" %}{% if v.hit_rate_day1.lo is not none and v.hit_rate_day1.lo > 0.5 %}{% set ns.day1 = true %}{% endif %}{% if v.hit_rate.lo is not none and v.hit_rate.lo > 0.5 %}{% set ns.day01 = true %}{% endif %}{% endfor %}
+<ol class="findings by-mode" data-mode="{{ m }}">
+  <li><span class="n">1</span>{% if sub.lo > 0 %}<b>Companies in the same sub-industry react the most.</b><span class="t">On another company's news day they move {{ pp(sub.mean) }} more than companies in other sectors.</span>{% else %}<b>There is no clear difference between sectors.</b>{% endif %}</li>
+  <li><span class="n">2</span>{% if tw.lo > 0 and ta.lo <= 0 %}<b>The news text helps a little, but only within a sub-industry.</b><span class="t">Companies that are often mentioned together react more, but we find no hidden links between different sectors.</span>{% elif ta.lo > 0 %}<b>The news text reveals links between sectors.</b>{% else %}<b>The news text does not add useful information.</b>{% endif %}</li>
+  <li><span class="n">3</span>{% if ns.day1 %}<b>Some next-day moves can be predicted.</b>{% else %}<b>Next-day moves cannot be predicted.</b><span class="t">{% if ns.day01 %}Related stocks move on the same day as the news. {% endif %}No method predicts the following day better than chance.</span>{% endif %}</li>
+</ol>
+{% endfor %}
+<p class="small">The <b>Events</b> switch at the top chooses what counts as news. <b>Shock</b>: the company's stock rose or fell sharply on a day with news.
+<b>Sentiment</b>: the headlines were clearly positive or negative. All pages follow this choice.</p>
+
+<h2>How a ripple works</h2>
+<svg viewBox="0 0 720 200" width="100%" role="img" aria-labelledby="idea-t">
+  <title id="idea-t">News about company X reaches a supplier in another sector and a peer in the same sector</title>
+  <defs><marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0a0a0a"/></marker></defs>
+  <text x="10" y="96" font-size="16" fill="#0a0a0a" font-weight="500">News</text>
+  <text x="10" y="118" font-size="13" fill="#8c8c8c">"X wins a big order"</text>
+  <line x1="150" y1="100" x2="262" y2="100" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <circle cx="310" cy="100" r="40" fill="#0a0a0a"/>
+  <text x="310" y="107" text-anchor="middle" font-size="20" fill="#fff" font-weight="500">X</text>
+  <line x1="352" y1="86" x2="512" y2="48" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="352" y1="114" x2="512" y2="152" stroke="#0a0a0a" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="524" y="44" font-size="16" fill="#0a0a0a" font-weight="500">Supplier, other sector</text>
+  <text x="524" y="64" font-size="13" fill="#8c8c8c">hidden link</text>
+  <text x="524" y="150" font-size="16" fill="#0a0a0a" font-weight="500">Peer, same sector</text>
+  <text x="524" y="170" font-size="13" fill="#8c8c8c">obvious link</text>
+</svg>
+<p class="small">Example: a bigger railway budget lifts railway stocks, but also the steel supplier.
+We call it a link from X to Y when Y's stock moves more than usual on the days X has news.</p>
+
+<h2>Pages</h2>
+<div class="links">
+  <a href="method.html" data-page="method.html"><div class="t">Data and method</div><div class="d">The data, and how we test a link.</div></a>
+  <a href="network.html" data-page="network.html"><div class="t">The network</div><div class="d">Which companies react to which.</div></a>
+  <a href="text-sectors.html" data-page="text-sectors.html"><div class="t">Text and sectors</div><div class="d">Does the news text find the links?</div></a>
+  <a href="prediction.html" data-page="prediction.html"><div class="t">Prediction</div><div class="d">Testing the links on 2023.</div></a>
+  <a href="cases.html" data-page="cases.html"><div class="t">Case studies</div><div class="d">SVB and Nvidia in 2023.</div></a>
+  <a href="about.html" data-page="about.html"><div class="t">About</div><div class="d">Limitations and sources.</div></a>
+</div>
+{% endblock %}

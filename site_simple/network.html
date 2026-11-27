@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<section class="pagehead"><h1>The network</h1><p>Which companies react when another company has news?</p></section>
+
+{% for m in modes %}{% set q = r.modes[m].q1 %}
+<p class="answer by-mode" data-mode="{{ m }}">{% if q.n_edges > 0 %}We find {{ q.n_edges }} links between {{ q.n_nodes_with_edges }} companies.
+In {{ q.n_positive }} of them the second company moves in the same direction as the news, in {{ q.n_negative }} in the opposite direction.{% else %}No link passes the test.{% endif %}
+<span class="tag">{{ r.mode_labels[m] | lower }}</span></p>
+{% endfor %}
+
+<div class="card wide" data-explorable="network">
+  <div class="controls">
+    {{ ui.seg("links", "links", [("all", "all"), ("with", "same direction"), ("against", "opposite")], "all") }}
+    {{ ui.seg("color", "colour", [("sector", "sector"), ("community", "community")], "sector") }}
+    <span class="ctl">min. strength <input type="range" min="0" max="10" step="0.1" value="0" aria-label="Show only links at least this strong"><span class="val">–</span></span>
+    <span class="ctl"><input type="search" list="nr-tickers" placeholder="Find a company, e.g. NVDA" aria-label="Find a company"><datalist id="nr-tickers"></datalist></span>
+  </div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Reaction network, 2021-2022</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Companies that move the most others</h3><ol class="names"></ol></div>
+  </div>
+  <div class="readout">{{ ui.tile("nodes", "Companies") }}{{ ui.tile("links", "Links") }}{{ ui.tile("meank", "Links per company") }}{{ ui.tile("cross", "Between sectors") }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each symbol is a company; the shape and colour show its sector. An arrow from X to Y means Y reacts to X's news.
+  Blue arrows: Y moves in the same direction. Red arrows: Y moves in the opposite direction.</dd>
+  <dt>Try</dt><dd>Type <b>NVDA</b> in the search box to highlight Nvidia and its neighbours. Move the strength slider to the right to keep only the strongest links. Hover over a company or arrow to see the numbers.</dd>
+  <dt>What it means</dt><dd>{% for m in modes %}<span class="by-mode" data-mode="{{ m }}">{% set q = r.modes[m].q3 %}{% if q.cross_sector_share is not none %}{{ pct(1 - q.cross_sector_share) }} of the links connect companies in the same sector. For randomly chosen pairs this would be {{ pct(1 - q.cross_sector_share_all_pairs) }}.{% endif %}</span>{% endfor %}</dd>
+</dl>
+
+<h2>Degree distribution</h2>
+<p>How many links does each company have, and are there a few companies with many links? We compare the network with a random network that has the same average number of links per company.</p>
+<div class="card wide" data-explorable="degree" data-src="network">
+  <div class="controls">
+    {{ ui.seg("deg", "links", [("in", "incoming"), ("out", "outgoing"), ("total", "total")], "in") }}
+    {{ ui.seg("ax", "axes", [("lin", "linear"), ("log", "log")], "log") }}
+    {{ ui.seg("bin", "points", [("raw", "raw"), ("binned", "binned")], "raw") }}
+    {{ ui.seg("ref", "reference", [("none", "none"), ("poisson", "random network")], "poisson") }}
+  </div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Share of companies with k links</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Companies with the most links</h3><ol class="names"></ol></div>
+  </div>
+  <div class="readout">{{ ui.tile("nodes", "Companies (all selected)") }}{{ ui.tile("links", "Links") }}{{ ui.tile("maxk", "Most links") }}{{ ui.tile("meank", "Average") }}{{ ui.tile("zero", "Without links") }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Blue dots show our companies, the green line a random network with the same average. <b>Incoming</b> counts the companies a company reacts to; <b>outgoing</b> counts the companies that react to it.</dd>
+  <dt>What it means</dt><dd>Blue dots to the right of where the green line ends are hubs: companies with many more links than a random network would produce.</dd>
+</dl>
+{% endblock %}

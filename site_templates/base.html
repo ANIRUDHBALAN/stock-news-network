@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-default-mode="{{ primary }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ page_title }}{% endblock %} · News Ripples</title>
+<meta name="description" content="When one company gets news, which other stocks move? A network study of S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  // choose the event definition before anything renders: ?mode= first, then the last choice, then the default
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      {% for file, name in pages %}<a href="{{ file }}" data-page="{{ file }}"{% if file == page %} aria-current="page"{% endif %}>{{ name }}</a>
+      {% endfor %}
+    </nav>
+    <div class="modeswitch">events
+      <span class="seg" id="mode-seg" role="group" aria-label="News event definition">
+        <button type="button" data-v="shock" aria-pressed="false" title="Big own price move on a news day">shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="Strong FinBERT headline sentiment">sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+{% if r.config.quick %}<p class="warn">Quick test run on {{ r.data.n_companies }} companies. These are not the final results.</p>{% endif %}
+{% block content %}{% endblock %}
+<nav class="pager" aria-label="Previous and next page">
+  <span>{% if prev %}<a href="{{ prev[0] }}" data-page="{{ prev[0] }}">← {{ prev[1] }}</a>{% endif %}</span>
+  <span>{% if next %}<a href="{{ next[0] }}" data-page="{{ next[0] }}">{{ next[1] }} →</a>{% endif %}</span>
+</nav>
+<footer>Built {{ built }} from results/results.json · DTU 02805 Social Graphs and Interactions, final project · not investment advice.</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

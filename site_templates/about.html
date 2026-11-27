@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<h1>About</h1>
+
+<h2 id="limits" style="margin-top:20px">Limitations</h2>
+<ul>
+<li><b>Foreign suppliers are missing.</b> TSMC, Samsung, ASML and Foxconn are not in the S&amp;P 500, so many real supply links can't appear.</li>
+<li><b>Survivorship.</b> The company list is today's S&amp;P 500. Firms that left the index (SVB among them) are only partly covered.</li>
+<li><b>Many tests.</b> {% set ns = namespace(mx=0) %}{% for m in modes %}{% if r.modes[m].q1.n_pairs_tested > ns.mx %}{% set ns.mx = r.modes[m].q1.n_pairs_tested %}{% endif %}{% endfor %}We test up to {{ "{:,}".format(ns.mx) }} pairs per event definition. The false-discovery correction and the placebo run limit false links but cannot remove them.</li>
+<li><b>Earnings-season clustering.</b> Many companies report in the same weeks, so some "reactions" may be shared earnings-season moves.</li>
+<li><b>Correlation is not causation.</b> A link says Y tends to move when X has news, not that X's news causes the move.</li>
+<li><b>Shock links include same-day co-movement.</b> A shock event is a day on which the company itself moved a lot, so peers hit by the same
+industry-wide news count as reacting. The next-day scores on the Prediction tab show how much of the shock signal is a genuine ripple.</li>
+<li><b>Busy news days are diluted</b> (sentiment events). An event needs the <i>average</i> headline score of the day to pass {{ r.config.event_threshold }}.
+On busy days many neutral headlines (analyst notes, transcripts) pull the average down, so some big news days are missed{% if not r.modes.sentiment.q5.nvda.has_event %}, Nvidia's earnings among them{% endif %}.
+FinBERT also misreads some market headlines.</li>
+<li><b>News coverage is uneven.</b> Large companies get far more headlines, so they have more events and more power to show links.</li>
+<li>This is a course project, <b>not investment advice</b>.</li>
+</ul>
+
+<h2 id="reproduce">Reproduce</h2>
+<pre>python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python run_all.py --quick         # 30 companies, fast test
+python run_all.py                 # full run
+python -m http.server 8000 --directory docs   # preview at http://localhost:8000</pre>
+<p>All code, settings (<code>config.py</code>) and result files (<code>results/</code>) are in the repository.
+The charts on this site are drawn with D3 from small JSON files in <code>docs/data/</code>, which the pipeline writes from <code>results/</code>.</p>
+
+<h2 id="refs">References</h2>
+<ul>
+<li>Cohen, L. &amp; Frazzini, A. (2008). Economic Links and Predictable Returns. <i>Journal of Finance</i>, 63(4), 1977-2011.</li>
+<li>Dong, Z., Fan, X. &amp; Peng, Z. (2024). FNSPID: A Comprehensive Financial News Dataset in Time Series. arXiv:2402.06698.</li>
+<li>Araci, D. (2019). FinBERT: Financial Sentiment Analysis with Pre-trained Language Models. arXiv:1908.10063.</li>
+<li>Loughran, T. &amp; McDonald, B. (2011). When Is a Liability Not a Liability? <i>Journal of Finance</i>, 66(1), 35-65.</li>
+<li>Blondel, V. et al. (2008). Fast unfolding of communities in large networks (Louvain). <i>J. Stat. Mech.</i></li>
+<li>Benjamini, Y. &amp; Hochberg, Y. (1995). Controlling the false discovery rate. <i>JRSS B</i>, 57(1), 289-300.</li>
+<li>Monroe, B., Colaresi, M. &amp; Quinn, K. (2008). Fightin' Words. <i>Political Analysis</i>, 16(4), 372-403.</li>
+<li>DTU 02805 Social Graphs and Interactions, course material and explorables (the visual style of this site follows them).</li>
+</ul>
+
+{% endblock %}

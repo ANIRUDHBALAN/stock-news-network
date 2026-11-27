@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% import "macros.html" as ui %}
+{% block content %}
+<section class="pagehead"><h1>Data and method</h1><p>Where the data comes from, and how we decide whether a link between two companies is real.</p></section>
+
+<h2>Data</h2>
+<ul class="points">
+  <li><b>{{ "{:,}".format(r.data.n_news_rows) }} news headlines</b> from Nasdaq.com (the FNSPID dataset), 2021 to 2023.</li>
+  <li><b>Companies: {{ r.data.companies_label }}.</b> S&amp;P 500 companies in technology, industrials and materials, plus the large banks.</li>
+  <li>We only use headlines that <b>mention the company by name</b>.</li>
+</ul>
+
+<div class="card wide" data-explorable="coverage">
+  <div class="controls">{{ ui.seg("view", "show", [("all", "all"), ("sector", "by sector")], "all") }}</div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Headlines per month</h3><div class="legend"></div><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Companies with the most headlines</h3><ol class="names"></ol></div>
+  </div>
+  <div class="readout">{{ ui.tile("headlines", "Headlines") }}{{ ui.tile("companies", "Companies: selected / with 2021–23 prices") }}{{ ui.tile("events", "News events") }}{{ ui.tile("text", "With article text") }}</div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each bar is one month of headlines. Choose <b>by sector</b> to split the bars by industry. Hover over a bar to see the count.</dd>
+  {% set yv = r.data.news_per_year.values() | list %}
+  <dt>What it means</dt><dd>Headlines per year: {% for y, n in r.data.news_per_year.items() %}{{ y }}: {{ "{:,}".format(n) }}{{ ", " if not loop.last else "." }}{% endfor %}
+  {% if yv | length > 1 and yv[-1] > yv[0] %}Coverage grows over time, so later years have more weight in the results.{% endif %}</dd>
+</dl>
+<details><summary>Gaps in the data</summary>
+<p>{% if r.data.companies_without_news %}The dataset has no headlines for {{ r.data.companies_without_news | length }} of the companies ({{ r.data.companies_without_news | join(", ") }}).{% endif %}
+{% if r.data.missing_price_files %} Stock prices are missing for {{ r.data.missing_price_files | join(", ") }}.{% endif %}
+{% if r.data.share_date_only_timestamps is defined %} {{ pct(r.data.share_date_only_timestamps) }} of the headlines have a date but no time, so for each news item we look at two days: the news day and the day after.{% endif %}</p>
+</details>
+
+<h2>Two definitions of a news event</h2>
+<table>
+  <tr><th></th><th>Shock</th><th>Sentiment</th></tr>
+  <tr><td>A company-day counts as an event when</td><td>the stock rose or fell sharply (more than {{ r.config.shock_sd }} times its normal daily move) and a headline names the company</td><td>the headlines that day were clearly positive or negative, according to the FinBERT language model</td></tr>
+  <tr><td>Number of events</td>{% for m in modes %}<td>{{ "{:,}".format(r.nlp.events[m].n_events) }}</td>{% endfor %}</tr>
+</table>
+<p class="small">Shock events also include days when a whole industry moved together. Shock results therefore show which stocks move together, which is not always the same as news spreading.</p>
+
+<h2>How we test a link</h2>
+<ol class="steps">
+  <li><b>Remove market-wide moves.</b> Each day, we subtract the average move of all companies, so that only company-specific moves remain.</li>
+  <li><b>Measure the reaction.</b> For each pair of companies X and Y, we measure how much Y moves in the same direction as X's news, on the news day and the day after.</li>
+  <li><b>Compare with chance.</b> We repeat the measurement on {{ r.config.n_null }} sets of random days without news. A link is kept only if it is clearly stronger than on random days, after correcting for the large number of pairs tested.</li>
+</ol>
+{% for m in modes %}<p class="small by-mode" data-mode="{{ m }}"><b>Check:</b> when we run the same test on fake news days (the real dates shifted by several months),
+it finds {{ r.modes[m].network.placebo_edges }} links, compared with {{ r.modes[m].network.n_edges }} on the real days.</p>{% endfor %}
+
+<h2>How reliable is the sentiment model?</h2>
+<div class="card" data-explorable="sentcheck">
+  <div class="panels one"><div class="panel"><h3 class="ph">Agreement checks</h3><div class="legend"></div><svg class="chart"></svg></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Blue bars show how often FinBERT agrees with another source. Grey bars show the agreement we would expect by chance.</dd>
+  {% set ag = r.nlp.events.agreement %}
+  <dt>What it means</dt><dd>{% if ag %}On days with a large price move, FinBERT's positive or negative label matches the direction of the move {{ pct(ag.finbert_sign_matches_return) }} of the time, compared with 50% by chance.{% endif %}
+  {% if r.validation.sentiment_accuracy is not defined %}The check against hand-labelled headlines will be added once the labels are complete.{% endif %}</dd>
+</dl>
+{% endblock %}

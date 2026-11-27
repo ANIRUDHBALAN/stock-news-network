@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-default-mode="shock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Nvidia: a ripple story · News Ripples</title>
+<meta name="description" content="When one company has news, which other stocks move too? S&P 500 tech, industrial, materials and bank stocks, 2021-2023.">
+<script>
+  (function () {
+    var ok = { shock: 1, sentiment: 1 }, m = null;
+    try { m = new URLSearchParams(window.location.search).get("mode"); } catch (e) {}
+    if (!ok[m]) { try { m = window.localStorage.getItem("nr-mode"); } catch (e) { m = null; } }
+    if (!ok[m]) m = document.documentElement.getAttribute("data-default-mode") || "shock";
+    document.documentElement.setAttribute("data-mode", m);
+  })();
+</script>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html" data-page="index.html">News Ripples</a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="index.html" data-page="index.html">Overview</a>
+      <a href="method.html" data-page="method.html">Data &amp; Method</a>
+      <a href="network.html" data-page="network.html">Network</a>
+      <a href="text-sectors.html" data-page="text-sectors.html">Text &amp; Sectors</a>
+      <a href="prediction.html" data-page="prediction.html">Prediction</a>
+      <a href="cases.html" data-page="cases.html" aria-current="page">Nvidia: a ripple story</a>
+      <a href="about.html" data-page="about.html">About</a>
+      
+    </nav>
+    <div class="modeswitch">Events
+      <span class="seg" id="mode-seg" role="group" aria-label="Which news events to use">
+        <button type="button" data-v="shock" aria-pressed="false" title="The stock itself jumped or fell sharply on a news day">Shock</button><button type="button" data-v="sentiment" aria-pressed="false" title="The headlines were clearly positive or negative">Sentiment</button>
+      </span>
+    </div>
+  </div>
+</header>
+<main>
+
+
+
+
+<section class="pagehead"><h1>Nvidia: a ripple story</h1><p>When Nvidia makes news, who else moves? We follow Nvidia's 29 shock days from 2021 to 2023, then look closely at 25 May 2023.</p></section>
+
+<div class="tldr">
+  <h2>TL;DR</h2>
+  <ul>
+    <li>Nvidia's news moves its chip ecosystem: on 25 of 29 shock days, most of the 14 semiconductor companies moved the same way.</li>
+    <li>On 25 May 2023, small supplier MPWR rose +14.8%, and our network had predicted that link from 2021–22 data.</li>
+    <li>Suppliers moved more than customers: +1.48% vs +0.04% on an average shock day.</li>
+    <li>FinBERT gets the direction right (25/29) but not the size.</li>
+  </ul>
+</div>
+
+<h2>Over time</h2>
+<p class="answer">On 25 of 29 Nvidia shock days, most chip companies followed. Chip equipment makers followed 94% of the time; Nvidia's customers 48%.</p>
+<div class="card wide" data-explorable="nvtimeline" data-src="nvidia_story">
+  <div class="panels one"><div class="panel"><h3 class="ph">Nvidia's 29 shock days</h3><div class="legend legend-a"></div><svg class="chart chart-a"></svg></div></div>
+  <div class="controls"><span class="ctl">window
+  <span class="seg" data-key="day" role="group" aria-label="window"><button type="button" data-v="d0" class="on" aria-pressed="true">day 0</button><button type="button" data-v="d01" aria-pressed="false">day 0 + 1</button></span>
+</span></div>
+  <div class="panels one"><div class="panel"><h3 class="ph">How often each group follows Nvidia</h3><div class="legend legend-b"></div><svg class="chart chart-b"></svg></div></div>
+  <div class="readout"><div class="tile"><div class="label">Shock days</div><div class="value" data-r="events">–</div></div><div class="tile"><div class="label">Most chip companies followed</div><div class="value" data-r="majority">–</div></div><div class="tile"><div class="label">Chip equipment</div><div class="value" data-r="eqfollow">–</div><div class="ci" data-ci="eqfollow"></div></div><div class="tile"><div class="label">Customers</div><div class="value" data-r="cufollow">–</div><div class="ci" data-ci="cufollow"></div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Top: each dot is one day. Higher means Nvidia rose more than the market; a bigger dot means more chip companies moved the same way. A red ring means FinBERT read the news the wrong way.
+  Bottom: each bar is the share of a group moving with Nvidia, with its 95% interval. The grey band is what 1000 random groups of the same size reach.</dd>
+  <dt>What it means</dt><dd>Bars past the grey band follow Nvidia more than chance. Random groups stay below 50%, likely because related stocks pull the market average in Nvidia's direction.</dd>
+</dl>
+
+<h2>The day: 24 to 26 May 2023</h2>
+<p class="answer">Nvidia rose +20.5% more than the market on 25 May. MPWR, a small supplier with a strong price link to Nvidia, rose +14.8%.</p>
+<div class="card wide" data-explorable="nvego" data-src="nvidia_story">
+  <div class="legend"></div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Nvidia's network, coloured by the move</h3><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Biggest movers</h3><ol class="names"></ol><p class="note">24–26 May 2023, compared with the market.</p></div>
+  </div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Inner ring: companies that moved after Nvidia news in 2021–22. Middle ring: companies linked to Nvidia only in the news text. Outer ring: companies only mentioned together with Nvidia.
+  Blue means up, red means down. Hover a company to see its links.</dd>
+  <dt>What it means</dt><dd>MPWR (z = 5.3) sits on the inner ring, although the text never labels it a supplier. VRT, a cooling and power company, is only co-mentioned (12 articles), yet rose +11.8%.</dd>
+</dl>
+
+<h2>Upstream vs downstream</h2>
+<p class="answer">The companies upstream of Nvidia moved with it. Its customers hardly moved.</p>
+<div class="card wide" data-explorable="nvgroups" data-src="nvidia_story">
+  <div class="controls"><span class="ctl">window
+  <span class="seg" data-key="day" role="group" aria-label="window"><button type="button" data-v="d0" class="on" aria-pressed="true">day 0</button><button type="button" data-v="d01" aria-pressed="false">day 0 + 1</button></span>
+</span></div>
+  <div class="legend"></div>
+  <div class="panels one"><div class="panel"><h3 class="ph">Average move in Nvidia's direction</h3><svg class="chart"></svg></div></div>
+  <div class="readout"><div class="tile"><div class="label">Suppliers (CDNS, MU)</div><div class="value" data-r="sup">–</div><div class="ci" data-ci="sup"></div></div><div class="tile"><div class="label">Customers</div><div class="value" data-r="cus">–</div><div class="ci" data-ci="cus"></div></div><div class="tile"><div class="label">Difference</div><div class="value" data-r="diff">–</div><div class="ci" data-ci="diff"></div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Each dot is a group's average move in Nvidia's direction over the 29 days, with its 95% interval. The grey ring and band show random groups of the same size.</dd>
+  <dt>Groups</dt><dd>Chip equipment: AMAT, LRCX, KLAC, TER. Labelled suppliers: CDNS, MU. Networking / optics: MRVL, ANET, COHR, LITE, AVGO. Power / cooling: MPWR, VRT, ETN. Labelled customers: MSFT, ORCL, DELL, HPE, FLEX. Competitors: AMD, INTC.</dd>
+</dl>
+
+<h2>What did the text say?</h2>
+<div class="card">
+  <ul class="points">
+    <li>FinBERT read the news in the right direction on 25 of 29 shock days.</li>
+    <li>It does not see the size: a stronger score does not mean a bigger move (rank correlation 0.10).</li>
+    <li>On the biggest day (2023-05-25, +20.5%) the score was only +0.13.</li>
+    <li>The strongest score (-0.62, 2022-08-26) came with a -5.7% move.</li>
+  </ul>
+  <h3 class="ph" style="margin-top:18px">Five headlines from 25 May 2023</h3>
+  <ol class="heads"><li><span class="sc pos">+0.92</span><span>NVIDIA (NVDA) Soars 25% on Q1 Earnings Beat, Strong Guidance</span></li><li><span class="sc pos">+0.93</span><span>Raymond James Maintains NVIDIA (NVDA) Strong Buy Recommendation</span></li><li><span class="sc pos">+0.03</span><span>Unusual Call Option Trade in NVIDIA (NVDA) Worth $5,705.48K</span></li><li><span class="sc neg">-0.96</span><span>GLOBAL MARKETS-Asian stocks slide to two-month low on debt ceiling jitters</span></li><li><span class="sc neg">-0.96</span><span>INDIA STOCKS-Indian shares set to open lower despite improved global cues</span></li></ol>
+  <p class="note">Scores run from −1 (negative) to +1 (positive). Market round-ups that only mention Nvidia pull the day's average down.</p>
+</div>
+
+<h2>Omicron: a story only the text tells</h2>
+
+<p class="answer">On 2021-11-26, Omicron hit travel stocks. Delta fell -6.2% against the market, the worst of 147 companies. The news links these firms, but the price network does not.</p>
+<div class="card wide" data-explorable="nvomicron" data-src="nvidia_story">
+  <div class="legend"></div>
+  <div class="panels main-side">
+    <div class="panel"><h3 class="ph">Airlines and aerospace in the news</h3><svg class="chart"></svg></div>
+    <div class="panel"><h3 class="ph">Top gainers that day</h3><ol class="names"></ol></div>
+  </div>
+</div>
+<p class="small">Illustration from the news text; no reaction edges exist for this group. UAL and RTX are greyed out: no prices.</p>
+
+<div class="boxnote">
+  <h3>Notes</h3>
+  <ul>
+    <li>Marvell's 26 May jump (+26.0%) follows its own earnings, released after the close on 25 May.</li>
+    <li>This is one event, not a test. Correlation, not causation.</li>
+    <li>All moves are abnormal log returns: a stock's return minus the market average that day.</li>
+  </ul>
+</div>
+
+<h2>Which news spreads furthest?</h2>
+<p class="small">On a normal day, 3.8% of companies have an unusually large move.</p>
+<div class="card wide" data-explorable="spread">
+  <div class="legend"></div>
+  <div class="panels">
+    <div class="panel"><h3 class="ph">Companies moving after news, by news type</h3><svg class="chart chart-a"></svg></div>
+    <div class="panel"><h3 class="ph">Words in news that spread widely</h3><svg class="chart chart-b"></svg></div>
+  </div>
+  <div class="readout"><div class="tile"><div class="label">Normal day</div><div class="value" data-r="avgday">–</div></div><div class="tile"><div class="label">Spreads furthest</div><div class="value" data-r="toptype">–</div></div></div>
+</div>
+<dl class="read">
+  <dt>How to read</dt><dd>Left: bars that go past the green line mean more companies move than on a normal day. Right: blue words appear more often in news that spread widely, grey words in news that did not.</dd>
+  <dt>More</dt><dd><a href="fig/scattertext.html">Explore all words</a>.</dd>
+</dl>
+
+<nav class="pager" aria-label="Previous and next page">
+  <span><a href="prediction.html" data-page="prediction.html">← Prediction</a></span>
+  <span><a href="about.html" data-page="about.html">About →</a></span>
+</nav>
+<footer>DTU 02805 Social Graphs final project · every number comes from results/results.json · not investment advice</footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="assets/charts.js"></script>
+</body>
+</html>

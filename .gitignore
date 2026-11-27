@@ -1,0 +1,27 @@
+# secrets
+.env
+
+# environments and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+hf_cache/
+huggingface/
+
+# data: the FNSPID download and intermediate files are far too large for GitHub
+/data/
+*.csv
+
+# full (unpublished) version of the site; GitHub Pages serves docs/
+docs_full/
+
+# quick-test outputs
+results/quick/
+figures/quick/
+docs_quick/
+docs2_quick/
+
+# internal notes
+results/review.md
